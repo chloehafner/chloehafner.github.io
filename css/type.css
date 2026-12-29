@@ -1,0 +1,109 @@
+/* Type and spacing system v01, 2026-12-29. Loaded last on every page.
+   One place for every font size. Based on Apple's text styles and Material 3's type scale.
+   px sizes are used so older iPads match newer phones. Nothing is under 16px. */
+:root {
+  --h1: 24px;      --h1-line: 32px;
+  --h2: 20px;      --h2-line: 28px;
+  --h3: 18px;      --h3-line: 24px;
+  --card: 18px;    --card-line: 24px;
+  --body: 17px;    --body-line: 26px;
+  --small: 16px;   --small-line: 24px;
+  --section: 48px; /* between sections */
+  --stack: 12px;   /* between a heading and its text */
+}
+@media only screen and (min-width: 600px) {
+  :root { --h1: 28px; --h1-line: 36px; --h2: 24px; --h2-line: 32px; --h3: 20px; --h3-line: 28px; }
+}
+@media only screen and (min-width: 992px) {
+  :root {
+    --h1: 36px;    --h1-line: 44px;
+    --h2: 28px;    --h2-line: 36px;
+    --h3: 22px;    --h3-line: 28px;
+    --body: 18px;  --body-line: 28px;
+    --section: 80px;
+    --stack: 16px;
+  }
+}
+
+/* !important because the older page styles size text by id */
+h1 { font-size: var(--h1) !important; line-height: var(--h1-line) !important; letter-spacing: -0.02em !important; text-wrap: balance; }
+h2 { font-size: var(--h2) !important; line-height: var(--h2-line) !important; letter-spacing: -0.01em !important; }
+h3 { font-size: var(--h3) !important; line-height: var(--h3-line) !important; letter-spacing: 0 !important; }
+h4, h5 { font-size: var(--card) !important; line-height: var(--card-line) !important; letter-spacing: 0 !important; }
+p, li, .project p b { font-size: var(--body) !important; line-height: var(--body-line) !important; }
+.header-wrapper .nav-links { font-size: var(--small); line-height: var(--small-line); }
+
+/* Homepage headline: the one display size */
+@media only screen and (max-width: 389px) { .home .intro h1 { font-size: 6.2vw !important; line-height: 1.33 !important; } }
+@media only screen and (max-width: 330px) { .home .intro h1 { font-size: 20px !important; line-height: 28px !important; } }
+@media only screen and (min-width: 992px) { .home .intro h1 { font-size: 45px !important; line-height: 52px !important; } }
+.home .intro .role { font-size: var(--h3) !important; line-height: var(--h3-line) !important; }
+
+/* Card titles: project tiles, strengths, timeline stops */
+.home .tiles h2, .about .tiles p, .about .path .what { font-size: var(--card) !important; line-height: var(--card-line) !important; }
+.home .tiles p, .about .path .when, .pop [role=status] { font-size: var(--small) !important; line-height: var(--small-line) !important; }
+.about .star p { font-size: var(--h2) !important; line-height: var(--h2-line) !important; }
+.about .path-title { font-size: var(--h3) !important; line-height: var(--h3-line) !important; }
+.about .path details a { font-size: var(--body); }
+.pop { font-size: 17px; line-height: 26px; }
+.pop h2 { text-wrap: balance; font-size: 24px !important; line-height: 32px !important; }
+.pop p { font-size: 17px !important; line-height: 26px !important; }
+
+/* Spacing: steps of 4 and 8 */
+.project h1, .project h2, .about h1, .about h2, .illustrations h1 { margin-bottom: 8px; }
+.project h3 { margin-bottom: var(--stack); }
+.project h4, .project h5 { margin-bottom: 8px; }
+.project .underline, .about .underline, .illustrations .underline { margin-bottom: var(--stack); }
+.project .section, .project #overview { margin-bottom: var(--section); }
+.project ul li { margin-bottom: 8px; }
+.project.house-numbers #current-design ul { margin-bottom: 24px; }
+.project.house-numbers #current-design .image, .project.house-numbers #wireframes .image { margin-bottom: 32px; }
+.project.house-numbers #current-design .analytics { margin-top: 24px; }
+.about section { margin-bottom: 40px; }
+.about #profile { margin-bottom: 24px; }
+.about .star { margin: 4px 0 24px; }
+@media only screen and (min-width: 992px) {
+  .project #cover { margin-top: 16px; }
+  .about section { margin-bottom: 48px; }
+  .about #social, .illustrations #social { margin-top: 24px; }
+}
+
+/* Homepage tiles: five in a row on a computer, a tidy list on a phone */
+/* One color for projects, so Chloe's art is the one pop of color */
+.home .bg-pink, .home .bg-green, .home .bg-system { background: #A8475E !important; }
+.home .bg-light-pink, .home .bg-light-green, .home .bg-light-system, .home .bg-light-art { background: #A8475E40 !important; }
+.home .tiles a:active .bg-pink, .home .tiles a:active .bg-green, .home .tiles a:active .bg-system { background: #8E3A4E !important; }
+@media (hover: hover) { .home .tiles a:hover .bg-pink, .home .tiles a:hover .bg-green, .home .tiles a:hover .bg-system { background: #8E3A4E !important; } }
+@media only screen and (max-width: 991px) {
+  .home .intro { margin-bottom: 36px; }
+  .home .tiles .tile { margin-bottom: 24px; }
+  .home .tiles .image-outer { width: 88px; height: 88px; }
+  .home .tiles .image { width: 76px; height: 76px; }
+  .home .tiles img { max-width: 40px; max-height: 40px; }
+  .home .tiles img.art { max-width: 58px; max-height: 58px; }
+  .home #social p { margin-top: 32px; margin-bottom: 20px; }
+}
+@media only screen and (max-width: 330px) {
+  .home .tiles .image-outer { width: 72px; height: 72px; }
+  .home .tiles .image { width: 62px; height: 62px; }
+  .home .tiles img { max-width: 32px; max-height: 32px; }
+  .home .tiles img.art { max-width: 46px; max-height: 46px; }
+}
+@media only screen and (min-width: 992px) {
+  .home .tiles .image-outer { width: 176px; height: 176px; }
+  .home .tiles .image { width: 156px; height: 156px; }
+  .home .tiles img { max-width: 76px; max-height: 76px; }
+  .home .tiles img.art { max-width: 112px; max-height: 112px; }
+  .home .tiles h2, .home .tiles p { max-width: 200px; }
+}
+
+/* Project snapshot pop-ups: room to breathe */
+.pop { padding: 0 24px 28px; }
+.pop h2 { margin: 12px 0 12px; }
+.pop p { margin-bottom: 20px; }
+.pop .card { margin-bottom: 12px; }
+.pop .shot { display: block; width: 100%; height: auto; border-radius: 16px; margin: 16px 0 12px; }
+.pop .facts { list-style: none; margin: 0 0 12px; padding: 0; }
+.pop .facts li { margin: 0; padding: 16px 0; border-top: 1px solid #E3D7D6; }
+.pop .facts li:first-child { border-top: 0; }
+.pop .facts b { display: block; margin-bottom: 4px; color: #A8475E; font-size: 16px; line-height: 24px; }

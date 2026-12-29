@@ -1,0 +1,37 @@
+/* Motion system v01, 2026-12-29. Three moves, used the same way on every page:
+   1. Squish: anything you press.  2. Wiggle: icons, once on arrival and again on hover or press.  3. Rise: pop-ups, with one worm wiggle.
+   All of it is off for people who choose reduced motion. */
+:root { --press: .15s; --open: .28s; --spring: cubic-bezier(.3, 1.6, .5, 1); }
+@media (prefers-reduced-motion: no-preference) {
+  .pop-btn, .pop .chips button, .pop .card, .pop .x, .home .tiles .image-outer, .home .tiles img, .header-wrapper .logo img {
+    transition: transform var(--press) var(--spring), background-color var(--press), border-color var(--press), color var(--press);
+  }
+  .pop-btn:active, .pop .chips button:active, .pop .card:active { transform: scale(.96); }
+  .pop .x:active { transform: scale(.85); }
+  .home .tiles a:active .image-outer { transform: scale(.94); }
+  .header-wrapper .logo a:active img { transform: rotate(-8deg) scale(.96); }
+
+  @media (hover: hover) {
+    .pop-btn:not(:active):hover { transform: translateY(-2px); }
+    .home .tiles a:not(:active):hover .image-outer { transform: scale(1.05); }
+    .home .tiles a:hover img { animation: wiggle .5s ease-in-out; }
+    .header-wrapper .logo a:not(:active):hover img { transform: rotate(8deg); }
+  }
+
+  /* One small hello so people know the circles can be tapped */
+  .home .tiles img { animation: hello .5s .6s ease-in-out; }
+  .home .tiles a:nth-child(2) img { animation-delay: .7s; }
+  .home .tiles a:nth-child(3) img { animation-delay: .8s; }
+  .home .tiles a:nth-child(4) img { animation-delay: .9s; }
+  .home .tiles a:nth-child(5) img { animation-delay: 1s; }
+  .home .tiles a:active img { animation: wiggle .5s ease-in-out; }
+
+  dialog.pop[open] { animation: pop-rise var(--open) ease-out; }
+  dialog.pop[open]::backdrop { animation: pop-fade var(--open) ease-out; }
+  dialog.pop[open] .top img { transform-origin: 50% 100%; animation: worm-hi .7s .15s ease-in-out; }
+}
+@keyframes pop-rise { from { opacity: 0; transform: translateY(20px) scale(.97); } }
+@keyframes pop-fade { from { opacity: 0; } }
+@keyframes worm-hi { 25% { transform: rotate(-9deg); } 60% { transform: rotate(7deg); } 85% { transform: rotate(-3deg); } }
+@keyframes hello { 30% { transform: rotate(-6deg); } 70% { transform: rotate(5deg); } }
+@keyframes wiggle { 30% { transform: rotate(-6deg); } 70% { transform: rotate(5deg); } }

@@ -1,4 +1,4 @@
-/* Opens the two homepage pop-ups. Nothing opens by itself. */
+/* Opens the homepage pop-ups. Nothing opens by itself. */
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var text = {
@@ -9,7 +9,8 @@
   function show(d) { if (d.showModal) d.showModal(); else { d.classList.add("basic"); d.setAttribute("open", ""); } }
   function hide(d) { if (d.close) d.close(); else d.removeAttribute("open"); }
   document.querySelectorAll("[data-open]").forEach(function (b) {
-    b.addEventListener("click", function () {
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
       document.querySelectorAll("dialog[open]").forEach(function (d) { hide(d); });
       show($(b.dataset.open));
     });
