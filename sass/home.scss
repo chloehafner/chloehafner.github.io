@@ -243,3 +243,87 @@ $icon-size-desktop:          165px;
     }
   }
 }
+
+/* Phone: compact project rows so the whole page fits about one screen */
+@media only screen and (max-width: 991px) {
+  .home .intro {
+    margin-bottom: 32px;
+  }
+  .home .tiles {
+    flex-flow: column;
+    gap: 20px;
+  }
+  .home .tiles a {
+    padding-bottom: 0;
+  }
+  .home .tiles .tile {
+    flex-flow: row;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 0;
+  }
+  .home .tiles .image-outer {
+    flex: none;
+    width: 128px;
+    height: 128px;
+  }
+  .home .tiles .image {
+    width: 112px;
+    height: 112px;
+  }
+  .home .tiles img {
+    max-width: 56px;
+    max-height: 56px;
+  }
+  .home .tiles h2, .home .tiles p {
+    width: auto;
+    max-width: 240px;
+    margin-left: 0;
+  }
+  .home #social p {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+  .home {
+    margin-bottom: 24px;
+  }
+}
+
+/* Polish: headline scales to three clean lines, edges line up */
+.home .intro h1 {
+  font-size: clamp(20px, 6.2vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin-bottom: 0;
+}
+@media only screen and (max-width: 991px) {
+  .home .tiles h2, .home .tiles p {
+    line-height: 26px;
+  }
+  .home .tiles p {
+    font-size: 16px;
+  }
+}
+@media only screen and (min-width: 992px) {
+  .home .header-wrapper {
+    margin-bottom: 56px;
+  }
+  .home .intro {
+    margin-top: 0;
+    margin-bottom: 72px;
+  }
+  .home .intro h1 {
+    font-size: 56px;
+    width: auto;
+    margin-left: 0;
+  }
+  .home .tiles {
+    justify-content: flex-start;
+    gap: 96px;
+  }
+  .home .tiles h2, .home .tiles p {
+    max-width: 340px;
+    margin-left: 0;
+    text-align: center;
+  }
+}
