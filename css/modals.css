@@ -25,3 +25,5 @@
 .pop [role=status]{min-height:24px;margin:10px 0 0;font-size:16px;text-align:center}
 .pop :focus-visible,.pop-btn:focus-visible{outline:3px solid #A8475E;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.pop .top img{animation:none}}
+.home .intro .role{font-size:18px;line-height:28px;font-weight:600;color:#13151A;margin:12px 0 14px}
+@media only screen and (min-width:992px){.home .intro .role{font-size:26px;margin-left:25px}.home .intro .pop-btn{margin-left:25px}}
