@@ -23,3 +23,7 @@
   .fortunes #sheet { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { .fortunes #big.pop { animation: none; } }
+/* Fit the site's type scale and keep stickers unframed */
+.fortunes #say { font-size: var(--h3, 20px) !important; line-height: var(--h3-line, 28px) !important; min-height: 84px; }
+.fortunes #who, .fortunes #n, .fortunes .back { font-size: var(--small, 16px) !important; line-height: var(--small-line, 24px) !important; }
+.fortunes #stage #big, .fortunes #sheet img { background: none !important; box-shadow: none !important; border: 0 !important; border-radius: 0 !important; }
