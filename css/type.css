@@ -116,6 +116,7 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
   .project.house-numbers #user-centered img { max-width: 43vw; }
 }
 
+.about .art-link { display: inline-flex; align-items: center; align-self: flex-start; min-height: 48px; font-size: var(--body); }
 .about .bio { max-width: 680px; margin-bottom: 32px; color: #13151A; }
 
 /* Timeline: one line of the story shows before you tap */
