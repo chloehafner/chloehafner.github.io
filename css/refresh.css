@@ -6,10 +6,10 @@
 .header-wrapper .nav-links { margin-top: 0; }
 .header-wrapper .nav-links a { display: flex; align-items: center; justify-content: flex-end; min-height: 44px; }
 
-/* Project tiles: rose and ember from the design system, icons pass 3 to 1 */
-.home .bg-pink { background: #A8475E; }
-.home .bg-light-pink { background: #A8475E4D; }
-.home .bg-pink:hover, .home .bg-light-pink:hover { background: #8E3A4E; }
+/* Project tiles: base colors, soft versions are in type.css, icons pass 3 to 1 */
+.home .bg-pink { background: #7A4F35; }
+.home .bg-light-pink { background: #7A4F354D; }
+.home .bg-pink:hover, .home .bg-light-pink:hover { background: #5E3B26; }
 
 /* Case studies: no text under 16px on phones */
 @media only screen and (max-width: 991px) {
@@ -17,7 +17,7 @@
 }
 body.project a[href="#cover"] { display: inline-flex; align-items: center; min-height: 44px; }
 
-.home .bg-green { background: #DA532C; }
+.home .bg-green { background: #7A4F35; }
 .home .bg-light-green { background: #DA532C4D; }
 .home .bg-green:hover, .home .bg-light-green:hover { background: #B03F1C; }
 
@@ -63,28 +63,28 @@ a, button { touch-action: manipulation; }
 }
 /* No stuck hover colors after a tap */
 @media (hover: none) {
-  .home .bg-pink:hover { background: #A8475E; }
-  .home .bg-light-pink:hover { background: #A8475E4D; }
+  .home .bg-pink:hover { background: #7A4F35; }
+  .home .bg-light-pink:hover { background: #7A4F354D; }
   .home .bg-green:hover { background: #DA532C; }
   .home .bg-light-green:hover { background: #DA532C4D; }
 }
 
-/* Color answers every tap: rose when picked, blush while pressing */
-.pop .chips button[aria-pressed=true] { background: #A8475E; border-color: #A8475E; color: #fff; }
-.pop .chips button[aria-pressed=false]:active, .pop .card:active, .pop-btn.light:active { background: #FCE5E9; border-color: #A8475E; }
-.pop-btn:not(.light):active { background: #A8475E; border-color: #A8475E; }
-.home .tiles a:active .bg-pink { background: #8E3A4E; }
+/* Color answers every tap: brown when picked, sand while pressing */
+.pop .chips button[aria-pressed=true] { background: #7A4F35; border-color: #7A4F35; color: #fff; }
+.pop .chips button[aria-pressed=false]:active, .pop .card:active, .pop-btn.light:active { background: #F1E5D9; border-color: #7A4F35; }
+.pop-btn:not(.light):active { background: #7A4F35; border-color: #7A4F35; }
+.home .tiles a:active .bg-pink { background: #5E3B26; }
 .home .tiles a:active .bg-green { background: #B03F1C; }
 @media (hover: hover) {
-  .pop .chips button[aria-pressed=false]:hover { background: #FCE5E9; border-color: #A8475E; }
+  .pop .chips button[aria-pressed=false]:hover { background: #F1E5D9; border-color: #7A4F35; }
 }
 
-/* One look on every page: rose accents, 16px corners */
-.about .underline, .illustrations .underline { border-color: #A8475E; }
-.pop { border-radius: 16px; box-shadow: 0 0 0 4px #A8475E, 0 18px 44px rgba(40,10,30,.35); }
-.pop .card:hover { border-color: #A8475E; }
-.pop .chips button[aria-pressed=false] { border-color: #A8475E; }
-.pop textarea { border-color: #A8475E; }
+/* One look on every page: brown accents, 16px corners */
+.about .underline, .illustrations .underline { border-color: #7A4F35; }
+.pop { border-radius: 16px; box-shadow: 0 0 0 5px #D9CBCF, 0 18px 44px rgba(40,10,30,.35); }
+.pop .card:hover { border-color: #7A4F35; }
+.pop .chips button[aria-pressed=false] { border-color: #7A4F35; }
+.pop textarea { border-color: #7A4F35; }
 
 /* Third tile: Chloe's own drawing, same circle */
 .home .bg-art { background: #FCE3DC; }
@@ -115,14 +115,14 @@ a, button { touch-action: manipulation; }
 .about .path li::before { content: ""; position: absolute; left: 19px; top: 0; bottom: 0; width: 2px; background: #E3D7D6; }
 .about .path li:first-child::before { top: 36px; }
 .about .path li:last-child::before { bottom: auto; height: 36px; }
-.about .path li::after { content: ""; position: absolute; left: 14px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #A8475E; }
+.about .path li::after { content: ""; position: absolute; left: 14px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #7A4F35; }
 .about .path li:not(.closing):has(details[open])::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
 .about .path li.on::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
 @keyframes sunrise { from { transform: scale(.3) rotate(-60deg); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .about .path li::after { animation: none !important; } }
 .about .path summary { display: flex; flex-direction: column; justify-content: center; position: relative; min-height: 72px; padding-right: 40px; list-style: none; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .about .path summary::-webkit-details-marker { display: none; }
-.about .path summary::after { content: ""; position: absolute; right: 12px; top: 50%; width: 9px; height: 9px; margin-top: -8px; border: solid #A8475E; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .28s, margin .28s; }
+.about .path summary::after { content: ""; position: absolute; right: 12px; top: 50%; width: 9px; height: 9px; margin-top: -8px; border: solid #7A4F35; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .28s, margin .28s; }
 .about .path li:not(.closing) details[open] summary::after { margin-top: -3px; transform: rotate(-135deg); }
 .about .path summary { scroll-margin-top: 16px; }
 .about .path summary:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; border-radius: 4px; }

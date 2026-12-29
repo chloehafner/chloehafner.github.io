@@ -69,11 +69,12 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 }
 
 /* Homepage tiles: five in a row on a computer, a tidy list on a phone */
-/* One color for projects, so Chloe's art is the one pop of color */
-.home .bg-pink, .home .bg-green, .home .bg-system { background: #A8475E !important; }
-.home .bg-light-pink, .home .bg-light-green, .home .bg-light-system, .home .bg-light-art { background: #A8475E40 !important; }
-.home .tiles a:active .bg-pink, .home .tiles a:active .bg-green, .home .tiles a:active .bg-system { background: #8E3A4E !important; }
-@media (hover: hover) { .home .tiles a:hover .bg-pink, .home .tiles a:hover .bg-green, .home .tiles a:hover .bg-system { background: #8E3A4E !important; } }
+/* Circles use the starburst and diamond from the background pattern, with ink lines like the sun logo */
+.home .tiles .image { background: none !important; }
+.home .tiles .image-outer { background: url("../img/home/circle-burst.svg") center / cover no-repeat !important; }
+.home .tiles a:nth-child(even) .image-outer { background-image: url("../img/home/circle-diamond.svg") !important; }
+.home .tiles img:not(.art) { filter: brightness(0); }
+
 @media only screen and (max-width: 991px) {
   .home .intro { margin-bottom: 36px; }
   .home .tiles .tile { margin-bottom: 24px; }
@@ -106,4 +107,4 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .pop .facts { list-style: none; margin: 0 0 12px; padding: 0; }
 .pop .facts li { margin: 0; padding: 16px 0; border-top: 1px solid #E3D7D6; }
 .pop .facts li:first-child { border-top: 0; }
-.pop .facts b { display: block; margin-bottom: 4px; color: #A8475E; font-size: 16px; line-height: 24px; }
+.pop .facts b { display: block; margin-bottom: 4px; color: #7A4F35; font-size: 16px; line-height: 24px; }
