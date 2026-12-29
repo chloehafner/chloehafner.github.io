@@ -1,2 +1,22 @@
-Sitemap: https://chloehafner.com/sitemap.txt
+# Search engines are welcome
 User-agent: *
+Allow: /
+
+# No AI training on my art and writing
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: Omgilibot
+User-agent: AI2Bot
+Disallow: /
+
+Sitemap: https://chloehafner.com/sitemap.txt
