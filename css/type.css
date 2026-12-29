@@ -52,7 +52,8 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 /* Spacing: steps of 4 and 8 */
 .project h1, .project h2, .about h1, .about h2, .illustrations h1 { margin-bottom: 8px; }
 .project h3 { margin-bottom: var(--stack); }
-.project h4, .project h5 { margin-bottom: 8px; }
+.project h4 { margin-bottom: 8px; color: #13151A; font-weight: 500; }
+.project #cover .sub { font-size: var(--card) !important; line-height: var(--card-line) !important; margin-bottom: 8px; }
 .project .underline, .about .underline, .illustrations .underline { margin-bottom: var(--stack); }
 .project .section, .project #overview { margin-bottom: var(--section); }
 .project ul li { margin-bottom: 8px; }
@@ -69,10 +70,10 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 }
 
 /* Homepage tiles: five in a row on a computer, a tidy list on a phone */
-/* Circles use the starburst and diamond from the background pattern, with ink lines like the sun logo */
-.home .tiles .image { background: none !important; }
-.home .tiles .image-outer { background: url("../img/home/circle-burst.svg") center / cover no-repeat !important; }
-.home .tiles a:nth-child(even) .image-outer { background-image: url("../img/home/circle-diamond.svg") !important; }
+/* One calm blue and one soft mauve ring for every circle, both from the background pattern. Ink lines like the sun logo */
+.home .tiles .image-outer { background: #D3C5CB !important; }
+.home .tiles .image { background: #E4E7FB !important; }
+.home .tiles a:active .image { background: #D0D6F5 !important; }
 .home .tiles img:not(.art) { filter: brightness(0); }
 
 @media only screen and (max-width: 991px) {
@@ -114,3 +115,22 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 @media only screen and (min-width: 992px) and (max-width: 1160px) {
   .project.house-numbers #user-centered img { max-width: 43vw; }
 }
+
+.about .bio { max-width: 680px; margin-bottom: 32px; color: #13151A; }
+
+/* Timeline: one line of the story shows before you tap */
+.about .path summary { padding-top: 12px; padding-bottom: 12px; justify-content: flex-start; }
+.about .path .line { margin-top: 2px; font-size: var(--body); line-height: var(--body-line); color: #13151A; }
+
+@media only screen and (min-width: 992px) {
+  .project #cover .sub { margin-bottom: 0; }
+}
+
+/* End of a case study: where to go next */
+.project .next { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: 32px; }
+.project .next a { margin: 0 16px 12px 0; }
+.project .next .pop-btn { display: inline-flex; align-items: center; text-decoration: none; }
+.project .next a.pop-btn, .project .next a.pop-btn:visited { color: #fff; }
+.project .next a.pop-btn.light, .project .next a.pop-btn.light:visited { color: #13151A; }
+.project .next .top { display: inline-flex; align-items: center; height: 48px; }
+.fine { margin: 24px 0 16px; font-size: var(--small) !important; line-height: var(--small-line) !important; color: #5E5560; }

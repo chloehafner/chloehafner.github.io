@@ -2,7 +2,7 @@
 .pop-btn{font:700 17px/1.2 "Open Sans",sans-serif;min-height:48px;padding:0 24px;border-radius:99px;border:2px solid #13151A;background:#13151A;color:#fff;cursor:pointer}
 .pop-btn.light{background:#fff;color:#13151A}
 .home .intro .pop-btn{margin-top:8px}
-.pop{border:0;padding:0 22px 22px;margin:auto;width:min(400px,calc(100% - 40px));max-height:calc(100dvh - 24px);overflow:auto;background:linear-gradient(#FEF5F9,#FCEEED);color:#13151A;border-radius:28px;box-shadow:0 0 0 5px #7A4F35,0 18px 44px rgba(40,10,30,.35);font:17px/1.5 "Open Sans",sans-serif}
+.pop{border:0;padding:0 22px 22px;margin:auto;width:min(400px,calc(100% - 40px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;background:linear-gradient(#FEF5F9,#FCEEED);color:#13151A;border-radius:28px;box-shadow:0 0 0 5px #7A4F35,0 18px 44px rgba(40,10,30,.35);font:17px/1.5 "Open Sans",sans-serif}
 .pop::backdrop{background:rgba(20,10,16,.55)}
 .pop h2{font-size:26px;line-height:1.2;margin:6px 0 8px}
 .pop p{font-size:17px;line-height:1.5;margin:0 0 14px}
