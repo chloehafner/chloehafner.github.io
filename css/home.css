@@ -195,6 +195,9 @@
     margin-bottom: 130px;
   }
 }
+.home .intro .keep {
+  white-space: nowrap;
+}
 .home .tiles {
   display: flex;
   flex-flow: row wrap;
@@ -271,6 +274,7 @@
 @media only screen and (min-width: 992px) {
   .home .tiles h2, .home .tiles p {
     font-size: 18px;
+    line-height: 28px;
     max-width: 300px;
     margin-left: 60px;
   }
@@ -278,13 +282,13 @@
 .home #social p {
   color: #13151A;
   margin-top: 72px;
-  margin-bottom: 300px;
+  margin-bottom: 96px;
   text-align: center;
 }
 @media only screen and (min-width: 992px) {
   .home #social {
     margin-top: 72px;
-    margin-bottom: 300px;
+    margin-bottom: 96px;
     text-align: center;
   }
 }

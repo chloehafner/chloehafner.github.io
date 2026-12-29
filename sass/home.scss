@@ -76,6 +76,10 @@ $icon-size-desktop:          165px;
    *     |___|_| \_| |_| |_| \_\\___/
    *
    */
+  .intro .keep {
+    white-space: nowrap;
+  }
+
   .intro {
     margin-top:    20px;
     margin-bottom: 65px;
@@ -209,6 +213,7 @@ $icon-size-desktop:          165px;
       // Only for desktop
       @media only screen and (min-width: $bp-desktop) {
         font-size: 18px;
+        line-height: 28px;
         max-width: 300px;
         margin-left:60px;
       }
@@ -227,13 +232,13 @@ $icon-size-desktop:          165px;
     p {
       color:         $black;
       margin-top:    72px;
-      margin-bottom: 300px;
+      margin-bottom: 96px;
       text-align:    center;
     }
 
     @media only screen and (min-width: $bp-desktop) {
       margin-top:    72px;
-      margin-bottom: 300px;
+      margin-bottom: 96px;
       text-align:    center;
     }
   }
