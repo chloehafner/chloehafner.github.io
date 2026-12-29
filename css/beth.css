@@ -1,0 +1,37 @@
+/* Bodywork by Beth case study */
+.project.beth .underline { border: 3px solid #454B78; }
+.project.beth .section > p, .project.beth .pair p { max-width: 720px; text-wrap: pretty; }
+.project.beth #cover .hero { display: block; width: 100%; height: auto; margin: 16px 0 24px; border-radius: 16px; }
+.project.beth #cover .pop-btn { display: inline-flex; align-items: center; text-decoration: none; }
+.project.beth #cover a.pop-btn, .project.beth #cover a.pop-btn:visited { color: #fff; }
+
+.project.beth .glance { display: grid; gap: 12px; margin: 32px 0 0; padding: 20px; background: #fff; border: 1px solid #E3D7D6; border-radius: 16px; }
+.project.beth .glance dt { margin: 0; font-size: 16px; line-height: 24px; font-weight: 700; color: #13151A; }
+.project.beth .glance dd { margin: 0; font-size: 16px; line-height: 24px; color: #5E6B81; }
+
+.project.beth .pair { display: grid; gap: 32px; }
+.project.beth .cards { display: grid; gap: 32px; }
+.project.beth .cards img { box-sizing: border-box; display: block; width: 100%; max-width: 420px; height: auto; border: 1px solid #E3D7D6; border-radius: 16px; }
+.project.beth .cards h3 { margin: 16px 0 4px; font-weight: 700; }
+.project.beth .cards p { margin: 0; max-width: 420px; }
+
+.project.beth .options { display: flex; margin: 16px 0 8px; padding: 0 0 8px; list-style: none; overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
+.project.beth .options li { flex: none; width: 240px; margin: 0 16px 0 0; padding: 0; scroll-snap-align: start; }
+.project.beth .options li::before { content: none; }
+.project.beth .options li:last-child { margin-right: 0; }
+.project.beth .options img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.project.beth .options:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }
+.project.beth .cap { margin: 0 0 32px; font-size: var(--small) !important; line-height: var(--small-line) !important; }
+
+.project.beth .note { box-sizing: border-box; max-width: 400px; margin: 16px 0 24px; padding: 20px 24px; background: #FCE3DC; border-radius: 4px 4px 20px 4px; box-shadow: 0 6px 16px rgba(19, 21, 26, .1); transform: rotate(-1.2deg); }
+.project.beth .note p { margin: 0 0 8px; font-weight: 700; color: #13151A; }
+.project.beth .note footer { font-size: 16px; line-height: 24px; color: #4A5568; }
+
+@media only screen and (min-width: 768px) {
+  .project.beth .glance, .project.beth .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project.beth .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+}
+@media only screen and (min-width: 992px) {
+  .project.beth .options li { width: 300px; margin-right: 24px; }
+  .project.beth .glance { margin-top: 40px; padding: 24px 28px; column-gap: 32px; }
+}

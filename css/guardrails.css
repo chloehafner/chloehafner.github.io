@@ -55,3 +55,9 @@
   .guardrails .tl .txt { grid-column: 1; }
   .guardrails .tl .mock { grid-column: 2; grid-row: 1; align-self: start; }
 }
+
+/* Very large text or very small phones: stack the three phones so their labels don't collide */
+@media only screen and (max-width: 359px) {
+  .guardrails .phones { grid-template-columns: minmax(0, 1fr); }
+  .guardrails .phone { height: 90px; }
+}
