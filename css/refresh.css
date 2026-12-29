@@ -65,3 +65,13 @@ a, button { touch-action: manipulation; }
   .home .bg-green:hover { background: #DA532C; }
   .home .bg-light-green:hover { background: #DA532C4D; }
 }
+
+/* Color answers every tap: rose when picked, blush while pressing */
+.pop .chips button[aria-pressed=true] { background: #A8475E; border-color: #A8475E; color: #fff; }
+.pop .chips button[aria-pressed=false]:active, .pop .card:active, .pop-btn.light:active { background: #FCE5E9; border-color: #A8475E; }
+.pop-btn:not(.light):active { background: #A8475E; border-color: #A8475E; }
+.home .tiles a:active .bg-pink { background: #8E3A4E; }
+.home .tiles a:active .bg-green { background: #B03F1C; }
+@media (hover: hover) {
+  .pop .chips button[aria-pressed=false]:hover { background: #FCE5E9; border-color: #A8475E; }
+}
