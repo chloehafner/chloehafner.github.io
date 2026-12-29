@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCJBXXSW31"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-JCJBXXSW31");
+  </script>
+
+  <!-- SEO -->
+  <meta charset="UTF-8">
+  <title>Sticker fortunes | Chloe Hafner</title>
+  <meta name="description" content="Peel a sticker cut from Chloe Hafner's drawings and get a silly fortune for 2027.">
+  <link href="https://chloehafner.com/fortunes" rel="canonical">
+  <meta property="og:image" content="./img/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicon  -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="./img/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/illustrations.css">
+  <link rel="stylesheet" href="./css/fortunes.css">
+  <link rel="stylesheet" href="./css/refresh.css">
+</head>
+
+<!-- Header-->
+<header class="header-wrapper">
+  <div class="logo">
+    <a href="/"><img src="./img/navbar-logo.png" alt="Chloe Hafner stylized"></a>
+  </div>
+  <div class="nav-links">
+    <a href="/">Projects</a>
+    <a href="/illustrations" class="active">Illustrations</a>
+    <a href="/about">About me</a>
+  </div>
+</header>
+
+<!-- Body -->
+<body class="illustrations fortunes color-changing">
+
+<section>
+  <h1>Your 2027, told by my art</h1>
+  <div class="underline"></div>
+  <p>Every sticker is cut from one of my drawings. Peel one and get a fortune.</p>
+</section>
+
+<section id="stage">
+  <img id="big" src="./img/fortunes/sun.webp" alt="The sun" width="430" height="430">
+  <div aria-live="polite" aria-atomic="true">
+    <p id="who">The sun</p>
+    <p id="say">Tap a sticker to peel it and get a fortune.</p>
+  </div>
+  <button id="next" type="button">Peel one for me</button>
+</section>
+
+<section>
+  <h2>Sticker sheet <span id="n"></span></h2>
+  <div id="sheet"></div>
+  <p class="back"><a href="/illustrations">See the full illustrations</a></p>
+</section>
+
+<script>
+(function () {
+  var S = [["worm", "Halo worm", "You go viral as an actual worm. Bloodworms are shaking. Chloworm forever."], ["waffle", "Waffle, aka Mr. Handsome", "Mr. Handsome asks for a raise. He has not worked a day in his life."], ["pizza", "Birthday pizza", "Make a wish on a pizza slice. It shows up early, girl."], ["disco", "Disco ball", "You walk in and the dance floor says wahoo."], ["coconut", "Coconut, aka Pretty Girl", "Pretty Girl judges your outfit. She says legit yes. Barely."], ["toast", "Encouraging toast", "You R doing such a great job. The toast said it first."], ["marg", "Two-straw marg", "Two straws, one you. You do not share, queen."], ["abby", "Abby", "Abby breathes on you. Sweet, tangy, irresistible. Blessed for 7 years."], ["bakery", "The bakery", "You go in for one croissant and leave with the whole window."], ["butterfly", "Lucky Me butterfly", "Lucky you: good luck lands on you and refuses to leave."], ["jam", "Pick Me Up Jam", "The jar opens on the first try. Your power grows."], ["ladybug", "Shelter ladybug", "Rain comes. You already have the cutest umbrella."], ["shaker", "Sprinkle shaker", "You add sprinkles to something serious. It gets better."], ["oyster", "World is your oyster", "Don't forget: the world is your oyster. The pearl is already yours."], ["sun", "The sun", "You shine so hard the sun asks for your autograph. Let's gooo."]];
+  var T = ["blush", "lav", "sand", "peach"];
+  var $ = function (id) { return document.getElementById(id); };
+  var seen = {}, count = 0, cur = -1;
+  $("sheet").innerHTML = S.map(function (s, i) {
+    return '<button type="button" data-i="' + i + '" aria-label="Peel ' + s[1] + '"><img src="./img/fortunes/' + s[0] + '.webp" alt=""></button>';
+  }).join("");
+  var B = [].slice.call($("sheet").children);
+  function tally() { $("n").textContent = count + " of " + S.length + " peeled"; }
+  function peel(i) {
+    var s = S[i], b = $("big");
+    cur = i;
+    if (!seen[i]) { seen[i] = true; count++; }
+    b.src = "./img/fortunes/" + s[0] + ".webp"; b.alt = s[1];
+    b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
+    $("who").textContent = s[1]; $("say").textContent = s[2];
+    $("stage").className = T[i % T.length];
+    B.forEach(function (x, k) {
+      x.classList.toggle("done", !!seen[k]); x.classList.toggle("now", k === i);
+      x.setAttribute("aria-label", (seen[k] ? "Peeled: " : "Peel ") + S[k][1]);
+    });
+    tally();
+    $("next").textContent = count === S.length ? "Start a fresh sheet" : "Next sticker";
+  }
+  B.forEach(function (x, i) {
+    x.addEventListener("click", function () {
+      peel(i);
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      $("stage").scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
+    });
+  });
+  $("next").addEventListener("click", function () {
+    if (count === S.length) { seen = {}; count = 0; }
+    var i = (cur + 1) % S.length;
+    while (seen[i]) i = (i + 1) % S.length;
+    peel(i);
+  });
+  tally();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Sticker fortunes page. Builds on illustrations.css. */
+.fortunes #stage { background: #fff; border-radius: 16px; padding: 18px 18px 22px; align-items: center; text-align: center; transition: background .3s; }
+.fortunes #stage.blush { background: #FCE5E9; }
+.fortunes #stage.lav { background: #EBE8EF; }
+.fortunes #stage.sand { background: #F1E5D9; }
+.fortunes #stage.peach { background: #FCE3DC; }
+.fortunes #big { display: block; width: 100%; max-width: 430px; height: min(66vw, 290px); object-fit: contain; filter: drop-shadow(0 3px 3px rgba(60, 30, 50, .28)); }
+.fortunes #big.pop { animation: fortune-pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes fortune-pop { from { transform: scale(.55) rotate(-14deg); } to { transform: none; } }
+.fortunes #who { font-weight: 700; color: #6B5566; margin: 12px 0 2px; font-size: 16px; }
+.fortunes #say { font-weight: 600; font-size: 22px; line-height: 1.3; color: #13151A; margin: 0 auto 16px; max-width: 20em; min-height: 86px; }
+.fortunes #next { font: 700 17px/1.2 "Open Sans", sans-serif; min-height: 52px; padding: 0 34px; border-radius: 99px; border: 0; background: #13151A; color: #fff; cursor: pointer; }
+.fortunes h2 { display: flex; justify-content: space-between; align-items: baseline; }
+.fortunes #n { font-size: 16px; font-weight: 400; color: #5E6B81; }
+.fortunes #sheet { background: #fff; border-radius: 16px; padding: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.fortunes #sheet button { position: relative; aspect-ratio: 1; border: 0; border-radius: 16px; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; }
+.fortunes #sheet button:active { transform: scale(.94); }
+.fortunes #sheet img { width: 100%; height: 100%; object-fit: contain; padding: 4px; filter: drop-shadow(0 1px 2px rgba(60, 30, 50, .35)); }
+.fortunes #sheet .done { background: #FCE5E9; }
+.fortunes #sheet .done::after { content: "\2713"; position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; border-radius: 50%; background: #13151A; color: #fff; font: 700 14px/24px "Open Sans", sans-serif; text-align: center; }
+.fortunes #sheet .now { outline: 3px solid #A8475E; outline-offset: -1px; }
+.fortunes .back { margin-top: 20px; }
+.fortunes .back a { display: inline-flex; align-items: center; min-height: 44px; }
+.fortunes .to-fortunes { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+@media only screen and (min-width: 992px) {
+  .fortunes #stage, .fortunes #sheet { max-width: 640px; }
+  .fortunes #sheet { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .fortunes #big.pop { animation: none; } .fortunes #stage { transition: none; } }
