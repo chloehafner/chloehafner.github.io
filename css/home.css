@@ -46,40 +46,40 @@
 }
 
 .txt-md {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .txt-lg {
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .txt-xl {
-  font-size: 40px;
+  font-size: 38px;
 }
 
 .txt-xxl {
-  font-size: 52px;
+  font-size: 38px;
 }
 
 @media only screen and (min-width: 992px) {
   .txt-sm {
-    font-size: 26px;
+    font-size: 22px;
   }
 
   .txt-md {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .txt-lg {
-    font-size: 40px;
+    font-size: 38px;
   }
 
   .txt-xl {
-    font-size: 52px;
+    font-size: 38px;
   }
 
   .txt-xxl {
-    font-size: 60px;
+    font-size: 38px;
   }
 }
 .home {
@@ -129,28 +129,28 @@
   }
 }
 .home .bg-pink {
-  background: #FA92C4;
+  background: #DB3F85;
 }
 .home .bg-pink:hover {
-  background: #F962AB;
+  background: #C22A5E;
 }
 .home .bg-light-pink {
   background: #FA92C4B2;
 }
 .home .bg-light-pink:hover {
-  background: #F962AB;
+  background: #C22A5E;
 }
 .home .bg-green {
-  background: #8C8E1C;
+  background: #747617;
 }
 .home .bg-green:hover {
-  background: #BDC02B;
+  background: #5F6113;
 }
 .home .bg-light-green {
   background: #8C8E1B99;
 }
 .home .bg-light-green:hover {
-  background: #BDC02B;
+  background: #5F6113;
 }
 .home .intro {
   margin-top: 20px;

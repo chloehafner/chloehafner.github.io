@@ -46,36 +46,36 @@
 }
 
 .txt-md {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .txt-lg {
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .txt-xl {
-  font-size: 40px;
+  font-size: 38px;
 }
 
 .txt-xxl {
-  font-size: 52px;
+  font-size: 38px;
 }
 
 @media only screen and (min-width: 992px) {
   .txt-sm {
-    font-size: 26px;
+    font-size: 22px;
   }
   .txt-md {
-    font-size: 32px;
+    font-size: 30px;
   }
   .txt-lg {
-    font-size: 40px;
+    font-size: 38px;
   }
   .txt-xl {
-    font-size: 52px;
+    font-size: 38px;
   }
   .txt-xxl {
-    font-size: 60px;
+    font-size: 38px;
   }
 }
 /***
@@ -110,7 +110,7 @@ h1 {
 }
 @media only screen and (min-width: 992px) {
   h1 {
-    font-size: 35px;
+    font-size: 38px;
     line-height: 44px;
   }
 }
@@ -127,13 +127,13 @@ h2 {
 }
 
 h3 {
-  font-size: 20px;
+  font-size: 18px;
   line-height: 24px;
   letter-spacing: 0.1em;
 }
 @media only screen and (min-width: 992px) {
   h3 {
-    font-size: 25px;
+    font-size: 22px;
     line-height: 32px;
   }
 }
@@ -146,7 +146,7 @@ h4 {
 }
 @media only screen and (min-width: 992px) {
   h4 {
-    font-size: 25px;
+    font-size: 22px;
   }
 }
 
@@ -165,7 +165,7 @@ h5 {
 
 p {
   font-weight: 400;
-  font-size: 14px;
+  font-size: 16px;
 }
 p.caps {
   font-weight: 600;
@@ -176,10 +176,10 @@ p.caps {
 }
 @media only screen and (min-width: 992px) {
   p {
-    font-size: 26px;
+    font-size: 22px;
   }
   p.caps {
-    font-size: 24px;
+    font-size: 22px;
     line-height: 32px;
     margin-bottom: 24px;
   }
@@ -255,7 +255,7 @@ p {
     max-width: 205px;
   }
   .header-wrapper .nav-links {
-    font-size: 20px;
+    font-size: 18px;
     flex-flow: row;
     margin-top: 0;
     margin-right: 5px;
@@ -323,6 +323,38 @@ body {
   }
   .desktop-only {
     display: unset;
+  }
+}
+
+/* Phone menu links: at least 44px tall */
+@media only screen and (max-width: 991px) {
+  .header-wrapper .nav-links {
+    margin-top: 0;
+  }
+  .header-wrapper .nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 44px;
+    padding-bottom: 0;
+  }
+}
+
+/* Keyboard focus */
+a:focus-visible, button:focus-visible, video:focus-visible {
+  outline: 3px solid #13151A;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Respect the "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body.color-changing {
+    animation: none;
+    background-color: #FEF5F9;
   }
 }
 

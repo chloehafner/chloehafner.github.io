@@ -46,40 +46,40 @@
 }
 
 .txt-md {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .txt-lg {
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .txt-xl {
-  font-size: 40px;
+  font-size: 38px;
 }
 
 .txt-xxl {
-  font-size: 52px;
+  font-size: 38px;
 }
 
 @media only screen and (min-width: 992px) {
   .txt-sm {
-    font-size: 26px;
+    font-size: 22px;
   }
 
   .txt-md {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .txt-lg {
-    font-size: 40px;
+    font-size: 38px;
   }
 
   .txt-xl {
-    font-size: 52px;
+    font-size: 38px;
   }
 
   .txt-xxl {
-    font-size: 60px;
+    font-size: 38px;
   }
 }
 .about .header-wrapper {
@@ -111,7 +111,7 @@
   width: 95px;
   border-radius: 3px;
   margin-bottom: 14px;
-  border: 3px solid #FA92C4;
+  border: 3px solid #DB3F85;
 }
 @media only screen and (min-width: 992px) {
   .about .underline {
@@ -173,7 +173,7 @@
   }
   .about .tiles img, .about .tiles p {
     width: 240px;
-    font-size: 17px;
+    font-size: 18px;
     margin: 20px auto auto;
   }
 }

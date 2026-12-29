@@ -32,7 +32,7 @@ h1 {
   font-size:   22px;
   line-height: 32px;
   @media only screen and (min-width: $bp-desktop) {
-    font-size:   35px;
+    font-size:   38px;
     line-height: 44px;
   }
 }
@@ -47,12 +47,12 @@ h2 {
 }
 
 h3 {
-  font-size:      20px;
+  font-size:      18px;
   line-height:    24px;
   letter-spacing: 0.1em;
 
   @media only screen and (min-width: $bp-desktop) {
-    font-size:   25px;
+    font-size:   22px;
     line-height: 32px;
   }
 }
@@ -64,7 +64,7 @@ h4 {
   letter-spacing: -0.02em;
 
   @media only screen and (min-width: $bp-desktop) {
-    font-size: 25px;
+    font-size: 22px;
   }
 }
 
@@ -82,7 +82,7 @@ h5 {
 
 p {
   font-weight: 400;
-  font-size:   14px;
+  font-size:   16px;
 
   &.caps {
     font-weight:    600;
@@ -93,10 +93,10 @@ p {
   }
 
   @media only screen and (min-width: $bp-desktop) {
-    font-size: 26px;
+    font-size: 22px;
 
     &.caps {
-      font-size:     24px;
+      font-size:     22px;
       line-height:   32px;
       margin-bottom: 24px;
     }
@@ -183,7 +183,7 @@ p {
     }
 
     .nav-links {
-      font-size:    20px;
+      font-size:    18px;
       flex-flow:    row;
       margin-top:   0;
       margin-right: 5px;
@@ -239,4 +239,36 @@ body {
 @media only screen and (min-width: $bp-desktop) {
   .mobile-only {display: none;}
   .desktop-only {display: unset;}
+}
+
+/* Phone menu links: at least 44px tall */
+@media only screen and (max-width: 991px) {
+  .header-wrapper .nav-links {
+    margin-top: 0;
+  }
+  .header-wrapper .nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 44px;
+    padding-bottom: 0;
+  }
+}
+
+/* Keyboard focus */
+a:focus-visible, button:focus-visible, video:focus-visible {
+  outline: 3px solid #13151A;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Respect the "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  body.color-changing {
+    animation: none;
+    background-color: #FEF5F9;
+  }
 }

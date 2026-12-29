@@ -46,36 +46,36 @@
 }
 
 .txt-md {
-  font-size: 24px;
+  font-size: 22px;
 }
 
 .txt-lg {
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .txt-xl {
-  font-size: 40px;
+  font-size: 38px;
 }
 
 .txt-xxl {
-  font-size: 52px;
+  font-size: 38px;
 }
 
 @media only screen and (min-width: 992px) {
   .txt-sm {
-    font-size: 26px;
+    font-size: 22px;
   }
   .txt-md {
-    font-size: 32px;
+    font-size: 30px;
   }
   .txt-lg {
-    font-size: 40px;
+    font-size: 38px;
   }
   .txt-xl {
-    font-size: 52px;
+    font-size: 38px;
   }
   .txt-xxl {
-    font-size: 60px;
+    font-size: 38px;
   }
 }
 .project {
@@ -256,7 +256,7 @@
   }
   .project.house-numbers #current-design .question {
     margin-bottom: 24px;
-    font-size: 25px;
+    font-size: 22px;
   }
   .project.house-numbers #current-design ul {
     margin-bottom: 60px;
@@ -270,7 +270,7 @@
 }
 @media only screen and (min-width: 992px) {
   .project.house-numbers #current-design p b, .project.house-numbers #wireframes p b {
-    font-size: 25px;
+    font-size: 22px;
   }
   .project.house-numbers #current-design .image, .project.house-numbers #wireframes .image {
     max-width: 900px;
@@ -299,7 +299,7 @@
     max-width: 460px;
   }
   .project.house-numbers #usability-testing li {
-    font-size: 24px;
+    font-size: 22px;
   }
 }
 .project.house-numbers #user-centered .double-image {
@@ -383,7 +383,7 @@
 .project ul li {
   color: #5E6B81;
   font-weight: 400;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 18px;
   margin-bottom: 8px;
 }
@@ -612,7 +612,7 @@
   .project #current-design .answer {
     margin-top: 45px;
     margin-bottom: 45px;
-    font-size: 20px;
+    font-size: 18px;
   }
   .project #current-design h3 {
     margin-bottom: 32px;
@@ -765,7 +765,7 @@
     height: 512px;
   }
   .project #pain-points .image p {
-    font-size: 20px;
+    font-size: 18px;
     text-transform: uppercase;
     font-weight: 500;
   }
@@ -788,7 +788,7 @@
   max-width: 322px;
 }
 .project #takeaways a {
-  font-size: 20px;
+  font-size: 18px;
   text-align: center;
   margin-bottom: 42px;
   margin-top: 56px;
