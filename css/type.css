@@ -156,3 +156,8 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .illustrations .tease img { display: block; width: 100%; height: auto; border-radius: 16px; }
 @media only screen and (min-width: 600px) { .illustrations .tease li { width: 25%; } }
 @media only screen and (min-width: 992px) { .illustrations .swipe img { height: 420px; max-height: none; } }
+
+/* Home: one plain line that says what I do */
+.home .intro .role { margin-bottom: 4px !important; }
+.home .intro .role, .home .intro .plain { text-wrap: balance; }
+.home .intro .plain { font-size: var(--body); line-height: 1.55; color: #13151A; max-width: 34em; margin: 0 0 20px; }
