@@ -142,11 +142,11 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .illustrations .bar h2, .illustrations .stickers h2 { margin: 0; }
 .illustrations .arrows[hidden] { display: none; }
 .illustrations .arrows button { width: 48px; height: 48px; margin-left: 8px; padding: 0 0 4px; border: 2px solid #7A4F35; border-radius: 50%; background: #FFFFFF; color: #13151A; font: 700 26px/1 "Open Sans", sans-serif; cursor: pointer; touch-action: manipulation; }
-.illustrations .arrows button:disabled { opacity: .35; cursor: default; }
+.illustrations .arrows button[aria-disabled=true] { opacity: .35; cursor: default; }
 .illustrations .swipe { display: flex; margin: 0; padding: 0 0 8px; list-style: none; overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
 .illustrations .swipe li { flex: none; margin: 0 16px 0 0; scroll-snap-align: start; }
 .illustrations .swipe li:last-child { margin-right: 0; }
-.illustrations .swipe img { display: block; width: auto; height: 62vw; max-height: 300px; max-width: none; border-radius: 16px; }
+.illustrations .swipe img { display: block; width: auto; height: 58vw; max-height: 300px; max-width: none; border-radius: 16px; }
 .illustrations .swipe figure, .illustrations .tease figure { margin: 0; }
 .illustrations .swipe figcaption, .illustrations .tease figcaption { margin-top: 8px; font-size: var(--small); line-height: var(--small-line); }
 .illustrations .swipe:focus-visible, .illustrations .arrows button:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }

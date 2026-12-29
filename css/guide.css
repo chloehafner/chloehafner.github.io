@@ -14,3 +14,4 @@
 .guide .numbers li { padding: 12px 0; border-bottom: 1px solid #D3C5CB; max-width: 680px; }
 .guide .numbers a { display: table; padding: 10px 0; font-weight: 700; }
 .guide a:focus-visible { outline: 3px solid #7A4F35; outline-offset: 3px; }
+.guide > section > p a { display: inline-block; padding: 10px 0; }

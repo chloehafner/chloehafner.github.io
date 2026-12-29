@@ -6,8 +6,8 @@
   var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   bar.hidden = false;
   function update() {
-    buttons[0].disabled = list.scrollLeft < 4;
-    buttons[1].disabled = list.scrollLeft + list.clientWidth > list.scrollWidth - 4;
+    buttons[0].setAttribute("aria-disabled", list.scrollLeft < 4);
+    buttons[1].setAttribute("aria-disabled", list.scrollLeft + list.clientWidth > list.scrollWidth - 4);
   }
   function go(dir) {
     var items = list.children, from = list.scrollLeft, edge = list.getBoundingClientRect().left, target = null;
