@@ -134,3 +134,4 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .project .next a.pop-btn.light, .project .next a.pop-btn.light:visited { color: #13151A; }
 .project .next .top { display: inline-flex; align-items: center; height: 48px; }
 .fine { margin: 24px 0 16px; font-size: var(--small) !important; line-height: var(--small-line) !important; color: #5E5560; }
+@media only screen and (max-width: 991px) { .about #social .fine { text-align: left; } }
