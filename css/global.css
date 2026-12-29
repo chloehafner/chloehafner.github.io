@@ -326,4 +326,15 @@ body {
   }
 }
 
+/* Keyboard focus and reduced motion */
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #13151A;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .color-changing { animation: none; background-color: #FEF5F9; }
+}
+
 /*# sourceMappingURL=global.css.map */
