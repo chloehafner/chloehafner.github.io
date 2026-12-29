@@ -108,3 +108,9 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .pop .facts li { margin: 0; padding: 16px 0; border-top: 1px solid #E3D7D6; }
 .pop .facts li:first-child { border-top: 0; }
 .pop .facts b { display: block; margin-bottom: 4px; color: #7A4F35; font-size: 16px; line-height: 24px; }
+
+/* Sideways iPads: wide case study pictures and videos stay inside the page */
+.project #video video { max-width: min(1000px, calc(100vw - 64px)) !important; }
+@media only screen and (min-width: 992px) and (max-width: 1160px) {
+  .project.house-numbers #user-centered img { max-width: 43vw; }
+}
