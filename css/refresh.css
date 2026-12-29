@@ -30,6 +30,8 @@ body.project a[href="#cover"] { display: inline-flex; align-items: center; min-h
 .home #social { text-align: center; }
 @media only screen and (min-width: 992px) {
   body { padding-top: 16px; }
+  /* Readable line length on desktop: about 75 characters */
+  body.project .section > p, body.project .text > p, body.about section:not(#social):not(#profile) > p { max-width: 720px; }
   .header-wrapper { margin-bottom: 24px; }
   .header-wrapper .logo { max-width: 150px; }
   .header-wrapper .nav-links a { justify-content: flex-start; }
