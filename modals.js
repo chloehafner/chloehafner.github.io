@@ -2,9 +2,9 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var text = {
-    ux: "Hi Chloe! I saw your site and I'd love to talk about UX work.",
-    art: "Hi Chloe! I saw your illustrations and I'd love to talk about one.",
-    hi: "Hi Chloe! I saw your site and wanted to say hi."
+    ux: "Hi Chloe, I saw your portfolio and would like to talk about a UX role.",
+    art: "Hi Chloe, I saw your illustrations and would like to talk about a project.",
+    hi: "Hi Chloe, I saw your portfolio and wanted to connect."
   };
   document.querySelectorAll("[data-open]").forEach(function (b) {
     b.addEventListener("click", function () {

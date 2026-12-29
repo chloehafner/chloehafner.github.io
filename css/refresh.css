@@ -1,0 +1,33 @@
+/* Refresh v02: tighter spacing, bigger tap targets, readable text, stronger contrast.
+   Loaded last on every page so the original styles stay untouched. */
+
+/* Menu and logo: 44px tap targets */
+.header-wrapper .logo a { display: block; height: auto; }
+.header-wrapper .nav-links { margin-top: 0; }
+.header-wrapper .nav-links a { display: flex; align-items: center; justify-content: flex-end; min-height: 44px; }
+
+/* Project tiles: white icon on pink now passes 3 to 1 */
+.home .bg-pink { background: #F754A3; }
+.home .bg-light-pink { background: #F754A3B2; }
+.home .bg-pink:hover, .home .bg-light-pink:hover { background: #F63290; }
+
+/* Case studies: no text under 16px on phones */
+@media only screen and (max-width: 991px) {
+  body.project ul li, body.project ol li { font-size: 16px; line-height: 24px; }
+}
+body.project a[href="#cover"] { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Homepage: work shows on the first screen */
+.home .intro { margin-bottom: 36px; }
+@media only screen and (max-width: 360px) {
+  .home .intro h1 { font-size: 32px; line-height: 36px; letter-spacing: -2px; }
+}
+@media only screen and (min-width: 992px) {
+  body { padding-top: 16px; }
+  .header-wrapper { margin-bottom: 24px; }
+  .header-wrapper .logo { max-width: 150px; }
+  .header-wrapper .nav-links a { justify-content: flex-start; }
+  .home .intro { margin-top: 0; margin-bottom: 48px; }
+  .home .intro h1 { font-size: 60px; line-height: 68px; letter-spacing: -4px; }
+  .home .intro .role { margin-top: 16px; }
+}
