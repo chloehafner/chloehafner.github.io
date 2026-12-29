@@ -56,7 +56,6 @@
 <section>
   <h1>Your 2027, told by my art</h1>
   <div class="underline"></div>
-  <p>Every sticker is cut from one of my drawings. Peel one and get a fortune.</p>
 </section>
 
 <section id="stage">
@@ -66,18 +65,17 @@
     <p id="say">Tap a sticker to peel it and get a fortune.</p>
   </div>
   <button id="next" type="button">Peel one for me</button>
+  <p id="n"></p>
 </section>
 
 <section>
-  <h2>Sticker sheet <span id="n"></span></h2>
-  <div id="sheet"></div>
-  <p class="back"><a href="/illustrations">See the full illustrations</a></p>
+  <div id="sheet" role="group" aria-label="Sticker sheet"></div>
+  <p class="back">More art on Instagram: <a href="https://www.instagram.com/chloworm97/" target="_blank" rel="noopener noreferrer">@chloworm97</a></p>
 </section>
 
 <script>
 (function () {
   var S = [["worm", "Halo worm", "You go viral as an actual worm. Bloodworms are shaking. Chloworm forever."], ["waffle", "Waffle, aka Mr. Handsome", "Mr. Handsome asks for a raise. He has not worked a day in his life."], ["pizza", "Birthday pizza", "Make a wish on a pizza slice. It shows up early, girl."], ["disco", "Disco ball", "You walk in and the dance floor says wahoo."], ["coconut", "Coconut, aka Pretty Girl", "Pretty Girl judges your outfit. She says legit yes. Barely."], ["toast", "Encouraging toast", "You R doing such a great job. The toast said it first."], ["marg", "Two-straw marg", "Two straws, one you. You do not share, queen."], ["abby", "Abby", "Abby breathes on you. Sweet, tangy, irresistible. Blessed for 7 years."], ["bakery", "The bakery", "You go in for one croissant and leave with the whole window."], ["butterfly", "Lucky Me butterfly", "Lucky you: good luck lands on you and refuses to leave."], ["jam", "Pick Me Up Jam", "The jar opens on the first try. Your power grows."], ["ladybug", "Shelter ladybug", "Rain comes. You already have the cutest umbrella."], ["shaker", "Sprinkle shaker", "You add sprinkles to something serious. It gets better."], ["oyster", "World is your oyster", "Don't forget: the world is your oyster. The pearl is already yours."], ["sun", "The sun", "You shine so hard the sun asks for your autograph. Let's gooo."]];
-  var T = ["blush", "lav", "sand", "peach"];
   var $ = function (id) { return document.getElementById(id); };
   var seen = {}, count = 0, cur = -1;
   $("sheet").innerHTML = S.map(function (s, i) {
@@ -92,7 +90,6 @@
     b.src = "./img/fortunes/" + s[0] + ".webp"; b.alt = s[1];
     b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
     $("who").textContent = s[1]; $("say").textContent = s[2];
-    $("stage").className = T[i % T.length];
     B.forEach(function (x, k) {
       x.classList.toggle("done", !!seen[k]); x.classList.toggle("now", k === i);
       x.setAttribute("aria-label", (seen[k] ? "Peeled: " : "Peel ") + S[k][1]);
