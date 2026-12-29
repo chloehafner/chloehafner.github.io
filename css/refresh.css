@@ -164,3 +164,7 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 
 /* One heart sticker after "Heart for people" */
 .home .intro h1 .h1-sticker { display: inline-block; height: 0.95em; width: auto; max-width: none; vertical-align: -0.12em; margin-left: 0.1em; transform: rotate(8deg); filter: drop-shadow(0 1px 1px rgba(60, 30, 50, .3)); }
+
+/* Worked-with line above the rights line */
+.rights .worked { color: #13151A; max-width: 40em; margin: 0 auto 12px; }
+.pop .acts a.pop-btn.light, .pop .acts a.pop-btn.light:visited, .pop .acts a.pop-btn.light:hover { color: #13151A; }
