@@ -1,0 +1,27 @@
+/* Pop-ups: quick version + say hi. They only open when a visitor taps. */
+.pop-btn{font:700 17px/1.2 "Open Sans",sans-serif;min-height:48px;padding:0 24px;border-radius:99px;border:2px solid #13151A;background:#13151A;color:#fff;cursor:pointer}
+.pop-btn.light{background:#fff;color:#13151A}
+.home .intro .pop-btn{margin-top:8px}
+.pop{border:0;padding:0 22px 22px;margin:auto;width:min(400px,calc(100% - 40px));max-height:calc(100dvh - 24px);overflow:auto;background:linear-gradient(#FEF5F9,#FCEEED);color:#13151A;border-radius:28px;box-shadow:0 0 0 5px #FA92C4,0 18px 44px rgba(40,10,30,.35);font:17px/1.5 "Open Sans",sans-serif}
+.pop::backdrop{background:rgba(20,10,16,.55)}
+.pop h2{font-size:26px;line-height:1.2;margin:6px 0 8px}
+.pop p{font-size:17px;line-height:1.5;margin:0 0 14px}
+.pop .top{display:flex;justify-content:space-between;align-items:flex-start;padding-top:14px}
+.pop .top img{width:84px;height:auto}
+.pop .x{width:44px;height:44px;margin-right:-10px;border:0;background:none;font-size:20px;color:#13151A;cursor:pointer}
+.pop .card{display:block;background:#fff;border-radius:16px;padding:12px 16px;margin-bottom:10px;text-decoration:none;color:#13151A;border:2px solid #fff;font-size:16px;line-height:1.45}
+.pop .card:hover{border-color:#FA92C4}
+.pop .card b{display:block}
+.pop .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;border:0}
+.pop .chips legend{padding:0;margin-bottom:8px;font-weight:700}
+.pop .chips button{min-height:46px;padding:0 16px;border-radius:99px;border:2px solid #B98AA0;background:#fff;color:#13151A;font:600 16px/1 "Open Sans",sans-serif;cursor:pointer}
+.pop .chips button[aria-pressed=true]{background:#13151A;border-color:#13151A;color:#fff}
+.pop textarea{box-sizing:border-box;width:100%;padding:12px;border:1px solid #8A6B7A;border-radius:14px;background:#fff;color:#13151A;font:16px/1.45 "Open Sans",sans-serif;resize:vertical}
+.pop label{display:block;font-weight:700;margin-bottom:6px}
+.pop .acts{display:grid;gap:10px;margin-top:14px}
+.pop .acts .pop-btn{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 16px}
+.pop .acts a.pop-btn,.pop .acts a.pop-btn:visited,.pop .acts a.pop-btn:hover{color:#fff}
+.pop [role=status]{min-height:24px;margin:10px 0 0;font-size:16px;text-align:center}
+.pop :focus-visible,.pop-btn:focus-visible{outline:3px solid #A8475E;outline-offset:3px}
+.home .intro .role{font-size:18px;line-height:28px;font-weight:600;color:#13151A;margin:12px 0 14px}
+@media only screen and (min-width:992px){.home .intro .role{font-size:26px;margin-left:25px}.home .intro .pop-btn{margin-left:25px}}

@@ -195,9 +195,7 @@
     margin-bottom: 130px;
   }
 }
-.home .intro .keep {
-  white-space: nowrap;
-}
+
 .home .tiles {
   display: flex;
   flex-flow: row wrap;

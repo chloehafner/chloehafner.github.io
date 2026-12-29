@@ -1,0 +1,67 @@
+/* Refresh v02: tighter spacing, bigger tap targets, readable text, stronger contrast.
+   Loaded last on every page so the original styles stay untouched. */
+
+/* Menu and logo: 44px tap targets */
+.header-wrapper .logo a { display: block; height: auto; }
+.header-wrapper .nav-links { margin-top: 0; }
+.header-wrapper .nav-links a { display: flex; align-items: center; justify-content: flex-end; min-height: 44px; }
+
+/* Project tiles: rose and ember from the design system, icons pass 3 to 1 */
+.home .bg-pink { background: #A8475E; }
+.home .bg-light-pink { background: #A8475E4D; }
+.home .bg-pink:hover, .home .bg-light-pink:hover { background: #8E3A4E; }
+
+/* Case studies: no text under 16px on phones */
+@media only screen and (max-width: 991px) {
+  body.project ul li, body.project ol li { font-size: 16px; line-height: 24px; }
+}
+body.project a[href="#cover"] { display: inline-flex; align-items: center; min-height: 44px; }
+
+.home .bg-green { background: #DA532C; }
+.home .bg-light-green { background: #DA532C4D; }
+.home .bg-green:hover, .home .bg-light-green:hover { background: #B03F1C; }
+
+/* Homepage: work shows on the first screen */
+.home .intro { margin-bottom: 36px; }
+@media only screen and (max-width: 991px) {
+  .home .intro { margin-bottom: 28px; }
+  .home #social p { margin-bottom: 16px; }
+}
+.home #social { text-align: center; }
+@media only screen and (min-width: 992px) {
+  body { padding-top: 16px; }
+  .header-wrapper { margin-bottom: 24px; }
+  .header-wrapper .logo { max-width: 150px; }
+  .header-wrapper .nav-links a { justify-content: flex-start; }
+  .home .intro { margin-top: 0; margin-bottom: 48px; }
+  .home .intro h1 { font-size: 48px; line-height: 58px; letter-spacing: -0.04em; }
+  .home .intro .role { margin-top: 16px; margin-left: 0; font-size: 22px; }
+  .home .intro .pop-btn { margin-left: 0; }
+  .home #social { margin-bottom: 72px; }
+  .home #social p { margin-top: 56px; margin-bottom: 16px; }
+}
+
+/* Touch: 48px targets, 8px spacing steps, room for the iPhone home bar */
+a, button { touch-action: manipulation; }
+.header-wrapper .nav-links a { min-height: 48px; padding-bottom: 0; }
+.pop { box-sizing: border-box; }
+.pop .x { width: 48px; height: 48px; }
+.pop .chips button { min-height: 48px; }
+#social a { display: inline-block; padding: 10px 6px; margin: -10px -6px; }
+@media only screen and (max-width: 991px) {
+  .header-wrapper .nav-links a { padding-left: 16px; }
+  .home .header-wrapper { margin-bottom: 24px; }
+  .home .intro { margin-top: 0; margin-bottom: 32px; }
+  .home .intro .role { margin: 8px 0 16px; }
+  .home .intro .pop-btn { margin-top: 0; }
+  .home .tiles { gap: 24px; }
+  .home #social p { margin-top: 40px; margin-bottom: 24px; }
+  .home { margin-bottom: calc(32px + env(safe-area-inset-bottom)); }
+}
+/* No stuck hover colors after a tap */
+@media (hover: none) {
+  .home .bg-pink:hover { background: #A8475E; }
+  .home .bg-light-pink:hover { background: #A8475E4D; }
+  .home .bg-green:hover { background: #DA532C; }
+  .home .bg-light-green:hover { background: #DA532C4D; }
+}
