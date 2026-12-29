@@ -54,7 +54,8 @@ a, button { touch-action: manipulation; }
   .home .intro { margin-top: 0; margin-bottom: 32px; }
   .home .intro .role { margin: 8px 0 16px; }
   .home .intro .pop-btn { margin-top: 0; }
-  .home .tiles { gap: 24px; }
+  .home .tiles .image-outer { margin-right: 16px; }
+  .home .tiles .tile { margin-bottom: 24px; }
   .home #social p { margin-top: 40px; margin-bottom: 24px; }
   .home { margin-bottom: calc(32px + env(safe-area-inset-bottom)); }
 }
@@ -88,7 +89,7 @@ a, button { touch-action: manipulation; }
 .home .bg-light-art { background: #6B55664D; }
 .home .tiles img.art { width: auto; height: auto; max-width: 84px; max-height: 84px; }
 @media only screen and (min-width: 992px) {
-  .home .tiles { gap: 50px; }
+  .home .tiles { justify-content: space-between; }
   .home .tiles .image-outer { width: 300px; height: 300px; }
   .home .tiles .image { width: 268px; height: 268px; }
   .home .tiles h2, .home .tiles p { max-width: 300px; }
@@ -101,3 +102,55 @@ a, button { touch-action: manipulation; }
   .home .tiles img { max-width: 50px; max-height: 50px; }
   .home .tiles img.art { max-width: 74px; max-height: 74px; }
 }
+
+/* About: North Star timeline. The sun marks the open stop. */
+.about .star { display: flex; align-items: center; margin: 8px 0 32px; }
+.about .star img { flex: none; width: 96px; height: auto; margin-right: 16px; }
+.about .star p { margin: 0; color: #13151A; font-weight: 700; font-size: 22px; line-height: 30px; text-wrap: balance; }
+.about .path-title { font-size: 18px; line-height: 26px; letter-spacing: 0; font-weight: 700; margin-bottom: 8px; }
+.about .path { list-style: none; margin: 0; padding: 0; }
+.about .path li { display: flow-root; position: relative; padding-left: 52px; }
+.about .path li::before { content: ""; position: absolute; left: 19px; top: 0; bottom: 0; width: 2px; background: #E3D7D6; }
+.about .path li:first-child::before { top: 36px; }
+.about .path li:last-child::before { bottom: auto; height: 36px; }
+.about .path li::after { content: ""; position: absolute; left: 14px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #A8475E; }
+.about .path li:not(.closing):has(details[open])::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
+.about .path li.on::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes sunrise { from { transform: scale(.3) rotate(-60deg); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .about .path li::after { animation: none !important; } }
+.about .path summary { display: flex; flex-direction: column; justify-content: center; position: relative; min-height: 72px; padding-right: 40px; list-style: none; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.about .path summary::-webkit-details-marker { display: none; }
+.about .path summary::after { content: ""; position: absolute; right: 12px; top: 50%; width: 9px; height: 9px; margin-top: -8px; border: solid #A8475E; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .28s, margin .28s; }
+.about .path li:not(.closing) details[open] summary::after { margin-top: -3px; transform: rotate(-135deg); }
+.about .path summary { scroll-margin-top: 16px; }
+.about .path summary:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; border-radius: 4px; }
+.about .path .when { font-size: 16px; line-height: 22px; color: #5E6B81; }
+.about .path .what { font-size: 18px; line-height: 26px; font-weight: 700; color: #13151A; }
+.about .path details p { margin: 0 0 12px; max-width: 620px; }
+.about .path details a { display: inline-flex; align-items: center; min-height: 48px; padding: 0; margin: -8px 0 8px; font-size: 18px; }
+@media only screen and (min-width: 992px) {
+  .about .star img { width: 128px; margin-right: 24px; }
+  .about .star p { font-size: 30px; line-height: 38px; }
+}
+
+/* Older iPhones: keep closed pop-ups hidden, and float open ones */
+dialog.pop:not([open]) { display: none; }
+dialog.pop.basic { position: fixed; top: 12px; left: 0; right: 0; z-index: 10; }
+
+/* Large text on a small phone: nothing touches the edge */
+@media only screen and (max-width: 330px) {
+  .home .tiles .image-outer { width: 80px; height: 80px; margin-right: 12px; }
+  .home .tiles .image { width: 70px; height: 70px; }
+  .home .tiles img { max-width: 36px; max-height: 36px; }
+  .home .tiles img.art { max-width: 52px; max-height: 52px; }
+  .about .star img { width: 72px; margin-right: 12px; }
+  .about .star p { font-size: 18px; line-height: 26px; }
+}
+
+/* Older iPads: spacing that does not rely on flex gap */
+.illustrations .tiles .tile { margin-bottom: 20px; }
+.illustrations .tiles { gap: 0; }
+@media only screen and (min-width: 992px) { .illustrations .tiles .tile { flex-basis: 31%; margin-bottom: 30px; } }
+.pop .chips { display: block; }
+.pop .chips button { margin: 0 8px 8px 0; }
+@media only screen and (max-width: 991px) { .about #profile img { max-width: min(56vw, 280px); } }

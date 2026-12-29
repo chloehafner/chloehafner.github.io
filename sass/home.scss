@@ -249,7 +249,6 @@ $icon-size-desktop:          165px;
   }
   .home .tiles {
     flex-flow: column;
-    gap: 20px;
   }
   .home .tiles a {
     padding-bottom: 0;
@@ -257,7 +256,6 @@ $icon-size-desktop:          165px;
   .home .tiles .tile {
     flex-flow: row;
     align-items: center;
-    gap: 16px;
     margin-bottom: 0;
   }
   .home .tiles .image-outer {
@@ -289,6 +287,7 @@ $icon-size-desktop:          165px;
 
 /* Polish: headline scales to three clean lines, edges line up */
 .home .intro h1 {
+  font-size: 24px;
   font-size: clamp(20px, 6.2vw, 30px);
   line-height: 1.2;
   letter-spacing: -0.04em;
@@ -317,7 +316,6 @@ $icon-size-desktop:          165px;
   }
   .home .tiles {
     justify-content: flex-start;
-    gap: 96px;
   }
   .home .tiles h2, .home .tiles p {
     max-width: 340px;

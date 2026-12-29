@@ -6,15 +6,17 @@
     art: "Hi Chloe, I saw your illustrations and would like to talk about a project.",
     hi: "Hi Chloe, I saw your portfolio and wanted to connect."
   };
+  function show(d) { if (d.showModal) d.showModal(); else { d.classList.add("basic"); d.setAttribute("open", ""); } }
+  function hide(d) { if (d.close) d.close(); else d.removeAttribute("open"); }
   document.querySelectorAll("[data-open]").forEach(function (b) {
     b.addEventListener("click", function () {
-      document.querySelectorAll("dialog[open]").forEach(function (d) { d.close(); });
-      $(b.dataset.open).showModal();
+      document.querySelectorAll("dialog[open]").forEach(function (d) { hide(d); });
+      show($(b.dataset.open));
     });
   });
   document.querySelectorAll("dialog.pop").forEach(function (d) {
-    d.querySelector(".x").addEventListener("click", function () { d.close(); });
-    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    d.querySelector(".x").addEventListener("click", function () { hide(d); });
+    d.addEventListener("click", function (e) { if (e.target === d) hide(d); });
   });
   var chips = document.querySelectorAll("#say-hi [data-topic]");
   chips.forEach(function (c) {
