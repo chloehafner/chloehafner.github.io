@@ -156,3 +156,11 @@ dialog.pop.basic { position: fixed; top: 12px; left: 0; right: 0; z-index: 10; }
 .pop .chips { display: block; }
 .pop .chips button { margin: 0 8px 8px 0; }
 @media only screen and (max-width: 991px) { .about #profile img { max-width: min(56vw, 280px); } }
+
+/* Rights line and art protection */
+.rights { margin: 48px 0 32px; text-align: center; }
+.rights p { font-size: var(--small, 16px) !important; line-height: var(--small-line, 24px) !important; color: #5E6B81; margin: 0; }
+img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+
+/* One heart sticker after "Heart for people" */
+.home .intro h1 .h1-sticker { display: inline-block; height: 0.95em; width: auto; max-width: none; vertical-align: -0.12em; margin-left: 0.1em; transform: rotate(8deg); filter: drop-shadow(0 1px 1px rgba(60, 30, 50, .3)); }
