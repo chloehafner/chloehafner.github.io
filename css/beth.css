@@ -16,11 +16,12 @@
 .project.beth .cards p { margin: 0; max-width: 420px; }
 
 .project.beth .options { display: flex; margin: 16px 0 8px; padding: 0 0 8px; list-style: none; overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
-.project.beth .options li { flex: none; width: 240px; margin: 0 16px 0 0; padding: 0; scroll-snap-align: start; }
+.project.beth .options li { flex: none; box-sizing: border-box; width: 300px; max-width: 88%; margin: 0 16px 0 0; padding: 0; scroll-snap-align: start; }
 .project.beth .options li::before { content: none; }
 .project.beth .options li:last-child { margin-right: 0; }
 .project.beth .options img { display: block; width: 100%; height: auto; border-radius: 16px; }
 .project.beth .options:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }
+.project.beth #testing h3 { font-weight: 700; }
 .project.beth .cap { margin: 0 0 32px; font-size: var(--small) !important; line-height: var(--small-line) !important; }
 
 .project.beth .note { box-sizing: border-box; max-width: 400px; margin: 16px 0 24px; padding: 20px 24px; background: #FCE3DC; border-radius: 4px 4px 20px 4px; box-shadow: 0 6px 16px rgba(19, 21, 26, .1); transform: rotate(-1.2deg); }
@@ -30,8 +31,8 @@
 @media only screen and (min-width: 768px) {
   .project.beth .glance, .project.beth .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .project.beth .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+  .project.beth .options li { width: calc((100% - 32px) / 3); max-width: 320px; }
 }
 @media only screen and (min-width: 992px) {
-  .project.beth .options li { width: 300px; margin-right: 24px; }
   .project.beth .glance { margin-top: 40px; padding: 24px 28px; column-gap: 32px; }
 }
