@@ -140,22 +140,31 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 /* Illustrations: one row to swipe, same height for every drawing */
 .illustrations .gallery .bar { display: flex; justify-content: space-between; align-items: center; min-height: 48px; margin: 16px 0 8px; }
 .illustrations .bar h2, .illustrations .stickers h2 { margin: 0; }
+.illustrations .bar h2 { text-wrap: balance; }
+.illustrations .arrows { flex: none; white-space: nowrap; }
 .illustrations .arrows[hidden] { display: none; }
 .illustrations .arrows button { width: 48px; height: 48px; margin-left: 8px; padding: 0 0 4px; border: 2px solid #7A4F35; border-radius: 50%; background: #FFFFFF; color: #13151A; font: 700 26px/1 "Open Sans", sans-serif; cursor: pointer; touch-action: manipulation; }
 .illustrations .arrows button[aria-disabled=true] { opacity: .35; cursor: default; }
 .illustrations .swipe { display: flex; margin: 0; padding: 0 0 8px; list-style: none; overflow-x: auto; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
 .illustrations .swipe li { flex: none; margin: 0 16px 0 0; scroll-snap-align: start; }
 .illustrations .swipe li:last-child { margin-right: 0; }
-.illustrations .swipe img { display: block; width: auto; height: 58vw; max-height: 300px; max-width: none; border-radius: 16px; }
+.illustrations .swipe img, .illustrations .swipe video { display: block; width: auto; height: 58vw; max-height: 300px; max-width: none; border-radius: 16px; }
 .illustrations .swipe figure, .illustrations .tease figure { margin: 0; }
 .illustrations .swipe figcaption, .illustrations .tease figcaption { margin-top: 8px; font-size: var(--small); line-height: var(--small-line); }
-.illustrations .swipe:focus-visible, .illustrations .arrows button:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }
+.illustrations .swipe:focus-visible, .illustrations .arrows button:focus-visible, .illustrations .play-box button:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }
 .illustrations .stickers { margin-top: 40px; }
 .illustrations .tease { display: flex; flex-wrap: wrap; margin: 16px -6px 0; padding: 0; list-style: none; }
 .illustrations .tease li { box-sizing: border-box; width: 50%; max-width: 180px; padding: 0 6px 12px; text-align: center; }
 .illustrations .tease img { display: block; width: 100%; height: auto; border-radius: 16px; }
 @media only screen and (min-width: 600px) { .illustrations .tease li { width: 25%; } }
-@media only screen and (min-width: 992px) { .illustrations .swipe img { height: 420px; max-height: none; } }
+@media only screen and (min-width: 992px) { .illustrations .swipe img, .illustrations .swipe video { height: 420px; max-height: none; } }
+.illustrations .swipe video { background: #FFFFFF; }
+.illustrations .play-box { position: relative; display: inline-block; vertical-align: top; }
+.illustrations .play-box video { cursor: pointer; }
+.illustrations .play-box button { -webkit-tap-highlight-color: transparent; position: absolute; right: 10px; bottom: 10px; width: 48px; height: 48px; padding: 0; border: 2px solid #7A4F35; border-radius: 50%; background: #FFFFFF; cursor: pointer; touch-action: manipulation; }
+.illustrations .play-box button::before { content: ""; position: absolute; left: 17px; top: 13px; border-style: solid; border-width: 9px 0 9px 14px; border-color: transparent transparent transparent #13151A; }
+.illustrations .play-box.on button::before { left: 15px; width: 4px; height: 16px; border-width: 0 5px; border-color: #13151A; }
+.illustrations .gallery + .gallery { margin-top: 32px; }
 
 /* Home: one plain line that says what I do */
 .home .intro .role { margin-bottom: 4px !important; }
