@@ -173,3 +173,41 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 .home .intro .scope { font-size: 18px; line-height: 28px; font-weight: 400; color: #13151A; margin: 0 0 16px; max-width: 30em; }
 .home .intro .role { margin-bottom: 4px; }
 @media only screen and (min-width: 992px) { .home .intro .scope { font-size: 20px; line-height: 30px; margin-left: 0; } }
+
+/* Signature footer v01 (Dec 29 2026): one sun, one line, one button at the bottom of every page. */
+.sig { margin: 64px 0 40px; padding: 0 16px; text-align: center; }
+.sig .sig-sun { display: block; width: 128px; height: auto; margin: 0 auto 4px; }
+.sig .sig-line { font-size: var(--h3, 22px) !important; line-height: var(--h3-line, 30px) !important; font-weight: 700; color: #13151A; margin: 0 0 20px; }
+.sig .pop-btn, .fx .pop-btn { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; font: 700 18px/1.2 "Open Sans", sans-serif; min-height: 56px; padding: 0 32px; border-radius: 99px; border: 2px solid #13151A; background: #13151A; color: #fff; text-decoration: none; cursor: pointer; box-shadow: 0 0 0 4px #D3C5CB; }
+.sig a.pop-btn, .sig a.pop-btn:visited, .sig a.pop-btn:hover { color: #fff; }
+.sig .pop-btn:focus-visible { outline: 3px solid #7A4F35; outline-offset: 6px; }
+.sig .sig-rights, .sig .fine { font-size: var(--small, 16px) !important; line-height: var(--small-line, 24px) !important; color: #5E5560; margin: 32px auto 0; max-width: 36em; text-align: center !important; }
+.sig .fine { margin-top: 8px; }
+.sig .fine a { display: inline-block; padding: 10px 2px; margin: -10px -2px; }
+.worked-about { margin: 40px 0 0; text-align: center; }
+.worked-about p { font-size: var(--small, 16px) !important; line-height: var(--small-line, 24px) !important; color: #13151A; max-width: 40em; margin: 0 auto; }
+/* Next project: one card, replaces three links. */
+.project .next { display: block; margin-bottom: 0; }
+.project .next .next-card { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center; box-sizing: border-box; width: 100%; max-width: 560px; margin: 0; padding: 16px 20px; background: #fff; border: 2px solid #E3D7D6; border-radius: 20px; text-decoration: none; color: #13151A; }
+.project .next .next-card .k { grid-column: 1; font-size: 16px; line-height: 22px; color: #5E5560; }
+.project .next .next-card b { grid-column: 1; font-size: 20px; line-height: 26px; font-weight: 700; }
+.project .next .next-card .arrow { grid-column: 2; grid-row: 1 / span 2; font-size: 28px; line-height: 1; }
+.project .next .next-card:hover { border-color: #7A4F35; }
+.project .next .next-card:focus-visible { outline: 3px solid #13151A; outline-offset: 3px; }
+
+/* Art page feature v01 (Dec 29 2026): sticker fortunes lead the page. */
+.illustrations .feature { margin-top: 8px; }
+.illustrations .fx { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; box-sizing: border-box; max-width: 720px; padding: 20px; background: #fff; border: 2px solid #E3D7D6; border-radius: 24px; text-decoration: none; color: #13151A; }
+.illustrations .fx:hover { border-color: #7A4F35; }
+.illustrations .fx:focus-visible { outline: 3px solid #13151A; outline-offset: 3px; }
+.illustrations .fx-art { display: flex; align-items: center; justify-content: center; flex: 1 1 220px; min-height: 120px; }
+.illustrations .fx-art img { width: auto; height: 104px; margin: 0 -8px; }
+.illustrations .fx-art img:nth-child(1) { transform: rotate(-8deg); }
+.illustrations .fx-art img:nth-child(2) { transform: rotate(6deg); position: relative; z-index: 1; height: 116px; }
+.illustrations .fx-art img:nth-child(3) { transform: rotate(-4deg); height: 84px; }
+.illustrations .fx-text { display: flex; flex-direction: column; align-items: flex-start; flex: 1 1 240px; gap: 16px; }
+.illustrations .fx h2 { margin: 0; font-size: var(--h2, 26px) !important; line-height: var(--h2-line, 34px) !important; text-wrap: balance; }
+.illustrations .fx .pop-btn { margin: 4px; }
+.illustrations .more-art { margin-top: 32px; }
+.illustrations .more-art p { margin: 0; }
+.illustrations .more-art a { display: inline-block; padding: 10px 2px; margin: -10px -2px; font-weight: 700; }
