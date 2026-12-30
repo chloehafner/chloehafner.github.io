@@ -240,3 +240,4 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 @media (prefers-reduced-motion: no-preference) { .pop a.card::after { transition: transform .22s ease-out; } }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) { .pop a.card:hover::after { transform: translateX(4px); } }
 .project .next .next-card .arrow { font-size: 40px; line-height: 32px; font-weight: 600; color: #7A4F35; }
+@media only screen and (max-width: 389px) { .home .brands li { min-width: 0; padding-left: 8px; padding-right: 8px; } .home .brands li.more { padding-left: 20px; padding-right: 20px; } }
