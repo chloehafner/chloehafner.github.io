@@ -46,6 +46,7 @@
   <meta property="og:url" content="https://chloehafner.com/about">
   <meta property="og:type" content="website">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://chloehafner.com/about", "mainEntity": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "jobTitle": "UX Designer", "url": "https://chloehafner.com/", "image": "https://chloehafner.com/img/about/chloe-web.jpg", "homeLocation": {"@type": "City", "name": "San Francisco", "containedInPlace": {"@type": "State", "name": "California"}}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "San Diego State University"}, "knowsAbout": ["UX design", "Healthcare UX", "Pharma UX", "Women's health", "Accessibility", "UX research"], "sameAs": ["https://www.linkedin.com/in/chloehafner"]}}</script>
+  <link rel="stylesheet" href="./css/modals.css?v=5">
 </head>
 <body class="about color-changing">
 
@@ -229,11 +230,23 @@
 <footer class="sig">
   <img class="sig-sun" src="./img/about/north-star.png" width="357" height="360" alt="Chloe Hafner">
   <p class="sig-line">Want to work together?</p>
-  <a class="pop-btn" href="./#say-hi">Get in touch</a>
+  <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
   <p class="sig-rights">© 2026 Chloe Hafner. All artwork and designs are my own. Please ask before using them.</p>
   <p class="fine">This site uses <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Analytics</a> to count visits.</p>
 </footer>
 <script src="./about-labels.js?v=2"></script>
 <script src="./protect.js"></script>
 
+<dialog class="pop" id="say-hi" aria-labelledby="hi-title">
+  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
+  <h2 id="hi-title">Get in touch</h2>
+  <label for="hi-note">Your message</label>
+  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
+  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
+  <div class="acts">
+    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
+  </div>
+  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
+</dialog>
+<script src="./modals.js?v=4"></script>
 </body>
