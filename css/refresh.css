@@ -215,3 +215,9 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 /* Motion v03 (Dec 29 2026): the slow background color change now updates about 3 times a second
    instead of on every frame. Each step is one shade or less, so it looks the same and phones do far less work. */
 .color-changing { animation-timing-function: steps(14, end); }
+
+/* Fortune buttons v01 (Dec 29 2026): pink, so the sticker game reads differently from the black "Get in touch" buttons.
+   White text on #CC1F70 is 5.25 to 1. */
+.illustrations .fx .pop-btn, body.fortunes #next { background: #CC1F70; border-color: #CC1F70; color: #fff; box-shadow: 0 0 0 4px #F7C5DC; }
+.illustrations .fx:active .pop-btn, body.fortunes #next:active { background: #A80F55; border-color: #A80F55; }
+@media (hover: hover) { .illustrations .fx:hover .pop-btn, body.fortunes #next:not(:active):hover { box-shadow: 0 0 0 6px #F7C5DC; } }
