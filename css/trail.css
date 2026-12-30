@@ -1,0 +1,54 @@
+/* About timeline, v02 (Dec 30 2026): a path you swipe, joined by one strand. Colors come from the strengths circles above it.
+   Scrolling is the browser's own, so it feels like every other swipe on the phone. */
+.about .trail-wrap { position: relative; }
+.about .trail { display: flex; list-style: none; margin: 0 -24px; padding: 8px 24px 16px; gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 24px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.about .trail::-webkit-scrollbar { display: none; }
+.about .trail:focus { outline: none; }
+.about .trail:focus-visible { outline: 3px solid #13151A; outline-offset: -3px; border-radius: 16px; }
+.about .trail > li { flex: 0 0 min(78vw, 300px); box-sizing: border-box; display: flex; flex-direction: column; position: relative; margin: 0; padding: 0; scroll-snap-align: start; }
+.about .trail > li::before { content: ""; position: absolute; left: 40px; right: -56px; top: 12px; height: 56px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 56' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-width='4' stroke-linecap='round'%3E%3Cpath stroke='%23E3D7D6' stroke-width='3' d='M20 14v28M40 6v44M60 14v28M100 14v28M120 6v44M140 14v28'/%3E%3Cpath stroke='%237A4F35' d='M0 28C20-2 60-2 80 28s60 30 80 0'/%3E%3Cpath stroke='%23FA92C4' d='M0 28c20 30 60 30 80 0s60-30 80 0'/%3E%3C/g%3E%3C/svg%3E") left center / 50% 100% repeat-x; }
+.about .trail > li:last-child::before { display: none; }
+.about .trail .dot { position: relative; display: grid; place-items: center; flex: none; width: 80px; height: 80px; border-radius: 50%; background: var(--dot); }
+.about .trail .dot svg { width: 44px; height: 44px; fill: none; stroke: #13151A; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.about .trail .dot img { width: 80px; height: auto; max-width: none; }
+.about .trail .stop { flex: 1; display: flex; flex-direction: column; box-sizing: border-box; margin-top: 16px; padding: 20px; border-radius: 20px; background: var(--dot); }
+.about .trail .when { margin: 0; color: #13151A; font-size: 16px; line-height: 24px; }
+.about .trail h4 { margin: 0 0 8px; color: #13151A; font-weight: 700; font-size: 22px; line-height: 30px; letter-spacing: 0; text-align: left; }
+.about .trail .stop p { margin: 0 0 12px; max-width: none; color: #13151A; font-size: 17px; line-height: 26px; }
+.about .trail .stop p.when { margin: 0; font-size: 16px; line-height: 24px; }
+.about .trail .links { margin: -8px 0 12px; }
+.about .trail .links a { display: flex; align-items: center; min-height: 44px; color: #13151A; font-size: 17px; line-height: 24px; text-decoration: underline; text-underline-offset: 4px; }
+.about .trail .links a:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; border-radius: 4px; }
+.about .trail .c1 { --dot: #D2A570; }
+.about .trail .c2 { --dot: #FA92C4; }
+.about .trail .c3 { --dot: #FF8744; }
+.about .trail .c4 { --dot: #FA92C4; }
+.about .trail .c5 { --dot: #F9DB73; }
+.about .trail .c6 { --dot: #D2A570; }
+
+/* Shares DNA with: tap one to glide to it */
+.about .trail .dna { margin-top: auto; padding-top: 4px; }
+.about .trail .stop .dna-t { margin: 0 0 8px; font-weight: 700; font-size: 16px; line-height: 24px; }
+.about .trail .dna a { display: flex; align-items: center; gap: 12px; min-height: 60px; box-sizing: border-box; margin: 0 0 8px; padding: 8px 14px; border-radius: 14px; background: #FFF9F5; color: #13151A; text-decoration: none; }
+.about .trail .dna a:last-child { margin-bottom: 0; }
+.about .trail .dna i { flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid #13151A; background: var(--to); box-sizing: border-box; }
+.about .trail .dna span { flex: 1; font-size: 16px; line-height: 22px; }
+.about .trail .dna b { display: block; font-size: 17px; line-height: 22px; }
+.about .trail .dna a::after { content: "→"; font-weight: 700; }
+.about .trail .dna a.back::after { content: "←"; }
+.about .trail .dna a:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; }
+.about .trail h4:focus { outline: none; }
+.about .trail li.hit .dot { animation: dna-hit .7s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes dna-hit { 0% { transform: none; } 40% { transform: scale(1.18) rotate(-8deg); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .about .trail li.hit .dot { animation: none; } }
+
+/* Arrows only where there is a mouse. Phones swipe. */
+.about .trail-nav { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .about .trail-nav.on { display: flex; gap: 8px; margin: 4px 0 0; }
+  .about .trail-nav button { width: 48px; height: 48px; border: 2px solid #7A4F35; border-radius: 50%; background: #fff; color: #13151A; font: 700 20px/1 "Open Sans", sans-serif; cursor: pointer; }
+  .about .trail-nav button:disabled { opacity: .35; cursor: default; }
+  .about .trail-nav button:focus-visible { outline: 3px solid #13151A; outline-offset: 3px; }
+}
+
+.about .trail .art-pic { display: block; width: 100%; max-width: none; height: auto; margin: 4px 0 16px; border-radius: 14px; }

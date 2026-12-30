@@ -1,38 +1,35 @@
-/* Glides the About timeline open and shut. Without this file it still opens and closes. */
+/* About timeline: glides to a connected stop, and runs the arrow buttons for people using a mouse.
+   Swiping is the browser's own. Without this file, the connections still jump to the right stop. */
 (function () {
-  var stops = Array.prototype.slice.call(document.querySelectorAll(".path details"));
-  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
-  if (!stops.length || !stops[0].animate) return;
-  stops.forEach(function (d) {
-    d.removeAttribute("name");
-    d.parentNode.classList.toggle("on", d.open);
+  var t = document.querySelector(".trail"), nav = document.querySelector(".trail-nav");
+  if (!t || !nav) return;
+  var b = nav.querySelectorAll("button"), calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  t.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".dna a");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var li = document.getElementById(a.getAttribute("href").slice(1));
+    if (!li) return;
+    e.preventDefault();
+    t.scrollTo({ left: li.offsetLeft - t.children[0].offsetLeft, behavior: calm.matches ? "auto" : "smooth" });
+    var h = li.querySelector("h4"); h.tabIndex = -1; h.focus({ preventScroll: true });
+    li.classList.remove("hit");
+    setTimeout(function () { li.classList.add("hit"); }, calm.matches ? 0 : 350);
+    setTimeout(function () { li.classList.remove("hit"); }, 1200);
   });
-
-  function glide(d, open) {
-    var summary = d.querySelector("summary");
-    var from = d.offsetHeight;
-    if (d.glide) d.glide.cancel();
-    d.parentNode.classList.toggle("closing", !open);
-    d.parentNode.classList.toggle("on", open);
-    if (open) d.open = true;
-    var to = open ? d.offsetHeight : summary.offsetHeight;
-    d.style.overflow = "hidden";
-    d.glide = d.animate({ height: [from + "px", to + "px"] }, { duration: calm.matches ? 0 : 280, easing: "cubic-bezier(.2,.7,.2,1)" });
-    d.glide.onfinish = function () {
-      d.glide = null;
-      d.style.overflow = "";
-      if (!open) { d.open = false; d.parentNode.classList.remove("closing"); }
-      else if (summary.getBoundingClientRect().top < 0) summary.scrollIntoView({ block: "start", behavior: calm.matches ? "auto" : "smooth" });
-    };
+  function state() {
+    var max = t.scrollWidth - t.clientWidth;
+    nav.classList.toggle("on", max > 4);
+    b[0].disabled = t.scrollLeft < 4;
+    b[1].disabled = t.scrollLeft > max - 4;
   }
-  stops.forEach(function (d) {
-    d.querySelector("summary").addEventListener("click", function (e) {
-      e.preventDefault();
-      var opening = !d.open || d.parentNode.classList.contains("closing");
-      stops.forEach(function (o) {
-        if (o !== d && o.open && !o.parentNode.classList.contains("closing")) glide(o, false);
-      });
-      glide(d, opening);
-    });
-  });
+  function go(dir) {
+    var step = t.children[1].offsetLeft - t.children[0].offsetLeft;
+    t.scrollBy({ left: dir * step, behavior: calm.matches ? "auto" : "smooth" });
+  }
+  b[0].addEventListener("click", function () { go(-1); });
+  b[1].addEventListener("click", function () { go(1); });
+  t.addEventListener("scroll", state, { passive: true });
+  window.addEventListener("resize", state);
+  window.addEventListener("load", state);
+  state();
 })();
