@@ -222,12 +222,11 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .next-card .k, .pop .card, .pop .card b, .home .brands li.more { font-size: var(--small) !important; line-height: var(--small-line) !important; }
 .next-card b { font-size: var(--h3) !important; line-height: var(--h3-line) !important; }
 
-/* Work in progress banner, homepage only */
-.wip { position: relative; box-sizing: border-box; margin: 0 0 20px; padding: 11px 48px 11px 16px; background: #D42A50; border: 1px solid #D42A50; border-radius: 16px; }
-.wip[hidden] { display: none; }
-.wip p { margin: 0; font-size: var(--small); line-height: var(--small-line); color: #fff; }
-.wip button { position: absolute; right: 2px; top: 50%; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #fff; font: 400 18px/1 "Open Sans", sans-serif; cursor: pointer; }
-.wip button:active { background: #961634; }
-.wip button:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
-@media (hover: hover) { .wip button:hover { background: #B51F42; } }
-@media only screen and (min-width: 992px) { .wip { margin: -24px 0 28px; } }
+/* Welcome pop-up: the first pop-up's pink frame and wiggling worm */
+.pop.pink { background: linear-gradient(#FEF5F9, #FCE5E9); box-shadow: 0 0 0 5px #FA92C4, 0 18px 44px rgba(40, 10, 30, .35); }
+.pop.pink .top img { width: 120px; transform-origin: 85% 95%; }
+.pop.pink h2:focus { outline: none; }
+@media (prefers-reduced-motion: no-preference) {
+  dialog.pop.pink[open] .top img { transform-origin: 85% 95%; animation: worm-wiggle 2.6s ease-in-out 4; }
+  @keyframes worm-wiggle { 50% { transform: rotate(-6deg); } }
+}
