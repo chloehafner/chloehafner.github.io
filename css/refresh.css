@@ -221,3 +221,12 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 .illustrations .fx .pop-btn, body.fortunes #next { background: #CC1F70; border-color: #CC1F70; color: #fff; box-shadow: 0 0 0 4px #F7C5DC; }
 .illustrations .fx:active .pop-btn, body.fortunes #next:active { background: #A80F55; border-color: #A80F55; }
 @media (hover: hover) { .illustrations .fx:hover .pop-btn, body.fortunes #next:not(:active):hover { box-shadow: 0 0 0 6px #F7C5DC; } }
+
+/* Art page v03 (Dec 29 2026): a few best pieces, then the sticker fortunes, then Instagram and contact. No carousels. */
+.illustrations .best-grid { display: grid; grid-template-columns: 1fr; gap: 28px; list-style: none; margin: 0; padding: 0; }
+.illustrations .best-grid li { margin: 0; padding: 0; }
+.illustrations .best-grid figure { margin: 0; }
+.illustrations .best-grid img { display: block; width: 100%; height: auto; border-radius: 16px; background: #fff; }
+.illustrations .best-grid figcaption { margin-top: 8px; font-size: 16px; line-height: 24px; color: #13151A; }
+@media only screen and (min-width: 768px) { .illustrations .best-grid { grid-template-columns: 1fr 1fr; gap: 36px 28px; } }
+.illustrations .best + .feature { margin-top: 48px; }
