@@ -37,10 +37,10 @@
   <!-- Styles -->
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/about.css">
-  <link rel="stylesheet" href="./css/refresh.css">
+  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
-  <link rel="stylesheet" href="./css/spacing.css?v=6">
+  <link rel="stylesheet" href="./css/spacing.css?v=9">
   <link rel="stylesheet" href="./css/map.css?v=1">
   <meta property="og:title" content="About Chloe Hafner | UX Designer in San Francisco">
   <meta property="og:description" content="Chloe Hafner is a UX researcher and UX Designer in San Francisco, California, with about 4.5 years in UX across pharma, women's health and wellness.">
@@ -161,7 +161,7 @@
   <div class="underline"></div>
 
   <div class="star">
-    <img src="./img/about/north-star.png" width="357" height="360" alt="Sun drawing by Chloe Hafner">
+    <img src="./img/about/north-star-gold.png" width="357" height="360" alt="Sun drawing by Chloe Hafner">
     <p>Art and health, for myself and my community.</p>
   </div>
 
@@ -176,7 +176,7 @@
       <a href="#stop-finding-ux" style="--x:300px;--y:115px"><img src="./img/fortunes/butterfly.webp" alt=""><span>Finding UX</span></a>
       <a href="#stop-house-numbers" style="--x:500px;--y:195px"><img src="./img/about/stickers/row-houses.webp" alt=""><span>House Numbers</span></a>
       <a href="#stop-gennev" style="--x:700px;--y:115px"><img src="./img/fortunes/ladybug.webp" alt=""><span>Gennev</span></a>
-      <a href="#stop-healthcare" style="--x:895px;--y:180px"><img src="./img/about/north-star.png" alt=""><span>Healthcare brands</span></a>
+      <a href="#stop-healthcare" style="--x:895px;--y:180px"><img src="./img/about/north-star-gold.png" alt=""><span>Healthcare brands</span></a>
     </div>
   </div>
   <div class="notes">
@@ -199,7 +199,7 @@
   <p>
     I draw illustrations for stationery and apparel, and I love cooking comfort food.
   </p>
-  <p class="season" id="season"><span class="season-art"><img class="stk" id="season-stk" src="./img/fortunes/bakery.webp" alt=""><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></span><span id="season-text"><b>This winter:</b> pears and hot cocoa.</span></p>
+  <p class="season" id="season"><button class="season-art" id="season-btn" type="button" aria-label="Make the sticker sparkle"><img class="stk" id="season-stk" src="./img/fortunes/bakery.webp" alt=""><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></button><span class="season-words"><span id="season-text"><b>This winter:</b> pears and hot cocoa.</span> <span class="season-hint">Tap the sticker.</span></span></p>
   <script>
   /* One sticker per season, from Chloe's own art. The words show only for seasons she has written. */
   (function () {
@@ -207,6 +207,26 @@
     var S = { winter: ["bakery", "<b>This winter:</b> pears and hot cocoa."], spring: ["ladybug", ""], summer: ["marg", ""], fall: ["jam", ""] };
     document.getElementById("season-stk").src = "./img/fortunes/" + S[k][0] + ".webp";
     document.getElementById("season-text").innerHTML = S[k][1];
+    /* Tap the sticker: it wobbles and the sparkles burst. */
+    var btn = document.getElementById("season-btn"), t;
+    btn.addEventListener("click", function () {
+      btn.classList.remove("sparkle"); void btn.offsetWidth; btn.classList.add("sparkle");
+      clearTimeout(t); t = setTimeout(function () { btn.classList.remove("sparkle"); }, 1100);
+      treat();
+    });
+    /* Each tap, one of Chloe's stickers pops out. Add a file name here to add a sticker. */
+    var all = ["pizza", "disco", "toast", "marg", "oyster", "worm", "butterfly", "ladybug", "jam", "shaker", "sun", "waffle", "coconut"], bag = [];
+    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function treat() {
+      if (!bag.length) bag = all.filter(function (n) { return n !== S[k][0]; }).sort(function () { return Math.random() - .5; });
+      var old = btn.querySelectorAll(".treat"), im = document.createElement("img");
+      if (calm) for (var i = 0; i < old.length; i++) old[i].remove();
+      im.className = "treat"; im.alt = ""; im.src = "./img/fortunes/" + bag.pop() + ".webp";
+      im.style.setProperty("--x", (30 + Math.random() * 40) + "%");
+      im.style.setProperty("--r", (Math.random() * 30 - 15) + "deg");
+      btn.appendChild(im);
+      if (!calm) setTimeout(function () { im.remove(); }, 1900);
+    }
   })();
   </script>
   <a class="art-link" href="./illustrations">See my art</a>
@@ -228,7 +248,7 @@
 
 <!-- Signature: one sun, one line, one button -->
 <footer class="sig">
-  <img class="sig-sun" src="./img/about/north-star.png" width="357" height="360" alt="Chloe Hafner">
+  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
   <p class="sig-line">Want to work together?</p>
   <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
   <p class="sig-rights">© 2026 Chloe Hafner. All artwork and designs are my own. Please ask before using them.</p>

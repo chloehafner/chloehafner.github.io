@@ -105,7 +105,7 @@ footer.sig { margin-top: 64px !important; }
 .about .season-art i:nth-of-type(2) { top: 6%; right: 2%; font-size: 18px; }
 .about .season-art i:nth-of-type(3) { bottom: 8%; right: 0; font-size: 28px; }
 .about .season-art i:nth-of-type(4) { bottom: 0; left: 0; font-size: 16px; }
-.about .season span:empty { display: none; }
+.about .season #season-text:empty { display: none; }
 @media only screen and (min-width: 768px) { .about .season { flex-direction: row; align-items: center; gap: 28px; } .about .season-art { width: 260px; flex: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .about .season-art i { animation: season-twinkle 2.4s ease-in-out infinite; }
@@ -114,3 +114,20 @@ footer.sig { margin-top: 64px !important; }
   .about .season-art i:nth-of-type(4) { animation-delay: 1.8s; }
 }
 @keyframes season-twinkle { 0%, 100% { opacity: .25; transform: scale(.7) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(20deg); } }
+/* Seasons v03 (Dec 30 2026): the sticker is a button. Tap it and it wobbles while the sparkles burst. */
+.about button.season-art { appearance: none; border: 0; background: none; margin: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; border-radius: 16px; -webkit-tap-highlight-color: transparent; touch-action: manipulation; box-sizing: content-box; overflow: visible; }
+.about button.season-art:focus-visible { outline: 3px solid #7A4F35; outline-offset: 4px; }
+.about .season-art.sparkle i { opacity: 1; color: #E8B923; }
+@media (prefers-reduced-motion: no-preference) {
+  .about .season .stk { transition: transform .2s ease-out; }
+  .about button.season-art:hover .stk { transform: rotate(-2deg) scale(1.03); }
+  .about button.season-art:active .stk { transform: rotate(-4deg) scale(.96); }
+  .about .season-art.sparkle .stk { animation: season-wobble .9s ease-in-out; }
+  .about .season-art.sparkle i { animation: season-burst 1s ease-out; }
+}
+@keyframes season-wobble { 0%, 100% { transform: rotate(-4deg) scale(1); } 20% { transform: rotate(4deg) scale(1.07); } 45% { transform: rotate(-8deg) scale(1.07); } 70% { transform: rotate(2deg) scale(1.03); } }
+@keyframes season-burst { 0% { opacity: .4; transform: scale(.6) rotate(0deg); } 35% { opacity: 1; transform: scale(2.1) rotate(40deg); } 100% { opacity: .6; transform: scale(1) rotate(90deg); } }
+.about .season-hint { color: #5E5560; }
+.about .season-art .treat { position: absolute; left: var(--x, 50%); top: 2%; width: 34%; height: auto; margin-left: -17%; pointer-events: none; transform: rotate(var(--r, 0deg)); filter: drop-shadow(0 3px 4px rgba(60, 30, 50, .3)); }
+@media (prefers-reduced-motion: no-preference) { .about .season-art .treat { animation: season-treat 1.9s ease-out forwards; } }
+@keyframes season-treat { 0% { left: 24%; top: 62%; opacity: 0; transform: scale(.2) rotate(0deg); } 18% { opacity: 1; } 45% { left: var(--x, 50%); top: -12%; transform: scale(1.1) rotate(var(--r, 0deg)); } 80% { opacity: 1; top: -6%; transform: scale(1) rotate(var(--r, 0deg)); } 100% { left: var(--x, 50%); top: -6%; opacity: 0; transform: scale(.9) rotate(var(--r, 0deg)); } }
