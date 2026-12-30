@@ -18,7 +18,7 @@
   <meta charset="UTF-8">
   <title>Doctor Discussion Guide Case Study | Chloe Hafner</title>
   <link href="https://chloehafner.com/discussion-guide" rel="canonical">
-  <meta name="description" content="Case study by Chloe Hafner: what makes a good doctor discussion guide, with 5 lessons I found and the research behind them.">
+  <meta name="description" content="Case study by Chloe Hafner: what makes a good doctor discussion guide, with five questions to ask and the research behind them.">
   <meta property="og:image" content="https://chloehafner.com/img/logo.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noai, noimageai">
@@ -36,13 +36,13 @@
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/project.css">
   <link rel="stylesheet" href="./css/modals.css">
-  <link rel="stylesheet" href="./css/guardrails.css">
-  <link rel="stylesheet" href="./css/discussion-guide.css">
+  <link rel="stylesheet" href="./css/guardrails.css?v=1230c">
+  <link rel="stylesheet" href="./css/discussion-guide.css?v=1230c">
   <link rel="stylesheet" href="./css/refresh.css">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
   <meta property="og:title" content="Doctor Discussion Guide Case Study | Chloe Hafner">
-  <meta property="og:description" content="Case study by Chloe Hafner: what makes a good doctor discussion guide, with 5 lessons I found and the research behind them.">
+  <meta property="og:description" content="Case study by Chloe Hafner: what makes a good doctor discussion guide, with five questions to ask and the research behind them.">
   <meta property="og:url" content="https://chloehafner.com/discussion-guide">
   <meta property="og:type" content="website">
 </head>
@@ -77,21 +77,32 @@
 <div class="section" id="why">
   <h2>Why it matters</h2>
   <div class="underline"></div>
-  <p class="say">Appointments are short, and it’s easy to forget what you meant to ask. A list of questions helps. In a <a href="https://pubmed.ncbi.nlm.nih.gov/11720460/">study of 318 cancer patients</a>, people given one before their visit asked more about their outlook. When the doctor used the list too, visits were shorter, and patients felt less anxious and remembered more.</p>
+  <p class="say">Picture the appointment. You’ve been thinking about it for days. The doctor walks in, the news is a lot to take in, and your questions are gone. You remember them in the car.</p>
+  <p class="say">That isn’t the patient’s fault. Time is short, the words are new, and it’s hard to think clearly when you’re scared. A list of questions helps. In a <a href="https://pubmed.ncbi.nlm.nih.gov/11720460/">study of 318 cancer patients</a>, people given one before their visit asked more about their outlook. When the doctor used the list too, visits were shorter, and patients felt less anxious and remembered more.</p>
+</div>
+
+<!-- Both sides -->
+<div class="section" id="both">
+  <h2>Two people, one conversation</h2>
+  <div class="underline"></div>
+  <p class="say">The guide had to work for both people in the room. Patients needed a way to say what mattered to them. Doctors needed a quick way to see it.</p>
+  <p class="say">I helped define what the guide should be with product and strategy partners, then designed the experience.</p>
 </div>
 
 <!-- Lessons -->
 <div class="section" id="timeline">
-  <h2>5 lessons I found</h2>
+  <h2>Five questions behind the design</h2>
   <div class="underline"></div>
 
   <ol class="tl">
 
     <li>
       <div class="txt">
-        <p class="when">Lesson 1</p>
-        <h3>Start with what matters to them</h3>
-        <p class="say">Let people choose their topics first. Keep it to a few. One <a href="https://www.ahrq.gov/health-literacy/patient-education/ask-your-doctor/after-appointment.html">federal patient tip sheet</a> asks for your top three questions.</p>
+        <p class="when">Question 1</p>
+        <h3>Where do you start when there’s so much to ask?</h3>
+        <p class="say">Start with what matters to them. Let people choose their topics first. Keep it to a few. One <a href="https://www.ahrq.gov/health-literacy/patient-education/ask-your-doctor/after-appointment.html">federal patient tip sheet</a> asks for your top three questions.</p>
+        <p class="say why"><b>Why it matters:</b> A long list feels like homework, and there’s never time for all of it. Choosing a few does two jobs. It makes the guide shorter, and it helps people work out what they care about most.</p>
+        <p class="say led"><b>Next question:</b> once they’ve picked, how do you ask the rest without wearing them out?</p>
       </div>
       <figure class="mock" role="img" aria-label="A list of four topics. Two are picked: how treatment works, and side effects.">
         <span class="lab" aria-hidden="true">What do you want to talk about?</span>
@@ -101,9 +112,11 @@
 
     <li>
       <div class="txt">
-        <p class="when">Lesson 2</p>
-        <h3>Ask one thing at a time</h3>
-        <p class="say">One question per screen is easier to answer when you have a lot on your mind. The <a href="https://design.va.gov/patterns/wizards">VA’s design system</a> does the same, in plain language.</p>
+        <p class="when">Question 2</p>
+        <h3>How do you keep it from feeling like homework?</h3>
+        <p class="say">Ask one thing at a time. One question per screen is easier to answer when you have a lot on your mind. The <a href="https://design.va.gov/patterns/wizards">VA’s design system</a> does the same, in plain language.</p>
+        <p class="say why"><b>Why it matters:</b> A full page of questions looks like a test. One question looks like something you can do right now. The tradeoff is more taps, so show people how far they’ve come.</p>
+        <p class="say led"><b>Next question:</b> answering on a screen is one thing. Can they say it to a doctor?</p>
       </div>
       <figure class="mock" role="img" aria-label="A phone showing one question, two answers and a Next button.">
         <div class="phone" aria-hidden="true"><div class="bar m"></div><div class="bar s"></div><span class="ans">Yes</span><span class="ans">No</span><b>Next</b></div>
@@ -112,9 +125,11 @@
 
     <li>
       <div class="txt">
-        <p class="when">Lesson 3</p>
-        <h3>Write it the way people say it</h3>
-        <p class="say">People should be able to read a question out loud in the exam room and have it sound like them.</p>
+        <p class="when">Question 3</p>
+        <h3>Will they say it out loud?</h3>
+        <p class="say">Write it the way people talk. They should be able to read a question out loud in the exam room and have it sound like them.</p>
+        <p class="say why"><b>Why it matters:</b> If a question sounds like a brochure, people won’t say it. They also shouldn’t have to learn new words before they can ask for help.</p>
+        <p class="say led"><b>Next question:</b> the words are right. How do they get into the room?</p>
       </div>
       <figure class="mock" role="img" aria-label="Before: What is the adverse event profile? After: What side effects should I watch for?">
         <span class="lab" aria-hidden="true">Before</span>
@@ -126,9 +141,11 @@
 
     <li>
       <div class="txt">
-        <p class="when">Lesson 4</p>
-        <h3>End with something to bring</h3>
-        <p class="say">The guide only helps if it makes it into the room. Give people a page to save or print, with the biggest question at the top. <a href="https://webarchive.library.unt.edu/web/20130224012132/http://www.ahrq.gov/questions/duringappt.htm">Federal advice for patients</a> is to ask those first.</p>
+        <p class="when">Question 4</p>
+        <h3>What happens when they close the screen?</h3>
+        <p class="say">End with something to bring. The guide only helps if it makes it into the room. Give people a page to save or print, with the biggest question at the top. <a href="https://webarchive.library.unt.edu/web/20130224012132/http://www.ahrq.gov/questions/duringappt.htm">Federal advice for patients</a> is to ask those first.</p>
+        <p class="say why"><b>Why it matters:</b> Appointments run out of time. If the biggest question is at the top, it gets asked even when nothing else does. Paper still matters too, because not everyone wants a phone out in that moment.</p>
+        <p class="say led"><b>Next question:</b> they’ve told us a lot by now. Should we keep any of it?</p>
       </div>
       <figure class="mock" role="img" aria-label="A one-page list called My questions, with three questions in order.">
         <span class="lab" aria-hidden="true">My questions</span>
@@ -140,9 +157,10 @@
 
     <li>
       <div class="txt">
-        <p class="when">Lesson 5</p>
-        <h3>Ask for less</h3>
-        <p class="say">Health is personal. If the guide doesn’t need a name or an email to work, don’t ask for one.</p>
+        <p class="when">Question 5</p>
+        <h3>What do we need to know about them?</h3>
+        <p class="say">As little as possible. Health is personal. If the guide doesn’t need a name or an email to work, don’t ask for one.</p>
+        <p class="say why"><b>Why it matters:</b> Every extra box is a reason to stop. When the subject is cancer, it’s also a reason to wonder who’s reading. Trust is easier to keep than to win back.</p>
       </div>
     </li>
 
@@ -150,6 +168,17 @@
 </div>
 
 <!-- Next step -->
+<div class="section" id="carry">
+  <h2>How to tell if a guide works</h2>
+  <div class="underline"></div>
+  <p class="say">Downloads only tell you people were curious. These say more:</p>
+  <ul class="keep">
+    <li><b>Do people finish it?</b> If they stop at the same question, the question is the problem.</li>
+    <li><b>Do they bring it?</b> A guide that stays at home didn’t help.</li>
+    <li><b>Did they ask?</b> The real goal is one good question, said out loud.</li>
+  </ul>
+</div>
+
 <div class="section" id="full">
   <h2>Want the full story?</h2>
   <div class="underline"></div>
