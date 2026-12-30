@@ -34,3 +34,8 @@
   .about .map-hint .touch { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .about .land .ink, .about .land a img, .about .notes.live .note { transition: none; } }
+
+/* Intro in Chloe's own words */
+body.about section > p.own { color: #13151A !important; }
+body.about section > p.own + p.own { margin-top: 16px !important; }
+body.about section > p.lead-line { font-size: var(--h2) !important; line-height: 1.4 !important; font-weight: 700; text-wrap: pretty; }
