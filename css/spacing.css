@@ -1,0 +1,94 @@
+/* Spacing v01 (Dec 30 2026). Loaded last on every page. One set of steps: 8, 16, 24, 32, 48, 80.
+   Small steps hold things together. Big steps tell you something new is starting. */
+:root { --near: 16px; --block: 32px; --row: 48px; --edge: 24px; }
+@media only screen and (min-width: 992px) { :root { --near: 24px; --block: 48px; --row: 64px; } }
+
+/* Case studies: a sub-heading sits close to what it names, with clear air above it */
+.project .section > h3, .project .section > div > h3 { margin-top: 0; margin-bottom: var(--near) !important; }
+.project .section > :is(p, ul, ol, .image, .full, .part-0, .part-1, .part-2, .part-3) + h3,
+.project .section > :is(.image, .full, .part-0, .part-1, .part-2) + :is(.part-1, .part-2, .part-3, .full) { margin-top: var(--row) !important; }
+.project h4 { margin-bottom: 8px !important; }
+.project .section > .image, .project .section > div > .image { margin-top: 0 !important; margin-bottom: 0 !important; }
+.project .section > :last-child, .project .section > :last-child > :last-child { margin-bottom: 0 !important; }
+.project #cover .image { margin-top: 24px !important; }
+.project .section > .image + p { margin-top: var(--block); }
+.project #overview .part-1 > p:last-child { margin-bottom: 0; }
+
+/* Number and pain point blocks: icon, words and bar read as one piece */
+.project #current-design .analytics { margin-top: 0 !important; margin-bottom: 0 !important; gap: var(--block); }
+.project #current-design .analytics > div { flex-direction: column; align-items: center; gap: 12px; }
+.project #current-design .analytics > div > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+.project #current-design .analytics .thick-underline { margin-top: 4px !important; }
+
+/* Before and after: caption belongs to its picture */
+.project #pain-points .image p { margin: 12px 0 0 !important; }
+
+@media only screen and (max-width: 991px) {
+  .project .full:is(.text-image, .text-image-flip) { gap: 24px; }
+  .project .full:is(.text-image, .text-image-flip):not(.section) { margin-bottom: 0 !important; }
+  .project .full:is(.text-image, .text-image-flip) > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+  .project .full:is(.text-image, .text-image-flip) > .text > :last-child { margin-bottom: 0 !important; }
+  .project .full + .full:is(.text-image, .text-image-flip), .project h3 + .full { margin-top: var(--row); }
+  .project h3 + .full { margin-top: 0; }
+  .project #user-centered .image img + img { margin-top: 24px; }
+}
+
+/* Home, laptop: all five projects in one row, same size, same gaps */
+@media only screen and (min-width: 992px) {
+  .home .tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 8px; row-gap: 48px; justify-content: stretch; }
+  .home .tiles a, .home .tiles .tile { width: auto; margin: 0; }
+  .home .tiles .tile { align-items: center; text-align: center; }
+  .home .tiles .image-outer { width: 180px; height: 180px; margin: 0 auto 16px; }
+  .home .tiles .image { width: 160px; height: 160px; }
+  .home .tiles img { max-width: 78px; max-height: 78px; }
+  .home .tiles img.art { max-width: 116px; max-height: 116px; }
+  .home .tiles h2, .home .tiles p { max-width: none; }
+  .home .brands { margin-top: 80px; }
+}
+@media only screen and (max-width: 991px) { .home .brands { margin-top: 24px; } }
+
+/* About, Illustrations and Fortunes: same page edge as every other page */
+@media only screen and (max-width: 1040px) {
+  body.about, body.illustrations, body.fortunes { margin-left: var(--edge) !important; margin-right: var(--edge) !important; }
+}
+
+/* About: one gap between sections */
+.about section, .about .section { margin-bottom: 48px !important; }
+@media only screen and (min-width: 992px) { .about section, .about .section { margin-bottom: 80px !important; } }
+.about .tiles { margin-bottom: 0 !important; }
+
+.about #profile { margin-bottom: 24px !important; }
+.about section > p:last-child, .about .section > p:last-child { margin-bottom: 0; }
+
+/* Timelines on the project pages start the same distance under their heading */
+.guardrails #timeline .tl { margin-top: 24px; }
+.guardrails .chips { margin-top: 24px; }
+
+/* Sign-off: same space above it on every page */
+footer.sig { margin-top: 64px !important; }
+@media only screen and (min-width: 992px) { footer.sig { margin-top: 96px !important; } }
+
+/* Case study blocks that carried their own hidden margins */
+.project #current-design .analytics > div { margin-bottom: 0 !important; }
+.project #current-design .analytics .icon svg { display: block; margin: 0 !important; }
+.project #user-centered { margin-bottom: var(--section) !important; }
+.project #user-centered > .image { margin-bottom: 0 !important; }
+@media only screen and (max-width: 991px) {
+  .project #usability-testing .full:not(#sticky-notes) { gap: 24px; margin-bottom: 0 !important; }
+}
+
+/* About: stickers from Chloe's own art (Dec 30 2026) */
+.about .stuck { position: relative; width: fit-content; margin: 0 auto; }
+.about .stk { display: block; height: auto; border-radius: 0; background: none; filter: drop-shadow(0 3px 4px rgba(60, 30, 50, .28)); }
+.about #profile .stk-heart { position: absolute; width: 30%; max-width: 104px; height: auto; right: -6%; bottom: -2%; margin: 0; border-radius: 0; transform: rotate(12deg); }
+.about .stk-row { display: flex; align-items: center; justify-content: flex-start; gap: 32px; margin-top: 24px; }
+.about .stk-row .stk-pig { flex: none; width: 124px; transform: rotate(-6deg); }
+.about .stk-fortune { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 170px; color: #13151A; font-size: var(--small); line-height: var(--small-line); font-weight: 700; text-align: center; text-underline-offset: 4px; }
+.about .stk-fortune .stk { width: 132px; transform: rotate(5deg); }
+@media only screen and (min-width: 992px) { .about .stk-row { gap: 56px; } .about .stk-row .stk-pig { width: 150px; } .about .stk-fortune { max-width: 220px; } .about .stk-fortune .stk { width: 160px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .about .stk-fortune .stk { transition: transform .22s ease-out; }
+  .about .stk-fortune:active .stk { transform: rotate(-4deg) scale(.96); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) { .about .stk-fortune:hover .stk { transform: rotate(-3deg) scale(1.05); } }
+.about .stk-fortune span { text-wrap: balance; }
