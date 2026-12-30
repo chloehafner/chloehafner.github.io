@@ -166,7 +166,5 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .illustrations .play-box.on button::before { left: 15px; width: 4px; height: 16px; border-width: 0 5px; border-color: #13151A; }
 .illustrations .gallery + .gallery { margin-top: 32px; }
 
-/* Home: one plain line that says what I do */
-.home .intro .role { margin-bottom: 4px !important; }
-.home .intro .role, .home .intro .plain { text-wrap: balance; }
-.home .intro .plain { font-size: var(--body); line-height: 1.55; color: #13151A; max-width: 34em; margin: 0 0 20px; }
+/* Home: role line wraps evenly */
+.home .intro .role, .home .intro .scope { text-wrap: balance; }

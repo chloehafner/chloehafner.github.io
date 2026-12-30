@@ -168,3 +168,8 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 /* Worked-with line above the rights line */
 .rights .worked { color: #13151A; max-width: 40em; margin: 0 auto 12px; }
 .pop .acts a.pop-btn.light, .pop .acts a.pop-btn.light:visited, .pop .acts a.pop-btn.light:hover { color: #13151A; }
+
+/* Homepage scope line v01 (Dec 29 2026): says what Chloe leads, under her role. */
+.home .intro .scope { font-size: 18px; line-height: 28px; font-weight: 400; color: #13151A; margin: 0 0 16px; max-width: 30em; }
+.home .intro .role { margin-bottom: 4px; }
+@media only screen and (min-width: 992px) { .home .intro .scope { font-size: 20px; line-height: 30px; margin-left: 0; } }
