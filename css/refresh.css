@@ -262,3 +262,30 @@ body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64
 @media only screen and (max-width: 369px) { .header-wrapper { flex-direction: column; align-items: flex-start; gap: 0; } .header-wrapper .logo { max-width: 64px; } .header-wrapper .nav-links { width: 100%; flex-flow: row nowrap; justify-content: space-between; gap: 0; } }
 @media only screen and (min-width: 600px) and (max-width: 991px) { .header-wrapper .logo { max-width: 96px; } .header-wrapper .nav-links { gap: 0 24px; } }
 @media only screen and (min-width: 370px) and (max-width: 399px) { .header-wrapper .logo { max-width: 60px; } .header-wrapper .nav-links { gap: 0 10px; } }
+
+/* About v03 (Dec 29 2026): sticker stats replace two paragraphs; six drawings sit around the sun like rays. */
+.about .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; max-width: 720px; }
+.about .stats li { margin: 0; padding: 16px 10px 18px; background: #fff; border: 2px solid #E3D7D6; border-radius: 20px; text-align: center; }
+.about .stats li::before { content: none; }
+.about .stats img { display: block; width: auto; height: 84px; margin: 0 auto 10px; }
+.about .stats li:nth-child(odd) img { transform: rotate(-5deg); }
+.about .stats li:nth-child(even) img { transform: rotate(5deg); }
+.about .stats b { display: block; font-size: 20px; line-height: 26px; font-weight: 700; color: #13151A; }
+.about .stats span { display: block; margin-top: 2px; font-size: 16px; line-height: 22px; color: #5E5560; }
+@media only screen and (min-width: 768px) { .about .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .about .stats img { height: 96px; } }
+.about .rays { position: relative; width: 310px; height: 372px; margin: 8px auto 4px; --r: 126px; }
+.about .rays .rays-sun { position: absolute; left: 50%; top: 166px; width: 112px; height: auto; margin: -56px 0 0 -56px; }
+.about .rays ul { list-style: none; margin: 0; padding: 0; }
+.about .rays li { position: absolute; left: 50%; top: 166px; width: 112px; margin: -40px 0 0 -56px; padding: 0; text-align: center; }
+.about .rays li::before { content: none; }
+.about .rays li img { display: block; width: 76px; height: 76px; margin: 0 auto; object-fit: contain; }
+.about .rays li span { display: block; margin-top: 2px; font-size: 16px; line-height: 20px; font-weight: 700; color: #13151A; }
+.about .rays li:nth-child(1) { transform: translate(0, calc(var(--r) * -1)); }
+.about .rays li:nth-child(2) { transform: translate(calc(var(--r) * .866), calc(var(--r) * -.5)); }
+.about .rays li:nth-child(3) { transform: translate(calc(var(--r) * .866), calc(var(--r) * .5)); }
+.about .rays li:nth-child(4) { transform: translate(0, var(--r)); }
+.about .rays li:nth-child(5) { transform: translate(calc(var(--r) * -.866), calc(var(--r) * .5)); }
+.about .rays li:nth-child(6) { transform: translate(calc(var(--r) * -.866), calc(var(--r) * -.5)); }
+.about .star-line { margin: 0 0 20px; text-align: center; color: #13151A; font-weight: 700; font-size: 22px !important; line-height: 30px !important; text-wrap: balance; }
+@media only screen and (min-width: 768px) { .about .rays { width: 520px; height: 560px; --r: 200px; } .about .rays .rays-sun { top: 260px; width: 168px; margin: -84px 0 0 -84px; } .about .rays li { top: 260px; width: 150px; margin: -64px 0 0 -75px; } .about .rays li img { width: 118px; height: 118px; } }
+@media only screen and (max-width: 330px) { .about .rays { width: 264px; height: 330px; --r: 106px; } .about .rays .rays-sun { top: 146px; width: 88px; margin: -44px 0 0 -44px; } .about .rays li { top: 146px; width: 96px; margin: -34px 0 0 -48px; } .about .rays li img { width: 62px; height: 62px; } }
