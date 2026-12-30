@@ -66,3 +66,7 @@
 .guardrails .keep li { color: #5E6B81; margin: 0 0 12px; padding: 0; }
 .guardrails .tl .led { color: #13151A; }
 .guardrails .tl .led b { color: #7A4F35; }
+
+/* Short version (Dec 30 2026): shared frames come from guide.css */
+.guardrails #why.bk > p + p { margin-top: 12px; }
+@media only screen and (min-width: 992px) { body.guardrails #carry .rules { grid-template-columns: repeat(3, 1fr); } }
