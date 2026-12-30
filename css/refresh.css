@@ -259,5 +259,6 @@ body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64
   .header-wrapper .nav-links { flex-flow: row wrap; justify-content: flex-end; gap: 0 14px; margin-top: 0; text-align: left; }
   .header-wrapper .nav-links a { justify-content: center; min-height: 48px; min-width: 44px; padding-left: 0; }
 }
-@media only screen and (max-width: 359px) { .header-wrapper { flex-direction: column; align-items: flex-start; gap: 0; } .header-wrapper .logo { max-width: 64px; } .header-wrapper .nav-links { width: 100%; flex-flow: row nowrap; justify-content: space-between; gap: 0; } }
+@media only screen and (max-width: 369px) { .header-wrapper { flex-direction: column; align-items: flex-start; gap: 0; } .header-wrapper .logo { max-width: 64px; } .header-wrapper .nav-links { width: 100%; flex-flow: row nowrap; justify-content: space-between; gap: 0; } }
 @media only screen and (min-width: 600px) and (max-width: 991px) { .header-wrapper .logo { max-width: 96px; } .header-wrapper .nav-links { gap: 0 24px; } }
+@media only screen and (min-width: 370px) and (max-width: 399px) { .header-wrapper .logo { max-width: 60px; } .header-wrapper .nav-links { gap: 0 10px; } }
