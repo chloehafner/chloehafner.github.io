@@ -21,10 +21,4 @@
   var asked = document.getElementById(location.hash.slice(1));
   if (asked && !asked.matches("dialog.pop")) asked = null;
   if (asked) { show(asked); if (history.replaceState) history.replaceState(null, "", location.pathname + location.search); }
-  $("hi-copy").addEventListener("click", function () {
-    var email = $("hi-email");
-    var fail = function () { getSelection().selectAllChildren(email); $("hi-status").textContent = "Press and hold the email to copy it."; };
-    if (!navigator.clipboard) return fail();
-    navigator.clipboard.writeText(email.textContent).then(function () { $("hi-status").textContent = "Copied!"; }, fail);
-  });
 })();
