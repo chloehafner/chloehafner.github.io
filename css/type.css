@@ -72,10 +72,10 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 }
 
 /* Homepage tiles: five in a row on a computer, a tidy list on a phone */
-/* One calm blue and one soft mauve ring for every circle, both from the background pattern. Ink lines like the sun logo */
+/* One calm sand and one soft mauve ring for every circle, both from the design system. Ink lines like the sun logo */
 .home .tiles .image-outer { background: #D3C5CB !important; }
-.home .tiles .image { background: #E4E7FB !important; }
-.home .tiles a:active .image { background: #D0D6F5 !important; }
+.home .tiles .image { background: #F1E5D9 !important; }
+.home .tiles a:active .image { background: #E6D5C3 !important; }
 .home .tiles img:not(.art) { filter: brightness(0); }
 
 @media only screen and (max-width: 991px) {
@@ -244,10 +244,32 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 
 /* Homepage, fewer words up top: scope line sits in the sign-off, two logos share the row */
 .home .intro .role { margin-bottom: 0 !important; }
-.home .sig .sig-line { margin-bottom: 4px; }
-.home .sig .sig-scope { max-width: 20em; margin: 0 auto 20px; font-size: var(--body); line-height: var(--body-line); text-align: center; text-wrap: balance; color: #13151A; }
+.home .sig .sig-role { margin: 0 auto 2px; font-size: var(--h3) !important; line-height: var(--h3-line) !important; font-weight: 700; text-align: center; text-wrap: balance; color: #13151A; }
+.home .sig .sig-line { margin: 20px 0 12px; }
+.home .sig .sig-scope { max-width: 20em; margin: 0 auto; font-size: var(--body); line-height: var(--body-line); text-align: center; text-wrap: balance; color: #13151A; }
 @media only screen and (min-width: 768px) { .home .brands li { flex: 0 0 50%; } }
 
 /* Homepage projects look tappable: one small caret after each title, same on every device */
 .home .tiles h2::after { content: "\00a0›"; content: "\00a0›" / ""; font-size: 1.2em; line-height: 0; font-weight: 600; color: #7A4F35; }
 @media (hover: hover) { .home .tiles a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
+
+/* Homepage project circles, one step bigger (smallest phones keep theirs so titles fit) */
+@media only screen and (min-width: 360px) and (max-width: 991px) {
+  .home .tiles .image-outer { width: 96px; height: 96px; }
+  .home .tiles .image { width: 84px; height: 84px; }
+  .home .tiles img { max-width: 46px; max-height: 46px; }
+  .home .tiles img.art { max-width: 64px; max-height: 64px; }
+}
+@media only screen and (min-width: 375px) and (max-width: 991px) {
+  .home .tiles .image-outer { width: 104px; height: 104px; }
+  .home .tiles .image { width: 91px; height: 91px; }
+  .home .tiles img { max-width: 50px; max-height: 50px; }
+  .home .tiles img.art { max-width: 70px; max-height: 70px; }
+}
+@media only screen and (min-width: 992px) {
+  .home .tiles .image-outer { width: 212px; height: 212px; }
+  .home .tiles .image { width: 188px; height: 188px; }
+  .home .tiles img { max-width: 92px; max-height: 92px; }
+  .home .tiles img.art { max-width: 136px; max-height: 136px; }
+  .home .tiles h2, .home .tiles p { max-width: 212px; }
+}
