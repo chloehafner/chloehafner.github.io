@@ -230,3 +230,15 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 .illustrations .best-grid figcaption { margin-top: 8px; font-size: 16px; line-height: 24px; color: #13151A; }
 @media only screen and (min-width: 768px) { .illustrations .best-grid { grid-template-columns: 1fr 1fr; gap: 36px 28px; } }
 .illustrations .best + .feature { margin-top: 48px; }
+
+/* Worked-with logos v02 (Dec 29 2026): oldest first, and both logos carry the same visual weight.
+   The wider logo must stay under half the row minus padding, or the two wrap onto separate lines. */
+body.home .brands .gn { width: 82px; margin-top: -9px; }
+body.home .brands .hn { width: 142px; }
+@media only screen and (max-width: 359px) { body.home .brands .gn { width: 64px; margin-top: -7px; } body.home .brands .hn { width: 108px; } }
+@media only screen and (min-width: 768px) { body.home .brands .gn { width: 98px; margin-top: -11px; } body.home .brands .hn { width: 168px; } }
+@media only screen and (min-width: 992px) { body.home .brands .gn { width: 114px; margin-top: -13px; } body.home .brands .hn { width: 196px; } }
+
+/* Font v02 (Dec 29 2026): Inter on every page, in the four weights the site uses (400, 500, 600, 700).
+   One rule so it is easy to undo. Open Sans stays as the fallback name, then the device's own font. */
+html body, html body * { font-family: "Inter", "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important; }
