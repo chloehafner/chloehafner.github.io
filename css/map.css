@@ -2,12 +2,12 @@
    Panning is the browser's own scroll. Without scripts, every stop shows as plain text under the map. */
 .about .map-hint { margin: 0 0 12px; color: #5E6B81; }
 .about .map-hint .mouse { display: none; }
-.about .map { margin: 0 -24px; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: #FFFBF4; }
+.about .map { margin: 0 -24px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: #FFFBF4; }
 .about .map::-webkit-scrollbar { display: none; }
 .about .map:focus { outline: none; }
 .about .map:focus-visible { outline: 3px solid #13151A; outline-offset: -3px; }
 .about .land { position: relative; width: 1000px; height: 310px; }
-.about .land svg { position: absolute; inset: 0; width: 1000px; height: 330px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.about .land svg { position: absolute; inset: 0; width: 1000px; height: 310px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .about .land .faint { stroke: #E3D7D6; stroke-width: 4; }
 .about .land .ink { stroke: #13151A; stroke-width: 4; transition: stroke-dashoffset .7s cubic-bezier(.3, .7, .3, 1); }
 .about .land a { position: absolute; left: var(--x); top: var(--y); width: 132px; margin: -60px 0 0 -66px; color: #13151A; text-decoration: none; text-align: center; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
