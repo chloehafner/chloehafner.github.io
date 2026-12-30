@@ -168,3 +168,32 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 
 /* Home: role line wraps evenly */
 .home .intro .role, .home .intro .scope { text-wrap: balance; }
+
+/* Buttons v04: the original black and white, bigger, with the same soft ring as the homepage circles. No new colors. */
+.pop-btn { box-sizing: border-box; min-height: 56px; padding: 0 28px; font-size: 18px; box-shadow: 0 0 0 4px #D3C5CB; }
+.pop-btn:focus-visible, .pop .pop-btn:focus-visible { outline: 3px solid #7A4F35; outline-offset: 6px; }
+.pop .acts { padding: 4px; }
+.pop .acts .pop-btn + .pop-btn { margin-top: 8px; }
+.home .intro .pop-btn { margin-left: 4px !important; }
+.fortunes #next { min-height: 56px; font-size: 18px; box-shadow: 0 0 0 4px #D3C5CB; }
+.project .next .pop-btn { margin: 4px 16px 12px 4px; }
+
+/* Home: who Chloe has worked with. One panel, thin dividers, logos sized to look equal. */
+.home .brands { margin-top: 16px; }
+.home .brands h2 { margin: 0 0 12px; font-size: var(--card) !important; line-height: var(--card-line) !important; font-weight: 700; letter-spacing: 0; text-align: left; color: #13151A; }
+.home .brands ul { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; background: #fff; border: 1px solid #E3D7D6; border-radius: 16px; overflow: hidden; }
+.home .brands li { display: flex; align-items: center; justify-content: center; box-sizing: border-box; flex: 0 0 50%; min-height: 96px; margin: 0; padding: 16px 12px; }
+.home .brands li::before { content: none; }
+.home .brands li + li { border-left: 1px solid #E3D7D6; }
+.home .brands li.more { display: block; flex: 0 0 100%; min-height: 0; padding: 16px 20px; border-left: 0; border-top: 1px solid #E3D7D6; font-size: var(--small); line-height: var(--small-line); text-align: left; color: #13151A; text-wrap: pretty; }
+.home .brands img { display: block; height: auto; }
+.home .brands .gn { width: 104px; margin-top: -12px; }
+.home .brands .hn { width: 140px; }
+@media only screen and (max-width: 359px) { .home .brands .gn { width: 84px; } .home .brands .hn { width: 112px; } }
+@media only screen and (min-width: 768px) {
+  .home .brands li { flex: 0 0 29%; min-height: 128px; }
+  .home .brands li.more { display: flex; justify-content: flex-start; flex: 0 0 42%; padding: 20px 28px; border-top: 0; border-left: 1px solid #E3D7D6; }
+  .home .brands .gn { width: 124px; margin-top: -14px; }
+  .home .brands .hn { width: 164px; }
+}
+@media only screen and (min-width: 992px) { .home .brands { margin-top: 56px; } .home .brands .gn { width: 140px; margin-top: -16px; } .home .brands .hn { width: 196px; } .home .brands li.more { padding: 20px 36px; } }
