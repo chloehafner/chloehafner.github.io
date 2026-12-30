@@ -132,7 +132,7 @@ footer.sig { margin-top: 64px !important; }
 @media (prefers-reduced-motion: no-preference) { .about .season-art .treat { animation: season-treat 1.9s ease-out forwards; } }
 @keyframes season-treat { 0% { left: 24%; top: 62%; opacity: 0; transform: scale(.2) rotate(0deg); } 18% { opacity: 1; } 45% { left: var(--x, 50%); top: -12%; transform: scale(1.1) rotate(var(--r, 0deg)); } 80% { opacity: 1; top: -6%; transform: scale(1) rotate(var(--r, 0deg)); } 100% { left: var(--x, 50%); top: -6%; opacity: 0; transform: scale(.9) rotate(var(--r, 0deg)); } }
 
-/* Homepage icons v01 (Dec 30 2026): one set. 96 grid, 5 line, 8 corners, ink #13151A, and one gold #DAC454 detail each, the same gold as the heart and sun. */
+/* Homepage icons v02 (Dec 30 2026): one set. 96 grid, 5 line, 8 corners, ink #13151A line only, no added color. */
 .home .tiles img:not(.art) { width: 64%; height: auto; max-width: none; max-height: none; filter: none; }
 @media only screen and (max-width: 991px) { .home .tiles img:not(.art) { width: 72%; } }
 .home .tiles h2::after { color: #13151A; }
