@@ -35,7 +35,7 @@
   <!-- Styles -->
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/home.css">
-  <link rel="stylesheet" href="./css/modals.css">
+  <link rel="stylesheet" href="./css/modals.css?v=4">
   <link rel="stylesheet" href="./css/refresh.css">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
@@ -186,11 +186,12 @@
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
   <h2 id="hi-title">Get in touch</h2>
   <label for="hi-note">Your message</label>
-  <textarea id="hi-note" rows="5"></textarea>
+  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
+  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
   <div class="acts">
     <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
   </div>
-  <p class="hi-alt">Or write to <b>hafnerchloe@gmail.com</b></p>
+  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
 </dialog>
 <dialog class="pop" id="snap-guardrails" aria-labelledby="sg-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
@@ -226,7 +227,7 @@
   <button class="pop-btn" type="button" data-open="say-hi" aria-haspopup="dialog">Get in touch</button>
   <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
 </footer>
-<script src="./modals.js?v=3"></script>
+<script src="./modals.js?v=4"></script>
 <script src="./protect.js"></script>
 
 </body>

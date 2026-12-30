@@ -27,4 +27,11 @@
     var note = this.value.trim().replace(/\r?\n/g, "\r\n");
     send.href = base + (note ? "&body=" + encodeURIComponent(note) : "");
   });
+  /* Copies the address for visitors with no email app set up. */
+  var copy = $("hi-copy"), said = $("hi-copied");
+  copy.addEventListener("click", function () {
+    var a = copy.dataset.addr, done = function () { said.textContent = " Copied"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(a).then(done, function () { said.textContent = " Press and hold to copy"; });
+    else said.textContent = " Press and hold to copy";
+  });
 })();
