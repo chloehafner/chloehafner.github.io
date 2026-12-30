@@ -96,3 +96,7 @@ footer.sig { margin-top: 64px !important; }
 /* About drawings: labels at the same 16px minimum as the rest of the site */
 .about .tiles .curve text { font-size: 16px; letter-spacing: .2px; }
 .about .tiles .tile:not(.curved) p { font-size: 16px !important; line-height: 22px !important; }
+/* About: one seasonal sticker and line (Dec 30 2026) */
+.about .season { display: flex; align-items: center; gap: 14px; margin: 16px 0 20px; color: #13151A; }
+.about .season .stk { flex: none; width: 72px; transform: rotate(-5deg); }
+.about .season span:empty { display: none; }
