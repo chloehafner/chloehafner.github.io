@@ -1,0 +1,56 @@
+/* Short project pages (Dec 30 2026): Gennev and House Numbers. Same frames as guardrails and the discussion guide. Load after guide.css. */
+.story .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; }
+.story .chips li { margin: 0; padding: 8px 16px; border-radius: 99px; background: #fff; border: 1px solid #E3D7D6; color: #13151A; font-size: 16px !important; line-height: 24px !important; }
+.story .chips li::before, .story .chips li::marker { content: none; }
+.story .bk .chips { margin-top: 14px; }
+/* Numbers */
+body.story .nums { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+body.story .nums li { display: flex; align-items: center; flex-wrap: wrap; gap: 0 14px; margin: 0; padding: 12px 16px; background: #fff; border-radius: 14px; color: #13151A; font-size: 17px; line-height: 24px; }
+body.story .nums li span { flex: 1 1 130px; min-width: 0; }
+body.story .nums li::before, body.story .nums li::marker { content: none; }
+body.story .nums b { flex: none; min-width: 84px; font-size: 26px; line-height: 32px; color: #7A4F35; }
+/* Steps with one picture */
+body.story .rules .pic { margin: 14px 0 0 -48px; }
+body.story .rules .pic img { display: block; width: 100%; height: auto; border-radius: 12px; background: #fff; }
+body.story .rules .say { list-style: none; margin: 14px 0 0 -48px; padding: 0; display: grid; gap: 8px; }
+body.story .rules .say p { margin: 0; padding: 12px 16px; background: #fff; border-radius: 14px; }
+/* What changed: words, then before and after side by side */
+body.story .changes { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+body.story .changes > li { box-sizing: border-box; margin: 0; padding: 18px; background: #fff; border: 2px solid #E3D7D6; border-radius: 20px; }
+body.story .changes > li::before, body.story .changes > li::marker { content: none; }
+body.story .changes h3 { margin: 0 0 4px !important; font-weight: 700 !important; font-size: 19px !important; line-height: 26px !important; }
+body.story .changes p { margin: 0; color: #13151A; font-size: 17px !important; line-height: 25px !important; }
+body.story .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 0; align-items: start; }
+body.story .ba.stack { grid-template-columns: 1fr; gap: 20px; }
+body.story .ba figure { margin: 0; }
+body.story .ba figcaption { margin: 0 0 8px; color: #5E5560; font-weight: 700; font-size: 16px; line-height: 22px; }
+body.story .ba figure + figure figcaption { color: #1F6B3A; }
+body.story .ba img { display: block; width: 100%; height: auto; }
+body.story .ba .screen { box-sizing: border-box; border: 1px solid #E3D7D6; border-radius: 10px; }
+.story #video h2 { margin: 0 0 4px; }
+.story #video p { margin: 0 0 16px; color: #5E5560; font-size: 16px; line-height: 24px; }
+@media only screen and (min-width: 768px) {
+  body.story .nums { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body.story .nums li { flex-direction: column; align-items: flex-start; gap: 4px; }
+  body.story .steps li:has(.pic), body.story .steps li:has(.say) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); column-gap: 24px; grid-template-rows: auto 1fr; }
+  body.story .steps li > :not(.pic):not(.say) { grid-column: 1; }
+  body.story .steps .pic, body.story .steps .say { grid-column: 2; grid-row: 1 / 3; margin: 0; align-self: center; }
+  body.story .changes > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); column-gap: 32px; padding: 28px 32px; align-items: center; }
+  body.story .ba { margin: 0; }
+}
+.story #video .image, .story #video video { width: 100% !important; max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; }
+.story #video video { display: block; height: auto; border-radius: 14px; }
+/* Covers: picture sits beside the title from tablet up, and pictures stay at a size where they are sharp */
+body.project.story #cover .image { max-height: none; }
+body.project.story #cover .image img { width: 100%; max-height: none; height: auto; }
+@media only screen and (min-width: 768px) {
+  body.project.story #cover { display: grid; grid-template-columns: minmax(0, 1fr) 42%; column-gap: 40px; grid-template-rows: 1fr auto auto auto auto 1fr; }
+  body.project.story #cover > * { grid-column: 1; }
+  body.project.story #cover .logo { grid-row: 2; align-self: end; }
+  body.project.story #cover h1 { grid-row: 3; }
+  body.project.story #cover .sub { grid-row: 4; }
+  body.project.story #cover .chips { grid-row: 5; }
+  body.project.story #cover .image { grid-column: 2; grid-row: 1 / 7; width: 100%; max-width: 440px; margin: 0 0 0 auto !important; align-self: center; }
+}
+@media only screen and (min-width: 992px) { body.project.story.gennev #cover .logo { width: 96px; } }
+@media only screen and (min-width: 768px) { body.story .nums li span { flex: none; } }
