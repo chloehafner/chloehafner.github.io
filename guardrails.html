@@ -41,6 +41,7 @@
   <link rel="stylesheet" href="./css/refresh.css?v=1230b">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
+  <link rel="stylesheet" href="./css/demo.css?v=1">
   <link rel="stylesheet" href="./css/spacing.css?v=4">
   <meta property="og:title" content="AI-Ready Design Guardrails Case Study | Chloe Hafner">
   <meta property="og:description" content="One set of design rules for every brand: how a large component library became a rules system for regulated healthcare websites.">
@@ -74,6 +75,11 @@
     <li>For a top pharma account</li>
     <li>April to June 2026</li>
   </ul>
+  <ul class="glance">
+    <li><b>One template</b>UX, visual design, copy and development all work from it.</li>
+    <li><b>Every rule has a source</b>Usability research or accessibility standards.</li>
+    <li><b>In use today</b>Teams are using it on real work.</li>
+  </ul>
 </div>
 
 <!-- Why -->
@@ -83,6 +89,19 @@
   <p class="say">One company can have many brands, and each brand needs a website. Without shared rules, every new site starts from zero. Teams answer the same questions again, and the answers don’t match.</p>
   <p class="say">In healthcare, that costs more than time. People come to these sites worried, looking for answers they can trust. A page that works differently every time makes that harder.</p>
   <p class="say">So I set out to answer each question once, write down the reason, and let every brand start from there and still look like itself.</p>
+</div>
+
+<!-- Try a rule -->
+<div class="section demo" id="demo-fit">
+  <h2>Try one of the rules</h2>
+  <div class="underline"></div>
+  <p class="say">How many choices fit in a row on a phone? Pick a number and see when it breaks.</p>
+  <div class="play">
+    <div class="count" role="group" aria-label="Number of choices"><button type="button" value="2" aria-label="2 choices">2</button><button type="button" value="3" aria-label="3 choices">3</button><button type="button" value="4" aria-label="4 choices">4</button><button type="button" value="5" aria-label="5 choices">5</button></div>
+    <div class="device" aria-hidden="true"><div id="fit-view"></div><div class="chart"><i style="height:45%"></i><i style="height:88%"></i><i style="height:62%"></i></div></div>
+    <p class="verdict" id="fit-verdict" aria-live="polite" aria-atomic="true"></p>
+    <div class="bar"><button class="pop-btn" type="button" id="fit-fix" hidden>Apply the rule</button></div>
+  </div>
 </div>
 
 <!-- Timeline -->
@@ -214,6 +233,7 @@
   <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
   <p class="sig-rights">© 2026 Chloe Hafner. All artwork and designs are my own. Please ask before using them.</p>
 </footer>
+<script src="./demo.js?v=1"></script>
 <script src="./protect.js"></script>
 
 <dialog class="pop" id="say-hi" aria-labelledby="hi-title">
