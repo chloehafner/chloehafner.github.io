@@ -116,8 +116,8 @@ a, button { touch-action: manipulation; }
 .about .path li:first-child::before { top: 36px; }
 .about .path li:last-child::before { bottom: auto; height: 36px; }
 .about .path li::after { content: ""; position: absolute; left: 14px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: #7A4F35; }
-.about .path li:not(.closing):has(details[open])::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
-.about .path li.on::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
+.about .path li:not(.closing):has(details[open])::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker-gold.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
+.about .path li.on::after { left: 0; top: 16px; width: 40px; height: 40px; border-radius: 0; background: url("../img/about/sun-marker-gold.png") center / contain no-repeat; animation: sunrise .45s cubic-bezier(.3, 1.6, .5, 1); }
 @keyframes sunrise { from { transform: scale(.3) rotate(-60deg); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .about .path li::after { animation: none !important; } }
 .about .path summary { display: flex; flex-direction: column; justify-content: center; position: relative; min-height: 72px; padding-right: 40px; list-style: none; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
@@ -252,3 +252,12 @@ body.home .brands ul { background: none; border: 0; box-shadow: none; border-rad
 body.home .brands ul { overflow: visible; column-gap: 32px; }
 body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64px; padding: 8px 0; background: none; border: 0; box-shadow: none; }
 @media only screen and (min-width: 768px) { body.home .brands ul { column-gap: 56px; } }
+/* Phone header v02 (Dec 30 2026): logo and links share one row, so content starts sooner. Links stay visible, no menu button. */
+@media only screen and (max-width: 991px) {
+  .header-wrapper { align-items: center; gap: 8px; margin-bottom: 16px; }
+  .header-wrapper .logo { max-width: 72px; flex: none; }
+  .header-wrapper .nav-links { flex-flow: row wrap; justify-content: flex-end; gap: 0 14px; margin-top: 0; text-align: left; }
+  .header-wrapper .nav-links a { justify-content: center; min-height: 48px; min-width: 44px; padding-left: 0; }
+}
+@media only screen and (max-width: 359px) { .header-wrapper { flex-direction: column; align-items: flex-start; gap: 0; } .header-wrapper .logo { max-width: 64px; } .header-wrapper .nav-links { width: 100%; flex-flow: row nowrap; justify-content: space-between; gap: 0; } }
+@media only screen and (min-width: 600px) and (max-width: 991px) { .header-wrapper .logo { max-width: 96px; } .header-wrapper .nav-links { gap: 0 24px; } }
