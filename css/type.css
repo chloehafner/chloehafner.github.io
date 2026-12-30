@@ -205,3 +205,7 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
   .about .section, .about section { margin-bottom: 28px; }
   footer.sig { margin-top: 40px; }
 }
+
+/* Labels under the About drawings: smaller, so the drawings lead */
+.about .tiles p { font-size: 15px !important; line-height: 20px !important; font-weight: 600; text-wrap: balance; }
+@media only screen and (min-width: 768px) { .about .tiles p { font-size: 16px !important; line-height: 22px !important; } }
