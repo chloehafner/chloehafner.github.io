@@ -231,11 +231,12 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
   @keyframes worm-wiggle { 50% { transform: rotate(-6deg); } }
 }
 
-/* "My work" cards: brown outline like the other tap choices, plus the arrow from the Next project card */
+/* "My work" cards: brown outline like the other tap choices, plus the caret from the Next project card */
 .pop a.card { position: relative; padding: 14px 16px; border-color: #7A4F35; }
 .pop a.card b { padding-right: 40px; }
-.pop a.card::after { content: "→"; content: "→" / ""; position: absolute; right: 14px; top: 11px; font-size: 28px; line-height: 28px; color: #13151A; }
+.pop a.card::after { content: "›"; content: "›" / ""; position: absolute; right: 16px; top: 10px; font-size: 32px; line-height: 28px; font-weight: 600; color: #7A4F35; }
 .pop a.card:active { background: #F1E5D9; }
 @media (hover: hover) { .pop a.card:not(:active):hover { background: #F7EFE8; } .pop a.card:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
 @media (prefers-reduced-motion: no-preference) { .pop a.card::after { transition: transform .22s ease-out; } }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) { .pop a.card:hover::after { transform: translateX(4px); } }
+.project .next .next-card .arrow { font-size: 40px; line-height: 32px; font-weight: 600; color: #7A4F35; }
