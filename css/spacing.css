@@ -140,3 +140,10 @@ footer.sig { margin-top: 64px !important; }
 .pop { box-shadow: 0 0 0 5px #D3C5CB, 0 18px 44px rgba(40, 10, 30, .35); }
 .pop textarea { border-radius: 16px; }
 .pop .card:hover { border-color: #13151A; }
+/* Homepage circles, about 8% bigger (Dec 30 2026). Titles still fit on two lines. */
+@media only screen and (max-width: 359px) { .home .tiles .image-outer { width: 80px; height: 80px; margin-right: 8px; } .home .tiles .image { width: 70px; height: 70px; } .home .tiles img.art { max-width: 54px; max-height: 54px; } }
+@media only screen and (min-width: 360px) and (max-width: 991px) { .home .tiles .image-outer { width: 108px; height: 108px; } .home .tiles .image { width: 95px; height: 95px; } .home .tiles img.art { max-width: 74px; max-height: 74px; } }
+@media only screen and (min-width: 375px) and (max-width: 991px) { .home .tiles .image-outer { width: 121px; height: 121px; } .home .tiles .image { width: 106px; height: 106px; } .home .tiles img.art { max-width: 82px; max-height: 82px; } }
+@media only screen and (min-width: 390px) and (max-width: 991px) { .home .tiles .image-outer { width: 136px; height: 136px; } .home .tiles .image { width: 119px; height: 119px; } .home .tiles img.art { max-width: 93px; max-height: 93px; } }
+@media only screen and (min-width: 600px) and (max-width: 991px) { .home .tiles .image-outer { width: 160px; height: 160px; } .home .tiles .image { width: 141px; height: 141px; } .home .tiles img.art { max-width: 108px; max-height: 108px; } }
+@media only screen and (min-width: 992px) { .home .tiles .image-outer { width: 190px; height: 190px; } .home .tiles .image { width: 170px; height: 170px; } .home .tiles img.art { max-width: 125px; max-height: 125px; } }
