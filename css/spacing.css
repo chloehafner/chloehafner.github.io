@@ -92,3 +92,7 @@ footer.sig { margin-top: 64px !important; }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) { .about .stk-fortune:hover .stk { transform: rotate(-3deg) scale(1.05); } }
 .about .stk-fortune span { text-wrap: balance; }
+
+/* About drawings: labels at the same 16px minimum as the rest of the site */
+.about .tiles .curve text { font-size: 16px; letter-spacing: .2px; }
+.about .tiles .tile:not(.curved) p { font-size: 16px !important; line-height: 22px !important; }
