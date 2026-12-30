@@ -211,3 +211,7 @@ img { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; -
 .illustrations .more-art { margin-top: 32px; }
 .illustrations .more-art p { margin: 0; }
 .illustrations .more-art a { display: inline-block; padding: 10px 2px; margin: -10px -2px; font-weight: 700; }
+
+/* Motion v03 (Dec 29 2026): the slow background color change now updates about 3 times a second
+   instead of on every frame. Each step is one shade or less, so it looks the same and phones do far less work. */
+.color-changing { animation-timing-function: steps(14, end); }
