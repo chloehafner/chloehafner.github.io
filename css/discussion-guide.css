@@ -1,0 +1,8 @@
+/* Discussion guide case study: uses the guardrails page styles, plus these. No client files or names. */
+.guardrails #why .say { color: #5E6B81; max-width: 720px; margin: 0; }
+.guardrails .say a { color: #7A4F35; text-decoration: underline; }
+.guardrails .picks { display: grid; gap: 8px; }
+.guardrails .picks span, .guardrails .phone .ans { padding: 10px 16px; border: 2px solid #7A4F35; border-radius: 99px; background: #fff; }
+.guardrails .picks .on { background: #7A4F35; color: #fff; }
+.guardrails .phone .ans { margin: 0 16px; padding: 6px 12px; text-align: center; }
+.guardrails #timeline .tl { margin-top: 24px; }
