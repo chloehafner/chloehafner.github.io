@@ -6,12 +6,12 @@
 .about .map::-webkit-scrollbar { display: none; }
 .about .map:focus { outline: none; }
 .about .map:focus-visible { outline: 3px solid #13151A; outline-offset: -3px; }
-.about .land { position: relative; width: 1000px; height: 310px; }
-.about .land svg { position: absolute; inset: 0; width: 1000px; height: 310px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.about .land { position: relative; width: 1800px; height: 310px; }
+.about .land svg { position: absolute; inset: 0; width: 1800px; height: 310px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .about .land .faint { stroke: #E3D7D6; stroke-width: 4; }
 .about .land .ink { stroke: #13151A; stroke-width: 4; transition: stroke-dashoffset .7s cubic-bezier(.3, .7, .3, 1); }
-.about .land a { position: absolute; left: var(--x); top: var(--y); width: 132px; margin: -60px 0 0 -66px; color: #13151A; text-decoration: none; text-align: center; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-.about .land a[href="#stop-gennev"]::before { content: ""; position: absolute; left: 40px; top: 46px; width: 58px; height: 34px; border-radius: 50%; background: #FFFBF4; }
+.about .land a { position: absolute; left: var(--x); top: var(--y); width: 168px; margin: -60px 0 0 -84px; color: #13151A; text-decoration: none; text-align: center; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.about .land a[href="#stop-gennev"]::before { content: ""; position: absolute; left: 58px; top: 46px; width: 58px; height: 34px; border-radius: 50%; background: #FFFBF4; }
 .about .land a img { position: relative; display: block; width: auto; height: 116px; max-width: 132px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 1px 2px rgba(60, 30, 50, .28)); transition: transform .35s cubic-bezier(.3, 1.6, .5, 1); }
 .about .land a span { position: relative; display: inline-block; margin-top: 10px; padding: 0 8px; border-radius: 14px; background: #FFFBF4; font-weight: 600; font-size: 16px; line-height: 26px; white-space: nowrap; }
 .about .land a[aria-current=true] img { transform: scale(1.12) rotate(-3deg); }
@@ -39,3 +39,26 @@
 body.about section > p.own { color: #13151A !important; }
 body.about section > p.own + p.own { margin-top: 16px !important; }
 body.about section > p.lead-line { font-size: var(--h2) !important; line-height: 1.4 !important; font-weight: 700; text-wrap: pretty; }
+
+/* Buckets v01 (Dec 30 2026): one soft color frame per topic, so the page scans in chunks. */
+body.about .bucket { box-sizing: border-box; margin: 0 -12px 16px !important; padding: 20px 18px 24px; border: 2px solid; border-radius: 24px; }
+body.about .bucket > h1, body.about .bucket > h2 { margin-top: 0; }
+body.about .bucket > :last-child, body.about .bucket .bio { margin-bottom: 0 !important; }
+body.about .bucket > p.own { margin: 0 !important; }
+body.about .bucket > p.own + p.own { margin-top: 12px !important; }
+body.about .bucket > p.lead-line + p.own { margin-top: 4px !important; }
+body.about .b-me { background: #F3F0F8; border-color: #D9D0E6; }
+body.about .b-star { background: #FFF7E6; border-color: #EBD9A8; }
+body.about .b-path { background: #FFFBF4; border-color: #E3D3C2; overflow: hidden; }
+body.about .b-off { background: #FFEDF1; border-color: #F5C9D5; }
+body.about .b-path .map { margin: 0 -18px; max-width: none; border-radius: 0; }
+body.about .b-path .note { margin-bottom: 0; }
+@media only screen and (min-width: 768px) {
+  body.about .bucket { margin: 0 0 24px !important; padding: 32px 36px 36px; border-radius: 28px; }
+  body.about .b-path .map { margin: 0 -36px; }
+}
+/* Mouse users get a visible scroll bar, since they cannot swipe */
+@media (hover: hover) and (pointer: fine) {
+  .about .map { scrollbar-width: thin; scrollbar-color: #7A4F35 #F1E5D9; }
+}
+body.about .bucket > .star-line { margin-left: auto !important; margin-right: auto !important; }
