@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="./css/motion.css">
   <link rel="stylesheet" href="./css/demo.css?v=1">
   <link rel="stylesheet" href="./css/spacing.css?v=4">
-  <link rel="stylesheet" href="./css/guide.css?v=1">
+  <link rel="stylesheet" href="./css/guide.css?v=2">
   <meta property="og:title" content="AI-Ready Design Guardrails Case Study | Chloe Hafner">
   <meta property="og:description" content="One set of design rules for every brand: how a large component library became a rules system for regulated healthcare websites.">
   <meta property="og:url" content="https://chloehafner.com/guardrails">
@@ -83,18 +83,11 @@
   </ul>
 </div>
 
-<!-- Why -->
-<div class="section bk bk-why" id="why">
-  <h2>Why it needed rules</h2>
-  <p>One company can have many brands, and each one needs a website. Without shared rules, every site starts from zero.</p>
-  <p>So I answered each question once, wrote down why, and let every brand still look like itself.</p>
-</div>
-
 <!-- Try a rule -->
 <div class="section demo" id="demo-fit">
-  <h2>Try one of the rules</h2>
+  <h2>Try a rule</h2>
   <div class="underline"></div>
-  <p class="say">How many choices fit in a row on a phone? Pick a number.</p>
+  <p class="say">How many choices fit in a row? Pick a number.</p>
   <div class="play">
     <div class="count" role="group" aria-label="Number of choices"><button type="button" value="2" aria-label="2 choices">2</button><button type="button" value="3" aria-label="3 choices">3</button><button type="button" value="4" aria-label="4 choices">4</button><button type="button" value="5" aria-label="5 choices">5</button></div>
     <div class="device" aria-hidden="true"><div id="fit-view"></div><div class="chart"><i style="height:45%"></i><i style="height:88%"></i><i style="height:62%"></i></div></div>
@@ -103,104 +96,46 @@
   </div>
 </div>
 
-<!-- Timeline -->
+<!-- Why -->
+<div class="section bk bk-why" id="why">
+  <h2>Why it matters</h2>
+  <p>Without shared rules, every new brand site starts from zero. In healthcare, people arrive worried and need answers they can trust.</p>
+</div>
+
+<!-- Steps -->
 <div class="section" id="timeline">
   <h2>How it came together</h2>
   <div class="underline"></div>
-
-  <ol class="tl">
-
-    <li>
-      <div class="txt">
-        <p class="when">April</p>
-        <h3>When does a website really need a new part?</h3>
-        <p class="say">The component library had grown large, with many exceptions. First I had to know which parts had earned their place.</p>
-        <p class="say why"><b>Why it matters:</b> Every extra part has to be designed, built, reviewed and fixed.</p>
-      </div>
+  <ol class="rules steps">
+    <li class="r1"><p class="when">April</p><h3>Fewer parts</h3><p>Every part had to earn its place.</p>
       <figure class="mock" role="img" aria-label="Before and after. Before: many one-off parts in different shapes and sizes. After: one tidy set.">
         <span class="lab" aria-hidden="true">Before: many one-offs</span>
         <div class="bits" aria-hidden="true"><i style="width:84px"></i><i class="b" style="width:46px;border-radius:4px"></i><i class="c" style="width:110px;height:34px"></i><i style="width:38px;height:38px;border-radius:50%"></i><i class="c" style="width:64px;border-radius:4px"></i><i class="b" style="width:96px;height:20px"></i><i style="width:56px;border-radius:0"></i></div>
         <span class="lab" aria-hidden="true">After: one tidy set</span>
         <div class="bits" aria-hidden="true"><i class="k"></i><i class="k"></i><i class="k"></i></div>
-      </figure>
-    </li>
-
-    <li>
-      <div class="txt">
-        <p class="when">May</p>
-        <h3>How do four teams use the same rule?</h3>
-        <p class="say">I wrote instructions for each part in the same template, with a source for every rule.</p>
-        <p class="say why"><b>Why it matters:</b> A rule with a source ends a debate faster than a rule based on taste.</p>
-      </div>
-      <figure class="mock" role="img" aria-label="One template, with an arrow down to four teams: UX, visual design, copy and development.">
-        <div class="flow" aria-hidden="true">
-          <div class="step"><span class="lab">One template</span></div>
-          <span class="arrow">↓</span>
-          <div class="teams"><span>UX</span><span>Visual design</span><span>Copy</span><span>Development</span></div>
-        </div>
-      </figure>
-    </li>
-
-    <li>
-      <div class="txt">
-        <p class="when">Early June</p>
-        <h3>What can never go wrong?</h3>
-        <p class="say">On a medicine’s website, the safety information has to stay in view. I built that into the system.</p>
-        <p class="say why"><b>Why it matters:</b> Building it in makes the safe choice the easy one.</p>
-      </div>
+      </figure></li>
+    <li class="r2"><p class="when">May</p><h3>One template</h3><p>Same order every time, so four teams find what they need fast.</p></li>
+    <li class="r3"><p class="when">Early June</p><h3>Safety always in view</h3><p>I built it in, so the safe choice is the easy one.</p>
       <figure class="mock" role="img" aria-label="A phone showing a medicine website, with a bar at the bottom of the screen labeled Safety information.">
         <div class="phone" aria-hidden="true"><div class="bar m"></div><div class="bar s"></div><div class="bar m"></div><b>Safety information</b></div>
-      </figure>
-    </li>
-
-    <li>
-      <div class="txt">
-        <p class="when">Late June</p>
-        <h3>What if there’s no easy answer?</h3>
-        <p class="say">Some layouts work on a big screen and break on a phone. When there was no easy answer, I made the call and wrote it down.</p>
-        <p class="say why"><b>Why it matters:</b> A rule without a reason gets ignored the first time it’s in the way.</p>
-      </div>
-      <figure class="mock" role="img" aria-label="One layout on a computer and on a phone. Three blocks sit side by side on the computer and stack on the phone.">
-        <span class="lab" aria-hidden="true">Fits a big screen and a phone</span>
-        <div class="fit" aria-hidden="true"><div class="screen"><i></i><i></i><i></i></div><div class="screen small"><i></i><i></i><i></i></div></div>
-      </figure>
-    </li>
-
-    <li>
-      <div class="txt">
-        <p class="when">Late June</p>
-        <h3>Could AI follow the rules too?</h3>
-        <p class="say">I directed AI to build the instructions in Figma, with strict limits. The rules became one shared file that AI tools can read.</p>
-        <p class="say why"><b>Why it matters:</b> AI fills gaps with confident guesses. In healthcare, a guess is a risk, so a person made every call.</p>
-      </div>
-      <figure class="mock" role="img" aria-label="A flow of three steps: guardrails, then one shared file, then AI tools and developers.">
-        <div class="flow" aria-hidden="true">
-          <div class="step"><span class="lab">Guardrails</span></div>
-          <span class="arrow">↓</span>
-          <div class="step"><span class="lab">One shared file</span></div>
-          <span class="arrow">↓</span>
-          <div class="step"><span class="lab">AI tools and developers</span></div>
-        </div>
-      </figure>
-    </li>
-
-
+      </figure></li>
+    <li class="r4"><p class="when">Late June</p><h3>The hard calls</h3><p>When a layout broke on a phone, I made the call and wrote down why.</p></li>
+    <li class="r5"><p class="when">Late June</p><h3>AI, with limits</h3><p>AI did the building. A person made every call. The rules became one shared file that AI tools can read.</p></li>
   </ol>
 </div>
 
 <!-- What carries over -->
-<div class="section" id="carry">
-  <h2>What carries over to any team</h2>
-  <div class="underline"></div>
-  <ol class="rules">
-    <li class="r1"><h3>Ask before you add</h3><p>The best new part is often the one you didn’t need.</p></li>
-    <li class="r2"><h3>Write the why</h3><p>People follow what they understand.</p></li>
-    <li class="r3"><h3>Make the right choice easy</h3><p>Good defaults beat reminders.</p></li>
-  </ol>
+<div class="section bk bk-test" id="carry">
+  <h2>What works on any team</h2>
+  <ul class="wins">
+    <li><b>Ask</b> before you add</li>
+    <li><b>Write the why,</b> not just the rule</li>
+    <li><b>Make</b> the right choice the easy one</li>
+  </ul>
 </div>
 
 <!-- Next step -->
-<p class="section private">The full rules stay private. I’m happy to talk about how I built them.</p>
+<p class="section private">The full rules stay private. Happy to talk about them.</p>
 <nav class="section next" aria-label="Next project">
   <a class="next-card" href="./discussion-guide"><span class="k">Next project</span><b>Helping patients talk with their doctor</b><span class="arrow" aria-hidden="true">›</span></a>
 </nav>

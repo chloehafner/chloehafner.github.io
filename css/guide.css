@@ -25,3 +25,16 @@ body.project .rules .r5 { background: #F3F0F8; border-color: #D9D0E6; }
   body.project .wins { grid-template-columns: repeat(3, 1fr); }
   body.project .rules { grid-template-columns: 1fr 1fr; gap: 16px; }
 }
+/* Steps: the same numbered frames with a month on top and one small picture */
+body.project .rules .when { margin: 0; color: #7A4F35; font-weight: 700; font-size: 16px !important; line-height: 22px !important; }
+body.project .rules .when + h3 { margin-top: 0 !important; }
+body.project .rules .mock { margin: 14px 0 0 -48px; max-width: none; }
+body.project .rules .mock .phone { max-width: 170px; min-height: 0; height: 150px; }
+@media only screen and (min-width: 768px) { body.project .rules .mock { margin-left: 0; } }
+/* Laptop: steps stack in one column, picture on the right, so no frame has empty space */
+@media only screen and (min-width: 768px) {
+  body.project .steps { grid-template-columns: 1fr; }
+  body.project .steps li:has(.mock) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); column-gap: 24px; grid-template-rows: auto auto 1fr; }
+  body.project .steps li:has(.mock) > :not(.mock) { grid-column: 1; }
+  body.project .steps .mock { grid-column: 2; grid-row: 1 / 4; margin: 0; align-self: center; }
+}
