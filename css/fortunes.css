@@ -9,7 +9,6 @@
 .fortunes #n { font-size: 16px; line-height: 24px; color: #5E6B81; margin: 12px 0 0; }
 .fortunes #sheet { background: #fff; border-radius: 16px; padding: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .fortunes #sheet button { position: relative; aspect-ratio: 1; border: 0; border-radius: 16px; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; }
-.fortunes #sheet button:active { transform: scale(.94); }
 .fortunes #sheet img { width: 100%; height: 100%; object-fit: contain; padding: 4px; filter: drop-shadow(0 1px 2px rgba(60, 30, 50, .35)); }
 .fortunes #sheet .done { background: #FCE5E9; }
 .fortunes #sheet .done::after { content: "\2713"; position: absolute; top: 6px; right: 6px; width: 24px; height: 24px; border-radius: 50%; background: #13151A; color: #fff; font: 700 14px/24px "Open Sans", sans-serif; text-align: center; }
