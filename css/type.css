@@ -1,6 +1,7 @@
 /* Type and spacing system v01, 2026-12-29. Loaded last on every page.
    One place for every font size. Based on Apple's text styles and Material 3's type scale.
-   px sizes are used so older iPads match newer phones. Nothing is under 16px. */
+   px sizes are used so older iPads match newer phones. Reading text is never under 16px.
+   Caption is only for short labels under drawings. */
 :root {
   --h1: 24px;      --h1-line: 32px;
   --h2: 20px;      --h2-line: 28px;
@@ -8,6 +9,7 @@
   --card: 18px;    --card-line: 24px;
   --body: 17px;    --body-line: 26px;
   --small: 16px;   --small-line: 24px;
+  --caption: 14px; --caption-line: 20px;
   --section: 48px; /* between sections */
   --stack: 12px;   /* between a heading and its text */
 }
@@ -206,6 +208,11 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
   footer.sig { margin-top: 40px; }
 }
 
-/* Labels under the About drawings: smaller, so the drawings lead */
-.about .tiles p { font-size: 15px !important; line-height: 20px !important; font-weight: 600; text-wrap: balance; }
-@media only screen and (min-width: 768px) { .about .tiles p { font-size: 16px !important; line-height: 22px !important; } }
+/* Labels under the About drawings: caption size, 8px under each drawing, clear space before the next row */
+.about .tiles img { object-fit: contain; object-position: 50% 100%; display: block; }
+.about .tiles p { margin-top: 8px !important; font-size: var(--caption) !important; line-height: var(--caption-line) !important; font-weight: 600; text-wrap: balance; }
+@media only screen and (max-width: 767px) { .about .tiles .tile { margin-bottom: 24px; } }
+
+/* Newer pieces, set to the same type scale */
+.next-card .k, .pop .card, .pop .card b, .home .brands li.more { font-size: var(--small) !important; line-height: var(--small-line) !important; }
+.next-card b { font-size: var(--h3) !important; line-height: var(--h3-line) !important; }
