@@ -4,3 +4,6 @@
   document.addEventListener("contextmenu", stop);
   document.addEventListener("dragstart", stop);
 })();
+
+/* iPhone and iPad Safari only show the press-down "squish" (css/motion.css) when a page listens for touch. */
+document.addEventListener("touchstart", function () {}, { passive: true });

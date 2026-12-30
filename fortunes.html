@@ -100,9 +100,14 @@
     tally();
     $("next").textContent = count === S.length ? "Start a fresh sheet" : "Next sticker";
   }
+  /* One light tap in the hand per peel, on phones whose browser allows it. Off for reduced motion. */
+  function tick() {
+    if (navigator.vibrate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) navigator.vibrate(12);
+  }
   B.forEach(function (x, i) {
     x.addEventListener("click", function () {
       peel(i);
+      tick();
       var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       $("stage").scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
     });
@@ -112,6 +117,7 @@
     var i = (cur + 1) % S.length;
     while (seen[i]) i = (i + 1) % S.length;
     peel(i);
+    tick();
   });
   tally();
 })();
