@@ -21,4 +21,10 @@
   var asked = document.getElementById(location.hash.slice(1));
   if (asked && !asked.matches("dialog.pop")) asked = null;
   if (asked) { show(asked); if (history.replaceState) history.replaceState(null, "", location.pathname + location.search); }
+  /* The visitor's message goes into the email. It only sends when they press send in their own mail app. */
+  var send = $("hi-send"), base = send.href;
+  $("hi-note").addEventListener("input", function () {
+    var note = this.value.trim().replace(/\r?\n/g, "\r\n");
+    send.href = base + (note ? "&body=" + encodeURIComponent(note) : "");
+  });
 })();

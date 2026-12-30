@@ -171,10 +171,12 @@
 <dialog class="pop" id="say-hi" aria-labelledby="hi-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
   <h2 id="hi-title">Get in touch</h2>
-  <p>Send me an email at <b>hafnerchloe@gmail.com</b></p>
+  <label for="hi-note">Your message</label>
+  <textarea id="hi-note" rows="5"></textarea>
   <div class="acts">
-    <a class="pop-btn" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
+    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
   </div>
+  <p class="hi-alt">Or write to <b>hafnerchloe@gmail.com</b></p>
 </dialog>
 <dialog class="pop" id="snap-guardrails" aria-labelledby="sg-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
@@ -210,7 +212,7 @@
   <button class="pop-btn" type="button" data-open="say-hi" aria-haspopup="dialog">Get in touch</button>
   <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
 </footer>
-<script src="./modals.js?v=2"></script>
+<script src="./modals.js?v=3"></script>
 <script src="./protect.js"></script>
 
 </body>

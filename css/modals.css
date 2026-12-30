@@ -25,3 +25,4 @@
 .pop :focus-visible,.pop-btn:focus-visible{outline:3px solid #7A4F35;outline-offset:3px}
 .home .intro .role{font-size:18px;line-height:28px;font-weight:600;color:#13151A;margin:12px 0 14px}
 @media only screen and (min-width:992px){.home .intro .role{font-size:26px;margin-left:25px}.home .intro .pop-btn{margin-left:25px}}
+.pop .hi-alt{margin:16px 0 0;text-align:center;font-size:16px;overflow-wrap:anywhere}
