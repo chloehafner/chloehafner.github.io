@@ -41,7 +41,7 @@
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
   <meta property="og:title" content="Design Guardrails Case Study | Chloe Hafner">
-  <meta property="og:description" content="One set of design rules for every brand: how a tangled component library became a rules system for regulated healthcare websites.">
+  <meta property="og:description" content="One set of design rules for every brand: how a large component library became a rules system for regulated healthcare websites.">
   <meta property="og:url" content="https://chloehafner.com/guardrails">
   <meta property="og:type" content="website">
 </head>
@@ -65,7 +65,7 @@
 <div class="section" id="cover">
   <p class="kicker">Design guardrails, 2026</p>
   <h1>One set of rules for every brand</h1>
-  <p class="sub">How a tangled component library became one set of standards, written for design, development, copy and legal.</p>
+  <p class="sub">How a large component library became one set of standards, written for design, development, copy and legal.</p>
   <ul class="chips">
     <li>My role: created and wrote the system</li>
     <li>For a top pharma account</li>
@@ -83,14 +83,14 @@
     <li>
       <div class="txt">
         <p class="when">April</p>
-        <h3>Started with a tangle</h3>
-        <p class="say">The component library had grown messy, with too many components and too many exceptions. I began with one question: what earns a component? My test: it has to enforce a shared rule.</p>
+        <h3>Started with a question</h3>
+        <p class="say">The component library, a shared set of website parts, had grown large, with many exceptions. I began with one question: what earns a component?</p>
       </div>
-      <figure class="mock" role="img" aria-label="A checklist titled Component or pattern, with three checks: it has behavior or states, it holds a decision that must stay consistent, and it is used in three or more places.">
-        <span class="lab" aria-hidden="true">Component or pattern?</span>
-        <div class="row" aria-hidden="true"><span class="tick">✓</span><span>Has behavior or states</span></div>
-        <div class="row" aria-hidden="true"><span class="tick">✓</span><span>Holds a decision that must stay consistent</span></div>
-        <div class="row" aria-hidden="true"><span class="tick">✓</span><span>Used in 3 or more places</span></div>
+      <figure class="mock" role="img" aria-label="Before and after. Before: many one-off parts in different shapes and sizes. After: one tidy set.">
+        <span class="lab" aria-hidden="true">Before: many one-offs</span>
+        <div class="bits" aria-hidden="true"><i style="width:84px"></i><i class="b" style="width:46px;border-radius:4px"></i><i class="c" style="width:110px;height:34px"></i><i style="width:38px;height:38px;border-radius:50%"></i><i class="c" style="width:64px;border-radius:4px"></i><i class="b" style="width:96px;height:20px"></i><i style="width:56px;border-radius:0"></i></div>
+        <span class="lab" aria-hidden="true">After: one tidy set</span>
+        <div class="bits" aria-hidden="true"><i class="k"></i><i class="k"></i><i class="k"></i></div>
       </figure>
     </li>
 
@@ -98,14 +98,14 @@
       <div class="txt">
         <p class="when">May</p>
         <h3>One template for every component</h3>
-        <p class="say">I wrote one spec per component, all in the same template: quick rules for UX, visual design, copy and development, then structure, behavior, accessibility and a list of things to never do. Every rule cites usability research or WCAG accessibility standards.</p>
+        <p class="say">I wrote one spec per component, all in the same template, so UX, visual design, copy and development can each find their part. Every rule cites usability research or WCAG accessibility standards.</p>
       </div>
-      <figure class="mock" role="img" aria-label="The layout of one spec page, top to bottom: title and summary, a warning callout, a dark Quick rules box for four teams, numbered sections, and a Never do these list.">
-        <div class="block sand" aria-hidden="true"><span class="lab">Title and summary</span><div class="bar m"></div></div>
-        <div class="block blush" aria-hidden="true"><span class="lab">Watch out</span><div class="bar s"></div></div>
-        <div class="block ink" aria-hidden="true"><span class="lab">Quick rules for 4 teams</span><div class="bar m"></div><div class="bar s"></div></div>
-        <div class="block lav" aria-hidden="true"><span class="lab">01 Structure · 02 Behavior · 03 Accessibility</span><div class="bar m"></div></div>
-        <div class="row" aria-hidden="true"><span class="tick no">✕</span><span>Never do these</span></div>
+      <figure class="mock" role="img" aria-label="One template, with an arrow down to four teams: UX, visual design, copy and development.">
+        <div class="flow" aria-hidden="true">
+          <div class="step"><span class="lab">One template</span></div>
+          <span class="arrow">↓</span>
+          <div class="teams"><span>UX</span><span>Visual design</span><span>Copy</span><span>Development</span></div>
+        </div>
       </figure>
     </li>
 
@@ -113,15 +113,10 @@
       <div class="txt">
         <p class="when">Early June</p>
         <h3>Regulated content, built in</h3>
-        <p class="say">On a medicine’s website, the safety information has to stay in view. I wrote its states into the rules: it can expand or shrink, it sits behind pop-ups, and it can never be closed.</p>
+        <p class="say">On a medicine’s website, the safety information has to stay in view. I built that into the system.</p>
       </div>
-      <figure class="mock" role="img" aria-label="Three phone screens showing a safety information tray at the bottom: partly open by default, fully expanded, and minimized to a bar. A note says it is never dismissed.">
-        <div class="phones" aria-hidden="true">
-          <div><div class="phone"><i class="t1"></i></div><span>Default</span></div>
-          <div><div class="phone"><i class="t2"></i></div><span>Expanded</span></div>
-          <div><div class="phone"><i class="t3"></i></div><span>Minimized</span></div>
-        </div>
-        <div class="row" aria-hidden="true"><span class="tick no">✕</span><span>Never dismissed</span></div>
+      <figure class="mock" role="img" aria-label="A phone showing a medicine website, with a bar at the bottom of the screen labeled Safety information.">
+        <div class="phone" aria-hidden="true"><div class="bar m"></div><div class="bar s"></div><div class="bar m"></div><b>Safety information</b></div>
       </figure>
     </li>
 
@@ -129,13 +124,11 @@
       <div class="txt">
         <p class="when">Late June</p>
         <h3>The hard calls</h3>
-        <p class="say">A chart selector with too many buttons breaks on phones. My call: two or three options stay as buttons, and four or more become a dropdown. The selected option never relies on color alone.</p>
+        <p class="say">Some layouts work on a big screen and break on a phone. When there was no easy answer, I made the call and wrote it down.</p>
       </div>
-      <figure class="mock" role="img" aria-label="Two examples. Do: three wide buttons, the selected one marked with a check and a heavier border. Don't: five cramped buttons that are too small to tap.">
-        <div class="row" aria-hidden="true"><span class="tick">✓</span><span class="lab">Up to 3 options</span></div>
-        <div class="opts three" aria-hidden="true"><div class="opt on"><span>✓ A</span></div><div class="opt"><span>B</span></div><div class="opt"><span>C</span></div></div>
-        <div class="row" aria-hidden="true"><span class="tick no">✕</span><span class="lab">4 or more: use a dropdown</span></div>
-        <div class="opts five" aria-hidden="true"><div class="opt tiny"></div><div class="opt tiny"></div><div class="opt tiny"></div><div class="opt tiny"></div><div class="opt tiny"></div></div>
+      <figure class="mock" role="img" aria-label="One layout on a computer and on a phone. Three blocks sit side by side on the computer and stack on the phone.">
+        <span class="lab" aria-hidden="true">Fits a big screen and a phone</span>
+        <div class="fit" aria-hidden="true"><div class="screen"><i></i><i></i><i></i></div><div class="screen small"><i></i><i></i><i></i></div></div>
       </figure>
     </li>
 
@@ -160,9 +153,10 @@
 </div>
 
 <!-- Next step -->
+<p class="section private">The full rules stay private. I’m happy to talk about how I built them.</p>
 <nav class="section next" aria-label="Next step">
   <a class="pop-btn" href="./gennev">Next: Gennev</a>
-  <a class="pop-btn light" href="./#say-hi">Get in touch</a>
+  <a class="pop-btn light" href="./#say-hi">Ask me about it</a>
   <a class="top" href="#cover">Back to top</a>
 </nav>
 
