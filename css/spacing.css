@@ -96,3 +96,21 @@ footer.sig { margin-top: 64px !important; }
 /* About drawings: labels at the same 16px minimum as the rest of the site */
 .about .tiles .curve text { font-size: 16px; letter-spacing: .2px; }
 .about .tiles .tile:not(.curved) p { font-size: 16px !important; line-height: 22px !important; }
+/* About: one big seasonal sticker that twinkles, and one line (Dec 30 2026) */
+.about .season { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin: 24px 0 24px; color: #13151A; }
+.about .season-art { position: relative; display: block; width: min(72vw, 260px); padding: 14px 18px 6px 10px; }
+.about .season .stk { width: 100%; transform: rotate(-4deg); }
+.about .season-art i { position: absolute; font-style: normal; line-height: 1; color: #D9B43C; text-shadow: 0 0 6px rgba(255, 236, 160, .9); }
+.about .season-art i:nth-of-type(1) { top: 0; left: 4%; font-size: 26px; }
+.about .season-art i:nth-of-type(2) { top: 6%; right: 2%; font-size: 18px; }
+.about .season-art i:nth-of-type(3) { bottom: 8%; right: 0; font-size: 28px; }
+.about .season-art i:nth-of-type(4) { bottom: 0; left: 0; font-size: 16px; }
+.about .season span:empty { display: none; }
+@media only screen and (min-width: 768px) { .about .season { flex-direction: row; align-items: center; gap: 28px; } .about .season-art { width: 260px; flex: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .about .season-art i { animation: season-twinkle 2.4s ease-in-out infinite; }
+  .about .season-art i:nth-of-type(2) { animation-delay: .6s; }
+  .about .season-art i:nth-of-type(3) { animation-delay: 1.2s; }
+  .about .season-art i:nth-of-type(4) { animation-delay: 1.8s; }
+}
+@keyframes season-twinkle { 0%, 100% { opacity: .25; transform: scale(.7) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(20deg); } }

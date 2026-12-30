@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="./css/refresh.css">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
-  <link rel="stylesheet" href="./css/spacing.css?v=4">
+  <link rel="stylesheet" href="./css/spacing.css?v=6">
   <link rel="stylesheet" href="./css/trail.css?v=3">
   <meta property="og:title" content="About Chloe Hafner | UX Designer in San Francisco">
   <meta property="og:description" content="Chloe Hafner is a UX researcher and UX Designer in San Francisco, California, with about 4.5 years in UX across pharma, women's health and wellness.">
@@ -250,6 +250,16 @@
   <p>
     I draw illustrations for stationery and apparel, and I love cooking comfort food.
   </p>
+  <p class="season" id="season"><span class="season-art"><img class="stk" id="season-stk" src="./img/fortunes/bakery.webp" alt=""><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></span><span id="season-text"><b>This winter:</b> pears and hot cocoa.</span></p>
+  <script>
+  /* One sticker per season, from Chloe's own art. The words show only for seasons she has written. */
+  (function () {
+    var m = new Date().getMonth(), k = m === 11 || m < 2 ? "winter" : m < 5 ? "spring" : m < 8 ? "summer" : "fall";
+    var S = { winter: ["bakery", "<b>This winter:</b> pears and hot cocoa."], spring: ["ladybug", ""], summer: ["marg", ""], fall: ["jam", ""] };
+    document.getElementById("season-stk").src = "./img/fortunes/" + S[k][0] + ".webp";
+    document.getElementById("season-text").innerHTML = S[k][1];
+  })();
+  </script>
   <a class="art-link" href="./illustrations">See my art</a>
 
   <div class="stk-row">
