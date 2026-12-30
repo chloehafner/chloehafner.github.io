@@ -38,4 +38,7 @@
 /* Intro in Chloe's own words */
 body.about section > p.own { color: #13151A !important; }
 body.about section > p.own + p.own { margin-top: 16px !important; }
-body.about section > p.lead-line { font-size: var(--h2) !important; line-height: 1.4 !important; font-weight: 700; text-wrap: pretty; }
+body.about section > p.lead-line { font-size: var(--h2) !important; line-height: 1.4 !important; font-weight: 700; text-wrap: balance; }
+body.about section > p.star-line { max-width: none !important; }
+body.about .note p, body.about .map-hint { color: #13151A !important; }
+body.about .star-line + .path-title { margin-top: 40px !important; }
