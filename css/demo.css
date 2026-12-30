@@ -1,0 +1,49 @@
+/* Try-it demos on the two lead case studies, v01 (Dec 30 2026). Made-up content, no client files. */
+.demo { display: none; }
+.demo.on { display: block; }
+.demo .say { color: #5E6B81; max-width: 720px; margin: 0 0 20px; }
+.demo .play { box-sizing: border-box; max-width: 720px; padding: 24px; background: #fff; border: 1px solid #E3D7D6; border-radius: 24px; }
+.demo .q { margin: 0 0 4px !important; color: #13151A; font-weight: 700; font-size: var(--h3) !important; line-height: var(--h3-line) !important; }
+.demo .q:focus { outline: none; }
+.demo .hint { margin: 0 0 16px; color: #5E6B81; }
+.demo fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.demo .opts { display: grid; gap: 10px; }
+.demo .opts label { position: relative; display: flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 10px 18px; border: 2px solid #7A4F35; border-radius: 28px; color: #13151A; font-size: 17px; line-height: 24px; cursor: pointer; }
+.demo .opts input { position: absolute; opacity: 0; width: 100%; height: 100%; left: 0; top: 0; margin: 0; cursor: pointer; }
+.demo .opts label:has(input:checked) { background: #7A4F35; color: #fff; }
+.demo .opts label:has(input:checked)::before { content: "✓"; margin-right: 10px; font-weight: 700; }
+.demo .opts label:has(input:focus-visible), .demo button:focus-visible { outline: 3px solid #13151A; outline-offset: 3px; }
+.demo .msg { min-height: 26px; margin: 12px 0 0; color: #13151A; font-weight: 600; }
+.demo .bar { display: flex; gap: 12px; align-items: center; margin-top: 12px; }
+.demo .text-btn { min-height: 48px; padding: 0 8px; border: 0; background: none; color: #13151A; font: 600 17px/1.2 "Open Sans", sans-serif; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.demo .steps { display: flex; gap: 6px; margin: 0 0 20px; }
+.demo .steps i { flex: 1; height: 6px; border-radius: 3px; background: #E3D7D6; }
+.demo .steps i.done { background: #7A4F35; }
+.demo ol.list { margin: 0; padding: 0; list-style: none; counter-reset: q; }
+.demo ol.list li { counter-increment: q; display: flex; gap: 14px; margin: 0; padding: 14px 0; border-top: 1px solid #E3D7D6; color: #13151A; }
+.demo ol.list li::before { content: counter(q); flex: none; width: 30px; height: 30px; border-radius: 50%; background: #F1E5D9; font-weight: 700; text-align: center; line-height: 30px; }
+.demo ol.list li:first-child { font-weight: 700; }
+.demo ol.list li:first-child::before { background: #7A4F35; color: #fff; }
+
+/* Guardrails: how many choices fit */
+.demo .count { display: flex; gap: 10px; }
+.demo .count button { width: 56px; height: 56px; border: 2px solid #7A4F35; border-radius: 50%; background: #fff; color: #13151A; font: 700 18px/1 "Open Sans", sans-serif; cursor: pointer; }
+.demo .count button[aria-pressed=true] { background: #7A4F35; color: #fff; }
+.demo .device { box-sizing: border-box; width: 100%; max-width: 300px; margin: 24px auto 0; padding: 26px 14px 22px; border: 2px solid #13151A; border-radius: 28px; background: #FEF5F9; }
+.demo .row { display: flex; gap: 6px; }
+.demo .row span { flex: 1 1 0; min-width: 0; box-sizing: border-box; height: 44px; padding: 0 2px; border-radius: 12px; background: #EBE8EF; color: #13151A; font-size: 16px; line-height: 44px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.demo .row span:first-child { background: #13151A; color: #fff; }
+.demo .drop { display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; height: 48px; padding: 0 16px; border: 2px solid #13151A; border-radius: 12px; background: #fff; color: #13151A; font-size: 16px; }
+.demo .chart { display: flex; align-items: flex-end; gap: 10px; height: 110px; margin-top: 18px; padding: 12px; border-radius: 12px; background: #fff; }
+.demo .chart i { flex: 1; border-radius: 6px 6px 0 0; background: #D3C5CB; }
+.demo .chart i:nth-child(2) { background: #7A4F35; }
+.demo .verdict { margin: 18px 0 0; color: #13151A; }
+.demo .verdict b { display: block; }
+
+@media only screen and (max-width: 359px) { .demo .play { padding: 16px; } .demo .device { padding-left: 10px; padding-right: 10px; } }
+
+/* At a glance */
+.guardrails .glance { display: grid; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; max-width: 720px; }
+.guardrails .glance li { margin: 0; padding: 16px 20px; border-radius: 16px; background: #F1E5D9; color: #13151A; }
+.guardrails .glance b { display: block; font-size: 20px; line-height: 28px; }
+@media only screen and (min-width: 768px) { .guardrails .glance { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; } .demo .opts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .demo .play { padding: 32px; } }
