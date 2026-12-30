@@ -197,3 +197,11 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
   .home .brands .hn { width: 164px; }
 }
 @media only screen and (min-width: 992px) { .home .brands { margin-top: 56px; } .home .brands .gn { width: 140px; margin-top: -16px; } .home .brands .hn { width: 196px; } .home .brands li.more { padding: 20px 36px; } }
+
+/* Phones: air where things touched, less empty space between sections, so there is less to scroll. Drawings keep their size. */
+@media only screen and (max-width: 767px) {
+  .about .tiles .tile { margin-bottom: 16px; }
+  .about .tiles { margin-bottom: 8px; }
+  .about .section, .about section { margin-bottom: 28px; }
+  footer.sig { margin-top: 40px; }
+}
