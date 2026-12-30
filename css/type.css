@@ -292,3 +292,10 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 }
 @media only screen and (min-width: 992px) { .home .tiles h2, .home .tiles p { max-width: 228px; } }
 @media only screen and (min-width: 360px) and (max-width: 991px) { .home .tiles .tile { margin-bottom: 28px; } }
+
+/* Worked with: newest first, both logos at the same visual weight (letters about the same height) */
+body.home .brands .gn { width: 104px; margin-top: -11px; }
+body.home .brands .hn { width: 136px; }
+@media only screen and (max-width: 359px) { body.home .brands .gn { width: 84px; margin-top: -9px; } body.home .brands .hn { width: 110px; } }
+@media only screen and (min-width: 768px) { body.home .brands .gn { width: 142px; margin-top: -15px; } body.home .brands .hn { width: 186px; } }
+@media only screen and (min-width: 992px) { body.home .brands .gn { width: 164px; margin-top: -17px; } body.home .brands .hn { width: 214px; } }
