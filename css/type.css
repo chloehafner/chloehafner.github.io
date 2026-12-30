@@ -247,3 +247,19 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 .home .sig .sig-line { margin-bottom: 4px; }
 .home .sig .sig-scope { max-width: 20em; margin: 0 auto 20px; font-size: var(--body); line-height: var(--body-line); text-align: center; text-wrap: balance; color: #13151A; }
 @media only screen and (min-width: 768px) { .home .brands li { flex: 0 0 50%; } }
+
+/* Homepage projects look tappable: a brown caret on each one */
+.home .tiles a { position: relative; display: block; }
+@media only screen and (max-width: 991px) {
+  .home .tiles .tile { padding-right: 28px; box-sizing: border-box; }
+  .home .tiles a::after { content: "›"; content: "›" / ""; position: absolute; right: 4px; top: calc(50% - 12px); transform: translateY(-50%); font-size: 36px; line-height: 36px; font-weight: 600; color: #7A4F35; }
+}
+@media only screen and (min-width: 992px) { .home .tiles h2::after { content: " ›"; content: " ›" / ""; font-size: 1.35em; line-height: 0; font-weight: 600; color: #7A4F35; } }
+@media (hover: hover) { .home .tiles a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
+@media only screen and (min-width: 600px) and (max-width: 991px) { .home .tiles a { width: 100%; max-width: 400px; } }
+@media only screen and (max-width: 359px) {
+  .home .tiles .tile { padding-right: 18px; }
+  .home .tiles a::after { right: 0; font-size: 30px; }
+  .home .tiles .image-outer { width: 60px !important; height: 60px !important; margin-right: 10px !important; }
+  .home .tiles .image { width: 51px !important; height: 51px !important; }
+}
