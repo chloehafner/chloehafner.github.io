@@ -1,11 +1,6 @@
 /* Opens the homepage pop-ups. One can also open from a link, like /#say-hi. */
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var text = {
-    ux: "Hi Chloe, I saw your portfolio and would like to talk about a UX role.",
-    art: "Hi Chloe, I saw your illustrations and would like to talk about a project.",
-    hi: "Hi Chloe, I saw your portfolio and wanted to connect."
-  };
   function show(d) { if (d.showModal) d.showModal(); else { d.classList.add("basic"); d.setAttribute("open", ""); d.querySelector(".x").focus(); } }
   function hide(d) { if (d.close) d.close(); else d.removeAttribute("open"); }
   document.querySelectorAll("[data-open]").forEach(function (b) {
@@ -26,19 +21,17 @@
   var asked = document.getElementById(location.hash.slice(1));
   if (asked && !asked.matches("dialog.pop")) asked = null;
   if (asked) { show(asked); if (history.replaceState) history.replaceState(null, "", location.pathname + location.search); }
-  var chips = document.querySelectorAll("#say-hi [data-topic]");
-  chips.forEach(function (c) {
-    c.addEventListener("click", function () {
-      chips.forEach(function (o) { o.setAttribute("aria-pressed", String(o === c)); });
-      $("hi-note").value = text[c.dataset.topic];
-      $("hi-status").textContent = "";
-    });
+  /* The visitor's message goes into the email. It only sends when they press send in their own mail app. */
+  var send = $("hi-send"), base = send.href;
+  $("hi-note").addEventListener("input", function () {
+    var note = this.value.trim().replace(/\r?\n/g, "\r\n");
+    send.href = base + (note ? "&body=" + encodeURIComponent(note) : "");
   });
-  $("hi-copy").addEventListener("click", function () {
-    var fail = function () { $("hi-note").select(); $("hi-status").textContent = "Press and hold the note to copy it."; };
-    if (!navigator.clipboard) return fail();
-    navigator.clipboard.writeText($("hi-note").value).then(function () {
-      $("hi-status").textContent = "Copied! Paste it in a LinkedIn message.";
-    }, fail);
+  /* Copies the address for visitors with no email app set up. */
+  var copy = $("hi-copy"), said = $("hi-copied");
+  copy.addEventListener("click", function () {
+    var a = copy.dataset.addr, done = function () { said.textContent = " Copied"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(a).then(done, function () { said.textContent = " Press and hold to copy"; });
+    else said.textContent = " Press and hold to copy";
   });
 })();

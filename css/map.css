@@ -1,0 +1,36 @@
+/* About: a map of Chloe's path, v01 (Dec 30 2026). Her drawings are the landmarks. One ink swirl joins them.
+   Panning is the browser's own scroll. Without scripts, every stop shows as plain text under the map. */
+.about .map-hint { margin: 0 0 12px; color: #5E6B81; }
+.about .map-hint .mouse { display: none; }
+.about .map { margin: 0 -24px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: #FFFBF4; }
+.about .map::-webkit-scrollbar { display: none; }
+.about .map:focus { outline: none; }
+.about .map:focus-visible { outline: 3px solid #13151A; outline-offset: -3px; }
+.about .land { position: relative; width: 1000px; height: 310px; }
+.about .land svg { position: absolute; inset: 0; width: 1000px; height: 310px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.about .land .faint { stroke: #E3D7D6; stroke-width: 4; }
+.about .land .ink { stroke: #13151A; stroke-width: 4; transition: stroke-dashoffset .7s cubic-bezier(.3, .7, .3, 1); }
+.about .land a { position: absolute; left: var(--x); top: var(--y); width: 132px; margin: -60px 0 0 -66px; color: #13151A; text-decoration: none; text-align: center; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.about .land a[href="#stop-gennev"]::before { content: ""; position: absolute; left: 40px; top: 46px; width: 58px; height: 34px; border-radius: 50%; background: #FFFBF4; }
+.about .land a img { position: relative; display: block; width: auto; height: 116px; max-width: 132px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 1px 2px rgba(60, 30, 50, .28)); transition: transform .35s cubic-bezier(.3, 1.6, .5, 1); }
+.about .land a span { position: relative; display: inline-block; margin-top: 10px; padding: 0 8px; border-radius: 14px; background: #FFFBF4; font-weight: 600; font-size: 16px; line-height: 26px; white-space: nowrap; }
+.about .land a[aria-current=true] img { transform: scale(1.12) rotate(-3deg); }
+.about .land a[aria-current=true] span { background: #13151A; color: #fff; }
+.about .land a:focus-visible { outline: 3px solid #13151A; outline-offset: 2px; border-radius: 12px; }
+.about .notes { margin-top: 20px; }
+.about .note { max-width: 620px; margin: 0 0 24px; }
+.about .notes.live { display: grid; }
+.about .notes.live .note { grid-area: 1 / 1; margin: 0; visibility: hidden; opacity: 0; transition: opacity .3s; }
+.about .notes.live .note.on { visibility: visible; opacity: 1; }
+.about .note .when { margin: 0; color: #5E6B81; font-size: 16px; line-height: 24px; }
+.about .note h4 { margin: 0 0 4px; color: #13151A; font-weight: 700; font-size: 22px; line-height: 30px; letter-spacing: 0; text-align: left; }
+.about .note h4:focus { outline: none; }
+.about .note p { margin: 0; }
+.about .note a { display: inline-flex; align-items: center; min-height: 48px; color: #13151A; text-decoration: underline; text-underline-offset: 4px; }
+@media only screen and (min-width: 1100px) { .about .map { margin: 0; max-width: 1000px; border-radius: 24px; } }
+@media (hover: hover) and (pointer: fine) {
+  .about .land a:hover img { transform: scale(1.08) rotate(-2deg); }
+  .about .map-hint .mouse { display: inline; }
+  .about .map-hint .touch { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .about .land .ink, .about .land a img, .about .notes.live .note { transition: none; } }

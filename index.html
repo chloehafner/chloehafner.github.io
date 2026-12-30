@@ -16,10 +16,11 @@
 
   <!-- SEO -->
   <meta charset="UTF-8">
-  <title>Chloe Hafner | Healthcare UX Researcher and Designer, San Francisco</title>
-  <meta name="description" content="UX researcher and Senior UX Designer in San Francisco. I lead UX for healthcare brands, from research through handoff, with experience in pharma, women's health and wellness.">
+  <title>Chloe Hafner | Healthcare UX Designer, San Francisco</title>
+  <meta name="description" content="UX researcher and UX Designer in San Francisco. I lead UX for healthcare brands, from research through handoff, including pharma and women's health.">
   <link href="https://chloehafner.com/" rel="canonical">
-  <meta property="og:image" content="https://chloehafner.com/img/logo.png" />
+  <meta property="og:image" content="https://chloehafner.com/img/share-card.png" />
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noai, noimageai">
 
@@ -35,15 +36,16 @@
   <!-- Styles -->
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/home.css">
-  <link rel="stylesheet" href="./css/modals.css">
-  <link rel="stylesheet" href="./css/refresh.css">
+  <link rel="stylesheet" href="./css/modals.css?v=5">
+  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
-  <meta property="og:title" content="Chloe Hafner | Healthcare UX Researcher and Designer, San Francisco">
-  <meta property="og:description" content="UX researcher and Senior UX Designer in San Francisco. I lead UX for healthcare brands, from research through handoff, with experience in pharma, women's health and wellness.">
+  <link rel="stylesheet" href="./css/spacing.css?v=4">
+  <meta property="og:title" content="Chloe Hafner | Healthcare UX Designer, San Francisco">
+  <meta property="og:description" content="UX researcher and UX Designer in San Francisco. I lead UX for healthcare brands, from research through handoff, including pharma and women's health.">
   <meta property="og:url" content="https://chloehafner.com/">
   <meta property="og:type" content="website">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Chloe Hafner", "url": "https://chloehafner.com/", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "jobTitle": "Senior UX Designer", "url": "https://chloehafner.com/", "image": "https://chloehafner.com/img/about/chloe-web.jpg", "homeLocation": {"@type": "City", "name": "San Francisco", "containedInPlace": {"@type": "State", "name": "California"}}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "San Diego State University"}, "knowsAbout": ["UX design", "Healthcare UX", "Pharma UX", "Women's health", "Accessibility", "UX research"], "sameAs": ["https://www.linkedin.com/in/chloehafner"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Chloe Hafner", "url": "https://chloehafner.com/", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "jobTitle": "UX Designer", "url": "https://chloehafner.com/", "image": "https://chloehafner.com/img/about/chloe-web.jpg", "homeLocation": {"@type": "City", "name": "San Francisco", "containedInPlace": {"@type": "State", "name": "California"}}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "San Diego State University"}, "knowsAbout": ["UX design", "Healthcare UX", "Pharma UX", "Women's health", "Accessibility", "UX research"], "sameAs": ["https://www.linkedin.com/in/chloehafner"]}}</script>
 </head>
 <body class="home color-changing">
 
@@ -73,12 +75,12 @@
     <div class="tile">
       <div class="image-outer bg-light-system">
         <div class="image bg-system">
-          <img src="./img/home/tile-guardrails.svg" alt="Icon for design guardrails">
+          <img src="./img/home/tile-guardrails.svg" alt="Icon for AI-ready design guardrails">
         </div>
       </div>
       <div class="text">
-        <h2>Building one set of rules for every brand</h2>
-        <p>Design guardrails, 2026</p>
+        <h2>Building AI-ready design guardrails</h2>
+        <p>One set of rules, 2026</p>
       </div>
     </div>
   </a>
@@ -98,6 +100,20 @@
     </div>
   </a>
   -->
+
+  <a href="./discussion-guide">
+    <div class="tile">
+      <div class="image-outer bg-light-pink">
+        <div class="image bg-pink">
+          <img src="./img/home/tile-discussion-guide.svg" alt="Breast cancer ribbon icon">
+        </div>
+      </div>
+      <div class="text">
+        <h2>Helping patients talk with their doctor</h2>
+        <p>Doctor discussion guide</p>
+      </div>
+    </div>
+  </a>
 
   <a href="./gennev">
     <div class="tile">
@@ -155,19 +171,11 @@
 
 
 <!-- Pop-ups -->
-<!-- Welcome pop-up: work in progress. Opens once per device. Delete this dialog and its script below when the site is done. -->
-<dialog class="pop pink" id="welcome" aria-labelledby="wm-title">
-  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
-  <h2 id="wm-title" tabindex="-1" autofocus>Hey! This site is a work in progress.</h2>
-  <p>Look around, then check back in the morning. 😉</p>
-  <div class="acts"><button class="pop-btn" type="button" id="wm-go">See the site</button><button class="pop-btn light" type="button" data-open="say-hi">Get in touch</button></div>
-</dialog>
-
 <dialog class="pop" id="quick-version" aria-labelledby="qv-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
   <h2 id="qv-title">My work</h2>
   <p>UX means user experience: how easy something is to use, and how it feels. I ask people what they need, then design it for them. Most of my work is in healthcare.</p>
-  <a class="card" href="./guardrails"><b>Design guardrails</b>Wrote one set of rules for healthcare websites, so each new one has a head start.</a>
+  <a class="card" href="./guardrails"><b>AI-ready design guardrails</b>Wrote one set of rules for healthcare websites, so each new one has a head start.</a>
   <!-- Beth card: hidden until her site opens.
   <a class="card" href="./bodywork-by-beth"><b>Bodywork by Beth</b>Designed a massage therapist’s website, with prices up front and one clear way to book.</a>
   -->
@@ -179,23 +187,18 @@
 <dialog class="pop" id="say-hi" aria-labelledby="hi-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
   <h2 id="hi-title">Get in touch</h2>
-  <fieldset class="chips"><legend>What's it about?</legend>
-    <button type="button" data-topic="ux" aria-pressed="true">A UX role</button>
-    <button type="button" data-topic="art" aria-pressed="false">Illustrations</button>
-    <button type="button" data-topic="hi" aria-pressed="false">Something else</button>
-  </fieldset>
-  <label for="hi-note">Your note</label>
-  <textarea id="hi-note" rows="3">Hi Chloe, I saw your portfolio and would like to talk about a UX role.</textarea>
+  <label for="hi-note">Your message</label>
+  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
+  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
   <div class="acts">
-    <button class="pop-btn light" type="button" id="hi-copy">1. Copy note</button>
-    <a class="pop-btn" href="https://www.linkedin.com/in/chloehafner" target="_blank" rel="noopener noreferrer">2. Open LinkedIn</a>
+    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
   </div>
-  <p role="status" id="hi-status"></p>
+  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
 </dialog>
 <dialog class="pop" id="snap-guardrails" aria-labelledby="sg-title">
   <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
-  <h2 id="sg-title">One set of rules for every brand</h2>
-  <p>A design guardrails system I created for healthcare websites.</p>
+  <h2 id="sg-title">AI-ready design guardrails</h2>
+  <p>One set of rules I created for healthcare websites. AI tools can read it too.</p>
   <ul class="facts">
     <li><b>What I built</b>Shared standards written for design, development, copy and legal.</li>
     <li><b>How I decided</b>Each rule is grounded in usability research and WCAG accessibility standards.</li>
@@ -219,23 +222,14 @@
 
 <!-- Signature: one sun, one line, one button -->
 <footer class="sig">
-  <img class="sig-sun" src="./img/about/north-star.png" width="357" height="360" alt="Chloe Hafner">
-  <p class="sig-role">UX researcher and Senior UX&nbsp;Designer in San&nbsp;Francisco</p>
+  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
+  <p class="sig-role">UX researcher and UX&nbsp;Designer in San&nbsp;Francisco</p>
   <p class="sig-scope">I lead UX for healthcare brands, from research through handoff.</p>
   <p class="sig-line">Want to work together?</p>
   <button class="pop-btn" type="button" data-open="say-hi" aria-haspopup="dialog">Get in touch</button>
   <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
 </footer>
-<script src="./modals.js"></script>
-<script>
-  (function () {
-    var d = document.getElementById('welcome');
-    document.getElementById('wm-go').onclick = function () { d.close(); };
-    if (!d.showModal || document.querySelector('dialog[open]')) return;
-    try { if (localStorage.getItem('welcome-seen-2')) return; localStorage.setItem('welcome-seen-2', '1'); } catch (e) {}
-    d.showModal();
-  })();
-</script>
+<script src="./modals.js?v=4"></script>
 <script src="./protect.js"></script>
 
 </body>

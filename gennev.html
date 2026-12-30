@@ -19,7 +19,9 @@
   <title>Gennev Case Study: Menopause Health UX | Chloe Hafner</title>
   <link href="https://chloehafner.com/gennev" rel="canonical">
   <meta name="description" content="Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.">
-  <meta property="og:image" content="https://chloehafner.com/img/logo.png" />
+  <meta property="og:image" content="https://chloehafner.com/img/gennev/gennev-cover.png" />
+  <meta property="og:image:alt" content="Two iPhones showing the redesigned Gennev menopause assessment">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noai, noimageai">
 
@@ -35,14 +37,16 @@
   <!-- Styles -->
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/project.css">
-  <link rel="stylesheet" href="./css/modals.css">
-  <link rel="stylesheet" href="./css/refresh.css">
+  <link rel="stylesheet" href="./css/modals.css?v=5">
+  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
+  <link rel="stylesheet" href="./css/spacing.css?v=4">
   <meta property="og:title" content="Gennev Case Study: Menopause Health UX | Chloe Hafner">
   <meta property="og:description" content="Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.">
   <meta property="og:url" content="https://chloehafner.com/gennev">
   <meta property="og:type" content="website">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Gennev Case Study: Menopause Health UX", "description": "Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.", "url": "https://chloehafner.com/gennev", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "url": "https://chloehafner.com/"}}</script>
 </head>
 
 <!-- Header-->
@@ -62,7 +66,7 @@
 
 <!-- Cover -->
 <div class="section" id="cover">
-  <img class="logo" src="img/gennev/gennev-logo.png" alt="gennev-logo">
+  <img class="logo" src="img/gennev/gennev-logo.png" alt="Gennev">
   <h1>Empowering women to take control of their health in menopause</h1>
   <p class="sub">through education, support, and personalized resources</p>
   <div class="image">
@@ -130,7 +134,7 @@
 <!-- Project Goals -->
 <div class="section full text-image-flip" id="goals">
   <div class="image">
-    <img loading="lazy" src="img/gennev/gennev-phone-1.png" alt="placeholder">
+    <img loading="lazy" src="img/gennev/gennev-phone-1.png" alt="Phone showing the redesigned results page, with cards for a doctor appointment and a personalized care plan">
   </div>
   <div class="text">
     <div class="goals">
@@ -213,7 +217,7 @@
       </ul>
     </div>
     <div class="image">
-      <img loading="lazy" src="img/gennev/gennev-woman.png" alt="placeholder">
+      <img loading="lazy" src="img/gennev/gennev-woman.png" alt="Illustration of Robyn, a woman with long dark hair">
     </div>
   </div>
   <div class="part-2">
@@ -409,12 +413,24 @@
 
 <!-- Signature: one sun, one line, one button -->
 <footer class="sig">
-  <img class="sig-sun" src="./img/about/north-star.png" width="357" height="360" alt="Chloe Hafner">
+  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
   <p class="sig-line">Want to work together?</p>
-  <a class="pop-btn" href="./#say-hi">Get in touch</a>
+  <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
   <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
 </footer>
 <script src="./protect.js"></script>
 
+<dialog class="pop" id="say-hi" aria-labelledby="hi-title">
+  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
+  <h2 id="hi-title">Get in touch</h2>
+  <label for="hi-note">Your message</label>
+  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
+  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
+  <div class="acts">
+    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
+  </div>
+  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
+</dialog>
+<script src="./modals.js?v=4"></script>
 </body>
 </html>

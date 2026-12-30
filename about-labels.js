@@ -18,10 +18,10 @@
       svg.setAttribute('class', 'curve');
       svg.setAttribute('aria-hidden', 'true');
       svg.setAttribute('width', side);
-      svg.setAttribute('height', 44);
+      svg.setAttribute('height', 50);
       var out = '';
       for (var n = 0; n < 2; n++) {
-        var R = r + 20 + n * 18, id = 'arc-' + i + '-' + n;
+        var R = r + 22 + n * 20, id = 'arc-' + i + '-' + n;
         out += '<path id="' + id + '" fill="none" d="M' + (x - R) + ' ' + (-up) + 'A' + R + ' ' + R + ' 0 0 0 ' + (x + R) + ' ' + (-up) + '"/>' +
           '<text text-anchor="middle"><textPath href="#' + id + '" xlink:href="#' + id + '" startOffset="50%">' + LINES[i][n] + '</textPath></text>';
       }

@@ -54,3 +54,15 @@
 @media only screen and (max-width: 299px) {
   .guardrails .teams { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Longer story: the whys, the calls and what carries over (Dec 30 2026) */
+.guardrails #why .say, .guardrails #both .say, .guardrails #carry .say, .guardrails #full .say { color: #5E6B81; max-width: 720px; margin: 0 0 16px; }
+.guardrails .tl .why { padding-left: 16px; border-left: 3px solid #D9CBCF; }
+.guardrails .why b, .guardrails .keep b { color: #13151A; }
+.guardrails .calls { max-width: 720px; margin: 0 0 16px; }
+.guardrails .calls dt { color: #13151A; font-weight: 700; font-size: var(--body); line-height: var(--body-line, 1.5); }
+.guardrails .calls dd { color: #5E6B81; margin: 0 0 12px; font-size: var(--body); line-height: var(--body-line, 1.5); }
+.guardrails .keep { list-style: none; max-width: 720px; margin: 0; padding: 0; }
+.guardrails .keep li { color: #5E6B81; margin: 0 0 12px; padding: 0; }
+.guardrails .tl .led { color: #13151A; }
+.guardrails .tl .led b { color: #7A4F35; }
