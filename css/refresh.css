@@ -246,3 +246,9 @@ html body, html body * { font-family: "Inter", "Open Sans", system-ui, -apple-sy
 .illustrations .best-grid { display: block; columns: 2; column-gap: 12px; }
 .illustrations .best-grid li { break-inside: avoid; margin: 0 0 12px; }
 @media only screen and (min-width: 768px) { .illustrations .best-grid { columns: 3; column-gap: 24px; } .illustrations .best-grid li { margin-bottom: 24px; } }
+
+/* Worked with: no box or divider, logos sit right on the page (Dec 30 2026) */
+body.home .brands ul { background: none; border: 0; box-shadow: none; border-radius: 0; }
+body.home .brands ul { overflow: visible; column-gap: 32px; }
+body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64px; padding: 8px 0; background: none; border: 0; box-shadow: none; }
+@media only screen and (min-width: 768px) { body.home .brands ul { column-gap: 56px; } }
