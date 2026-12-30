@@ -211,7 +211,12 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 /* Labels under the About drawings: caption size, 8px under each drawing, clear space before the next row */
 .about .tiles img { object-fit: contain; object-position: 50% 100%; display: block; }
 .about .tiles p { margin-top: 8px !important; font-size: var(--caption) !important; line-height: var(--caption-line) !important; font-weight: 600; text-wrap: balance; }
-@media only screen and (max-width: 767px) { .about .tiles .tile { margin-bottom: 24px; } }
+@media only screen and (max-width: 991px) { .about .tiles .tile { margin-bottom: 28px; } }
+
+/* Curved version, drawn by about-labels.js */
+.about .tiles .curve { display: block; margin: 0 auto; overflow: visible; }
+.about .tiles .curve text { font-family: "Open Sans", sans-serif; font-size: 14px; font-weight: 600; letter-spacing: .4px; fill: #13151A; }
+.about .tiles .curved p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Newer pieces, set to the same type scale */
 .next-card .k, .pop .card, .pop .card b, .home .brands li.more { font-size: var(--small) !important; line-height: var(--small-line) !important; }
