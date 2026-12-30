@@ -241,3 +241,9 @@ p, li, .project p b { font-size: var(--body) !important; line-height: var(--body
 @media (prefers-reduced-motion: no-preference) and (hover: hover) { .pop a.card:hover::after { transform: translateX(4px); } }
 .project .next .next-card .arrow { font-size: 40px; line-height: 32px; font-weight: 600; color: #7A4F35; }
 @media only screen and (max-width: 389px) { .home .brands li { min-width: 0; padding-left: 8px; padding-right: 8px; } .home .brands li.more { padding-left: 20px; padding-right: 20px; } }
+
+/* Homepage, fewer words up top: scope line sits in the sign-off, two logos share the row */
+.home .intro .role { margin-bottom: 0 !important; }
+.home .sig .sig-line { margin-bottom: 4px; }
+.home .sig .sig-scope { max-width: 20em; margin: 0 auto 20px; font-size: var(--body); line-height: var(--body-line); text-align: center; text-wrap: balance; color: #13151A; }
+@media only screen and (min-width: 768px) { .home .brands li { flex: 0 0 50%; } }
