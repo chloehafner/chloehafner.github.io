@@ -47,6 +47,22 @@
 </head>
 <body class="home color-changing">
 
+<!-- Work in progress banner. Delete this block and the "Work in progress" styles in css/type.css when the site is done. -->
+<aside class="wip" id="wip" aria-label="Site note">
+  <p>👋 <b>Hey!</b> This is a work in progress.</p>
+  <button type="button" aria-label="Close this note">✕</button>
+</aside>
+<script>
+  (function () {
+    var w = document.getElementById('wip');
+    try { if (localStorage.getItem('wip-closed')) w.hidden = true; } catch (e) {}
+    w.querySelector('button').onclick = function () {
+      w.hidden = true;
+      try { localStorage.setItem('wip-closed', '1'); } catch (e) {}
+    };
+  })();
+</script>
+
 <!-- Header-->
 <header class="header-wrapper">
   <div class="logo">
