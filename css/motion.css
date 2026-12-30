@@ -16,18 +16,18 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .pop-btn, .pop .chips button, .pop .card, .pop .x, .arrows button, .play-box button, .fortunes #next, .fortunes #sheet button,
+  .pop-btn, .pop .chips button, .pop .card, .next-card, .pop .x, .arrows button, .play-box button, .fortunes #next, .fortunes #sheet button,
   .home .tiles .image-outer, .home .tiles .image, .header-wrapper .logo img, .about .path .what {
     transition: transform var(--settle) var(--ease), box-shadow var(--settle) var(--ease), background-color var(--settle) var(--ease), border-color var(--settle) var(--ease), color var(--settle) var(--ease);
   }
   /* Going down is quicker than coming back up */
-  .pop-btn:active, .pop .chips button:active, .pop .card:active, .pop .x:active, .arrows button:active, .play-box button:active, .fortunes #next:active, .fortunes #sheet button:active, .home .tiles a:active .image-outer, .header-wrapper .logo a:active img { transition-duration: var(--press); }
+  .pop-btn:active, .pop .chips button:active, .pop .card:active, .next-card:active, .pop .x:active, .arrows button:active, .play-box button:active, .fortunes #next:active, .fortunes #sheet button:active, .home .tiles a:active .image-outer, .header-wrapper .logo a:active img { transition-duration: var(--press); }
 
-  .pop-btn:active, .pop .chips button:active, .pop .card:active, .fortunes #next:active { transform: scale(.97); }
+  .pop-btn:active, .pop .chips button:active, .pop .card:active, .next-card:active, .fortunes #next:active { transform: scale(.97); }
   .pop .x:active, .arrows button:not([aria-disabled=true]):active, .play-box button:active, .fortunes #sheet button:active, .home .tiles a:active .image-outer, .header-wrapper .logo a:active img { transform: scale(.94); }
 
   @media (hover: hover) {
-    .pop-btn:not(:active):hover, .fortunes #next:not(:active):hover, .pop .card:not(:active):hover { transform: translateY(-2px); }
+    .pop-btn:not(:active):hover, .fortunes #next:not(:active):hover, .pop .card:not(:active):hover, .next-card:not(:active):hover { transform: translateY(-2px); }
     .home .tiles a:not(:active):hover .image-outer, .fortunes #sheet button:not(:active):hover, .header-wrapper .logo a:not(:active):hover img { transform: scale(1.04); }
     .home .tiles a:hover img { animation: wiggle .5s ease-in-out; }
   }
