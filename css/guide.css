@@ -1,0 +1,27 @@
+/* Discussion guide, short version v02 (Dec 30 2026): one idea per frame, same soft colors as the About page. */
+.project .bk { box-sizing: border-box; padding: 20px 18px 22px; border: 2px solid; border-radius: 24px; }
+.project .bk h2 { margin: 0 0 8px; }
+.project .bk > p { margin: 0; color: #13151A; }
+.project .bk-why { background: #F3F0F8; border-color: #D9D0E6; }
+.project .bk-test { background: #FFEDF1; border-color: #F5C9D5; }
+body.project .wins { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+body.project .wins li { margin: 0; padding: 12px 16px; background: #fff; border-radius: 14px; color: #13151A; font-size: 17px; line-height: 24px; }
+body.project .wins li::before, body.project .rules li::marker { content: none; }
+body.project .rules { list-style: none; counter-reset: r; margin: 0; padding: 0; display: grid; gap: 12px; }
+body.project .rules li { counter-increment: r; position: relative; box-sizing: border-box; margin: 0; padding: 18px 18px 18px 66px; border: 2px solid; border-radius: 20px; }
+body.project .rules li::before { content: counter(r); position: absolute; left: 18px; top: 18px; width: 34px; height: 34px; border-radius: 50%; background: #7A4F35; color: #fff; font-weight: 700; font-size: 17px; line-height: 34px; text-align: center; }
+body.project .rules h3 { margin: 4px 0 4px !important; font-weight: 700 !important; font-size: 19px !important; line-height: 26px !important; }
+body.project .rules p { margin: 0; color: #13151A; font-size: 17px !important; line-height: 25px !important; }
+body.project .rules s { color: #5E5560; text-decoration-color: #A8475E; }
+body.project .rules .r1 { background: #FFF7E6; border-color: #EBD9A8; }
+body.project .rules .r2 { background: #F3F0F8; border-color: #D9D0E6; }
+body.project .rules .r3 { background: #FFEDF1; border-color: #F5C9D5; }
+body.project .rules .r4 { background: #FFF7E6; border-color: #EBD9A8; }
+body.project .rules .r5 { background: #F3F0F8; border-color: #D9D0E6; }
+.project .src { margin: 24px 0 0 !important; font-size: 16px !important; line-height: 28px !important; color: #5E5560; }
+.project .src a { display: inline-block; padding: 10px 0; margin: -10px 0; }
+@media only screen and (min-width: 768px) {
+  .project .bk { padding: 28px 32px 30px; }
+  body.project .wins { grid-template-columns: repeat(3, 1fr); }
+  body.project .rules { grid-template-columns: 1fr 1fr; gap: 16px; }
+}
