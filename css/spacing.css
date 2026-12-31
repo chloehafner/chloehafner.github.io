@@ -128,7 +128,6 @@ footer.sig { margin-top: 64px !important; }
 @keyframes season-wobble { 0%, 100% { transform: rotate(-4deg) scale(1); } 20% { transform: rotate(4deg) scale(1.07); } 45% { transform: rotate(-8deg) scale(1.07); } 70% { transform: rotate(2deg) scale(1.03); } }
 @keyframes season-burst { 0% { opacity: .4; transform: scale(.6) rotate(0deg); } 35% { opacity: 1; transform: scale(2.1) rotate(40deg); } 100% { opacity: .6; transform: scale(1) rotate(90deg); } }
 .about .season-hint { color: #5E5560; }
-@media (prefers-reduced-motion: no-preference) { 
 /* Homepage icons v02 (Dec 30 2026): one set. 96 grid, 5 line, 8 corners, ink #13151A line only, no added color. */
 .home .tiles img:not(.art) { width: 64%; height: auto; max-width: none; max-height: none; filter: none; }
 @media only screen and (max-width: 991px) { .home .tiles img:not(.art) { width: 72%; } }
