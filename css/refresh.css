@@ -301,3 +301,18 @@ body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64
   .illustrations .best-grid li { grid-row: span calc(var(--h) + 6); margin: 0; }
 }
 @media only screen and (min-width: 768px) { @supports (width: 1cqw) { .illustrations .best-grid { --cols: 3; --gx: 28px; } .illustrations .best-grid li { grid-row: span calc(var(--h) + 4); grid-column: var(--c, auto); margin: 0; } } }
+
+/* Sticker fortunes card v02 (Dec 30 2026): one wide tile that matches the art wall. Stickers on top, words centered. */
+.illustrations .best + .feature { margin-top: 24px; }
+.illustrations .fx { flex-direction: column; flex-wrap: nowrap; justify-content: center; gap: 20px; width: 100%; max-width: none; padding: 32px 16px; border: 0; border-radius: 16px; text-align: center; }
+.illustrations .fx-art { flex: none; width: 100%; min-height: 0; }
+.illustrations .fx-art img, .illustrations .fx-art img:nth-child(n) { width: auto; max-width: none; height: clamp(58px, 12vw, 150px); margin: 0 -4px; transition: transform .2s ease; }
+.illustrations .fx-art img:nth-child(1) { transform: rotate(-10deg); }
+.illustrations .fx-art img:nth-child(2) { transform: rotate(6deg); }
+.illustrations .fx-art img:nth-child(3) { transform: rotate(-5deg); }
+.illustrations .fx-art img:nth-child(4) { transform: rotate(8deg); height: clamp(44px, 9.4vw, 118px); }
+.illustrations .fx-art img:nth-child(5) { transform: rotate(-6deg); }
+.illustrations .fx-text { flex: none; align-items: center; gap: 16px; }
+.illustrations .more-art { text-align: center; }
+@media only screen and (max-width: 767px) { .illustrations .fx-art img:nth-child(1), .illustrations .fx-art img:nth-child(5) { display: none; } .illustrations .fx-art img:nth-child(n) { height: min(100px, 25vw); } .illustrations .fx-art img:nth-child(4) { height: min(80px, 20vw); } }
+@media only screen and (min-width: 768px) { .illustrations .best + .feature { margin-top: 32px; } .illustrations .fx { border-radius: 30px; padding: 44px 32px; } .illustrations .fx-art { gap: 20px; } }
