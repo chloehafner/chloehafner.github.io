@@ -56,6 +56,8 @@
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
   <link rel="stylesheet" href="./css/spacing.css?v=4">
+  <link rel="stylesheet" href="./css/guide.css?v=2">
+  <link rel="stylesheet" href="./css/story.css?v=4">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "House Numbers Case Study: UX for Senior Homeowners", "description": "Case study by Chloe Hafner: designing a clearer reverse mortgage landing page and estimate calculator for senior homeowners.", "url": "https://chloehafner.com/house-numbers", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "url": "https://chloehafner.com/"}}</script>
 </head>
 
@@ -72,347 +74,90 @@
 </header>
 
 <!-- Body -->
-<body class="project house-numbers color-changing">
+<body class="project story house-numbers color-changing">
 
+<!-- Short version, Dec 30 2026. The long version is in git before this change. -->
 <!-- Cover -->
 <div class="section" id="cover">
-  <img class="logo" src="img/house-numbers/house-numbers-logo.svg" alt="House numbers logo">
-  <h1>Helping senior homeowners tap into their home equity with confidence</h1>
-  <p class="sub">through transparency, easy-to-follow information, and educational resources</p>
-  <div class="image">
-    <img src="img/house-numbers/cover.png" alt="Two iPads with a re-designed version of House Numbers' design">
-  </div>
-</div>
-
-<!-- Gennev #1 -->
-<div class="section" id="overview">
-
-  <!-- Gennev #1 -->
-  <div class="full text part-1">
-    <h2>House Numbers is a financial advisor whose sole focus is the home</h2>
-    <div class="underline"></div>
-    <p>House Numbers strives to empower every homeowner to understand and nurture their biggest asset: their home.</p>
-  </div>
-
-  <!-- Project Overview -->
-  <div class="full part-2">
-    <div class="text">
-      <h2>Project overview</h2>
-      <div class="underline"></div>
-      <h3>New product research and design: Reverse mortgages</h3>
-      <p>
-        House Numbers realized a large demographic of homeowners was being overlooked: senior homeowners. To fill this gap, they decided to begin offering reverse mortgages.
-      </p>
-      <p>
-        A <b>reverse mortgage</b> is a mortgage loan that allows senior homeowners to convert home equity into cash income.
-      </p>
-      <p>
-        While reverse mortgages can be a great tool, they don't have a good reputation. House Numbers was looking to change the perception.
-      </p>
-      <p>
-        To help House Numbers complete this mission, I designed a reverse mortgage landing page, loan estimate calculator, and results page.
-      </p>
-    </div>
-    <div class="image">
-      <img loading="lazy" src="img/house-numbers/ipad-1.png" alt="An iPad with the new design">
-    </div>
-  </div>
-
-  <!--  Skills + Tools  -->
-<!--  <div class="full list">-->
-<!--    <h2>Skills and tools</h2>-->
-<!--    <div class="underline"></div>-->
-<!--    <div class="skill-lists">-->
-<!--      <ul class="third">-->
-<!--        <li>Competitive analysis</li>-->
-<!--        <li>Figma</li>-->
-<!--        <li>Quantitative Research</li>-->
-<!--      </ul>-->
-<!--      <ul class="third">-->
-<!--        <li>Qualitative research</li>-->
-<!--        <li>User interviews</li>-->
-<!--        <li>Usability testing</li>-->
-<!--      </ul>-->
-<!--      <ul class="third">-->
-<!--        <li>High-fidelity wireframing</li>-->
-<!--        <li>Prototyping</li>-->
-<!--      </ul>-->
-<!--    </div>-->
-<!--  </div>-->
-</div>
-
-<!-- Project Goals -->
-<div class="section full text-image-flip" id="goals">
-  <div class="image">
-    <img loading="lazy" src="img/house-numbers/ipad-2.png" alt="An iPad with the new design">
-  </div>
-  <div class="text">
-    <div class="goals">
-      <h2>Project goals</h2>
-      <div class="underline"></div>
-      <ul>
-        <li><b>Educate</b> senior homeowners on reverse mortgages</li>
-        <li><b>Gain trust</b> of senior homeowners</li>
-        <li><b>Build user confidence</b> in making a decision</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-<!-- Current Design -->
-<div class="section" id="current-design">
-  <h2>The poor reputation of reverse mortgages</h2>
-  <div class="underline"></div>
-  <h3>Interviewing five users to understand why reverse mortgages have a poor reputation</h3>
-  <div class="image">
-    <img loading="lazy" src="img/house-numbers/affinity-diagram.png" alt="Affinity diagram">
-  </div>
-
-  <h3>User pain points uncovered</h3>
-
-  <div class="full analytics">
-    <div class="half analytic-1">
-      <div class="icon">
-        <svg width="98" height="99" viewBox="0 0 98 99" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="49" cy="49.6909" r="49" fill="#2C6A67" />
-          <path
-            d="M49.5 40.1147V51.7084M69.5517 41.9476V57.0526C69.5517 59.5259 68.2267 61.8226 66.0846 63.0813L52.9671 70.6559C50.825 71.8926 48.175 71.8926 46.0109 70.6559L32.8934 63.0813C31.8373 62.469 30.9609 61.5896 30.3523 60.5313C29.7438 59.4731 29.4244 58.2733 29.4263 57.0526V41.9476C29.4263 39.4742 30.7513 37.1776 32.8934 35.9188L46.0109 28.3442C48.1529 27.1076 50.8029 27.1076 52.9671 28.3442L66.0846 35.9188C68.2267 37.1776 69.5517 39.4522 69.5517 41.9476Z"
-            stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M49.5 58.7749V58.9957" stroke="white" stroke-width="5" stroke-linecap="round"
-                stroke-linejoin="round" />
-        </svg>
-      </div>
-      <h3 class="question">#1. Lenders are not upfront with the obligations and logistics associated with reverse mortgages</h3>
-      <div class="thick-underline"></div>
-    </div>
-    <div class="half analytic-2">
-      <div class="icon">
-        <svg width="138" height="138" viewBox="0 0 138 138" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#filter0_d_676_19532)">
-            <circle cx="69" cy="69" r="49" fill="#FFC38C" />
-            <path
-              d="M53.5 43C53.045 43 52.655 43.065 52.265 43.195C49.73 43.715 47.715 45.73 47.195 48.265C47 48.655 47 49.045 47 49.5V85.25C47 90.645 51.355 95 56.75 95H92.5V88.5H56.75C54.93 88.5 53.5 87.07 53.5 85.25C53.5 83.43 54.93 82 56.75 82H92.5V46.25C92.5 44.43 91.07 43 89.25 43H86V62.5L79.5 56L73 62.5V43H53.5Z"
-              fill="white" />
-          </g>
-          <defs>
-            <filter id="filter0_d_676_19532" x="0" y="0" width="138" height="138" filterUnits="userSpaceOnUse"
-                    color-interpolation-filters="sRGB">
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
-              <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                             result="hardAlpha" />
-              <feOffset />
-              <feGaussianBlur stdDeviation="10" />
-              <feColorMatrix type="matrix" values="0 0 0 0 0.909804 0 0 0 0 0.811765 0 0 0 0 0.701961 0 0 0 0.2 0" />
-              <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_676_19532" />
-              <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_676_19532" result="shape" />
-            </filter>
-          </defs>
-        </svg>
-      </div>
-      <h3 class="question">#2. Lenders do not provide enough educational resources</h3>
-      <div class="thick-underline"></div>
-    </div>
-  </div>
-  <h3>Takeaways</h3>
-  <ul>
-    <li>Present transparent information regarding the obligations and logistics associated with reverse mortgages
-</li>
-    <li>Use simple language</li>
-    <li>Provide educational resources</li>
+  <img class="logo" src="img/house-numbers/house-numbers-logo.svg" alt="House Numbers">
+  <h1>Helping homeowners in retirement</h1>
+  <p class="sub">I designed the landing page, calculator and results page for House Numbers’ new reverse mortgages.</p>
+  <ul class="chips">
+    <li>My role: research and design</li>
+    <li>5 people interviewed</li>
+    <li>Financial advice for homeowners</li>
   </ul>
-
-  <h3>Visualizing the connection between pain points and the user flow</h3>
-
-  <!-- Pain point 1 -->
-  <p><b>Pain point #1</b></p>
-  <p>Lenders are not straightforward with the loan requirements and logistics</p>
   <div class="image">
-    <img loading="lazy" src="img/house-numbers/storyboard-1.png" alt="Storyboard: Leila is stressed about money and skeptical of lenders. Clear language on House Numbers earns her trust, and she calls to set up an appointment.">
+    <img src="img/house-numbers/cover.webp" alt="Two iPads showing the House Numbers landing page and loan estimate">
   </div>
-  <p><b>Ideas for solutions</b></p>
-  <ul>
-    <li>Provide straightforward information on logistics and loan requirements</li>
-    <li>Placement of important information needs to be easy to find</li>
-    <li>Provide testimonials to build trust</li>
+</div>
+
+<!-- Problem -->
+<div class="section bk bk-why" id="problem">
+  <h2>The problem</h2>
+  <p>A reverse mortgage lets older homeowners turn home equity into cash. It has a poor reputation, and House Numbers wanted to change that.</p>
+</div>
+
+<!-- Steps -->
+<div class="section" id="steps">
+  <h2>How it came together</h2>
+  <div class="underline"></div>
+  <ol class="rules steps">
+    <li class="r1"><h3>Interviews</h3><p>I talked with five people. Lenders weren’t upfront about the obligations and didn’t explain enough.</p>
+      <figure class="pic"><img loading="lazy" src="img/house-numbers/affinity-diagram.webp" width="1100" height="604" alt="Interview notes on colored sticky notes, sorted into groups"></figure></li>
+    <li class="r2"><h3>Storyboards</h3><p>I drew how two homeowners would find answers, then sketched pages to match.</p>
+      <figure class="pic"><img loading="lazy" src="img/house-numbers/storyboard-1.webp" width="1100" height="805" alt="Storyboard: Leila is stressed about money and skeptical of lenders. Clear language on House Numbers earns her trust, and she calls to set up an appointment."></figure></li>
+    <li class="r3"><h3>Testing</h3><p>People liked the quick estimate. “Get a Free Quote” felt like a sales pitch, so I renamed it.</p>
+      <div class="say"><p>“Calculating my estimate is quick and easy.”</p><p>“I like how the information is listed.”</p></div></li>
+  </ol>
+</div>
+
+<!-- What changed -->
+<div class="section" id="changes">
+  <h2>What changed</h2>
+  <div class="underline"></div>
+  <ul class="changes">
+    <li><div><h3>The basics</h3><p>Four large icons replaced four blocks of text.</p></div>
+      <div class="ba stack">
+        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/basics-before.webp" width="980" height="724" alt="Four cards, each with a paragraph of small text"></figure>
+        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/basics-after.webp" width="980" height="417" alt="Four large orange icons with short labels: How it works, Is it right for me, Requirements, Key takeaways"></figure>
+      </div></li>
+    <li><div><h3>The calculator</h3><p>A plain title, required fields marked, and no phone or email to fill in.</p></div>
+      <div class="ba">
+        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/calculator-before.webp" width="879" height="1140" alt="A form titled Get a Free Quote Now that asks for phone number and email"></figure>
+        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/calculator-after.webp" width="884" height="1086" alt="A form titled Reverse Mortgage Calculator with required fields marked and a clear Calculate button"></figure>
+      </div></li>
+    <li><div><h3>The results page</h3><p>Contact details moved from the bottom to right under the estimate.</p></div>
+      <div class="ba">
+        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/results-before.webp" width="706" height="664" alt="The estimate, followed by how it is calculated and an overview"></figure>
+        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/results-after.webp" width="692" height="556" alt="The estimate, followed by an orange box with a phone number and email"></figure>
+      </div></li>
   </ul>
-
-  <!-- Pain point 2 -->
-  <p><b>Pain point #2</b></p>
-  <p>Lenders aren’t providing enough educational resources</p>
-  <div class="image">
-    <img loading="lazy" src="img/house-numbers/storyboard-2.png" alt="Storyboard: George is confused about reverse mortgages. He finds House Numbers, gets an instant estimate from the calculator, and adds his contact info feeling confident.">
-  </div>
-  <p><b>Ideas for solutions</b></p>
-  <ul>
-    <li>Provide free educational resources, like a loan calculator and information guides</li>
-    <li>Information needs to be accessible and approachable across the website</li>
-  </ul>
-</div>
-
-<!-- Wireframes -->
-<div class="section" id="wireframes">
-  <h2>Visualizing solutions to pain points</h2>
-  <div class="underline"></div>
-
-  <p><b>How might we...</b></p>
-  <p>
-    Display information in a way that is straightforward?
-    <br>
-    Build trust with the user?
-  </p>
-  <div class="image">
-    <img loading="lazy" src="img/house-numbers/storyboard-3.png" alt="Eight quick page sketches with starred ideas: icons for core ideas, more than one way to learn, skimmable info, and obligations clearly listed.">
-  </div>
-
-  <p><b>How might we...</b></p>
-  <p>
-    Educate users on reverse mortgages?
-    <br>
-    Make users feel confident in the information we provide?
-  </p>
-  <div class="image">
-    <img loading="lazy" src="img/house-numbers/storyboard-4.png" alt="Eight quick page sketches with starred ideas: key things to know, info videos, when a reverse mortgage is ideal, takeaways, friendly language, and a simple estimate calculator.">
-  </div>
-</div>
-
-<!-- Usability Testing -->
-<div class="section" id="usability-testing">
-  <h2>Design validation: Usability testing  </h2>
-  <div class="underline"></div>
-  <h3>Usability testing with mid-fidelity wireframes</h3>
-  <div class="full">
-    <div class="image">
-      <img loading="lazy" src="img/house-numbers/midfi-icons.svg" alt="Mid-Fi icons">
-    </div>
-    <div class="text">
-      <h4>Usability testing with the following mid-fidelity wireframes:</h4>
-      <ul>
-        <li>Reverse mortgage landing page</li>
-        <li>Estimate calculator</li>
-        <li>Calculator results</li>
-      </ul>
-    </div>
-  </div>
-
-  <h3>User feedback from usability testing</h3>
-  <div class="full" id="sticky-notes">
-    <img loading="lazy" src="img/house-numbers/sticky-1.svg"
-         alt="The contact info is really far down the page - I don't think I would normally scroll this far.">
-    <img loading="lazy" src="img/house-numbers/sticky-2.svg"
-         alt="Calculating my estimate is quick and easy. The fact that I can calculate an estimate without talking to someone is convenient.">
-    <img loading="lazy" src="img/house-numbers/sticky-3.svg"
-         alt="Took me a second to find the calculator button. (calculator screen)">
-    <img loading="lazy" src="img/house-numbers/sticky-4.svg"
-         alt="Getting a Free Quote feels like they are trying to sell me something - do I have to talk on the phone with someone?">
-    <img loading="lazy" src="img/house-numbers/sticky-5.svg"
-         alt="I like how the information is listed - I can read it a lot faster.">
-    <img loading="lazy" src="img/house-numbers/sticky-6.svg"
-         alt="There is a too much text in basics part. It's taking me some time to find what I want.">
-  </div>
-</div>
-
-<!-- Refining the Design -->
-<div class="section" id="user-centered">
-  <h2>Refining the design with feedback</h2>
-  <div class="underline"></div>
-
-  <h3>Basics info iterations</h3>
-  <div class="image part-1">
-    <img src="img/house-numbers/before-1.png" alt="Before the design iterating process" loading="lazy">
-    <img src="img/house-numbers/after-1.png" alt="After the design iterating process" loading="lazy">
-  </div>
-
-  <h3>Results page iterations</h3>
-  <div class="image part-2">
-    <img src="img/house-numbers/before-2.png" alt="Before the design iterating process" loading="lazy">
-    <img src="img/house-numbers/after-2.png" alt="After the design iterating process" loading="lazy">
-  </div>
-
-  <h3>Reverse mortgage calculator iteration</h3>
-  <div class="image part-3">
-    <img src="img/house-numbers/before-3.png" alt="Before the design iterating process" loading="lazy">
-    <img src="img/house-numbers/after-3.png" alt="After the design iterating process" loading="lazy">
-  </div>
-</div>
-
-<!-- Addressing Pain Points -->
-<div class="section" id="pain-points">
-  <h2>Addressing the pain points</h2>
-  <div class="underline"></div>
-  <h3>Final design of landing page, estimate calculator, and results page </h3>
-
-  <div class="full text-image-flip">
-    <div class="image">
-      <img src="img/house-numbers/final-design-1.png" alt="House Numbers final design on iPad">
-    </div>
-    <div class="text">
-      <h4>Requirements and loan logistics are easy to find</h4>
-      <p>To build trust with the users, the most important information is front and center on the landing page. The light
-        orange color used for the icons was selected to attract attention, while comforting the user.</p>
-    </div>
-  </div>
-
-  <div class="full text-image">
-    <div class="text">
-      <h4>Free and accessible educational resources are provided</h4>
-      <p>To build user confidence, I designed a reverse mortgage calculator that provides users with an instant estimate with an explanation of their current position.</p>
-    </div>
-    <div class="image">
-      <img src="img/house-numbers/final-design-2.png" alt="House Numbers final design on iPad">
-    </div>
-  </div>
-
-  <div class="full text-image-flip">
-    <div class="image">
-      <img src="img/house-numbers/final-design-3.png" alt="House Numbers final design on iPad">
-    </div>
-    <div class="text">
-      <h4>Content and language is focused on educating vs. selling</h4>
-      <p>To build trust with the users, I focused on providing content that educates the user on the full picture of reverse mortgages as opposed to cherry-picking the benefits. </p>
-    </div>
-  </div>
-
-  <div class="full text-image">
-    <div class="text">
-      <h4>Space for testimonials</h4>
-      <p>To build trust with the users and to build confidence in House Numbers, I made space for testimonials throughout
-        the website. The video below uses sample reviews to show how they fit.</p>
-    </div>
-    <div class="image">
-      <img src="img/house-numbers/final-design-4.png" alt="House Numbers final design on iPad">
-    </div>
-  </div>
 </div>
 
 <!-- Video -->
 <div class="section" id="video">
+  <h2>Walkthrough video</h2>
+  <p>One minute, no sound. The reviews shown are samples.</p>
   <div class="image">
-    <video controls preload="none" poster="img/house-numbers/video-frame.jpg">
+    <video controls preload="none" poster="img/house-numbers/video-frame.webp">
       <source src="./vid/house-numbers.mp4" type="video/mp4">
     </video>
   </div>
 </div>
 
-<!-- Takeaways -->
-<div class="section" id="takeaways">
-  <div class="full">
-    <div class="text">
-      <h2>Takeaways and highlights</h2>
-      <div class="underline"></div>
-      <ul>
-        <li>Actively practicing empathy is one of the most important processes when designing an intuitive, accessible user experience</li>
-        <li>Color is a powerful tool in influencing your user's emotions and capturing their attention</li>
-        <li>Open space and small amounts of text increase readability for senior users</li>
-        <li>Contact information should be easy to find and provided in various places</li>
-        <li>Senior users are more likely to have a positive website navigation experience when the pages have minimal details and fewer distractions</li>
-      </ul>
-    </div>
-    <div class="image">
-      <img loading="lazy" src="img/house-numbers/house-numbers-icon.svg" alt="Icon of a heart inside of a house">
-    </div>
-  </div>
+<!-- Skills -->
+<div class="section bk bk-test" id="skills">
+  <h2>Skills and tools</h2>
+  <ul class="chips">
+    <li>User interviews</li>
+    <li>Storyboards</li>
+    <li>Usability testing</li>
+    <li>Wireframes</li>
+    <li>Prototyping</li>
+    <li>Figma</li>
+  </ul>
 </div>
-
 
 <!-- Next step -->
 <nav class="section next" aria-label="Next project">
