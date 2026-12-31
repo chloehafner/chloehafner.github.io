@@ -1,185 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCJBXXSW31"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag("js", new Date());
-    gtag("config", "G-JCJBXXSW31");
-  </script>
-
-  <!-- SEO -->
-  <meta charset="UTF-8">
-  <title>Gennev Case Study: Menopause Health UX | Chloe Hafner</title>
-  <link href="https://chloehafner.com/gennev" rel="canonical">
-  <meta name="description" content="Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.">
-  <meta property="og:image" content="https://chloehafner.com/img/gennev/gennev-cover.png" />
-  <meta property="og:image:alt" content="Two iPhones showing the redesigned Gennev menopause assessment">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noai, noimageai">
-
-  <!-- Favicon  -->
-  <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="mask-icon" href="./img/favicon/safari-pinned-tab.svg" color="#5bbad5">
-  <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="./css/global.css">
-  <link rel="stylesheet" href="./css/project.css">
-  <link rel="stylesheet" href="./css/modals.css?v=5">
-  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
-  <link rel="stylesheet" href="./css/type.css">
-  <link rel="stylesheet" href="./css/motion.css">
-  <link rel="stylesheet" href="./css/spacing.css?v=4">
-  <link rel="stylesheet" href="./css/guide.css?v=2">
-  <link rel="stylesheet" href="./css/story.css?v=4">
-  <meta property="og:title" content="Gennev Case Study: Menopause Health UX | Chloe Hafner">
-  <meta property="og:description" content="Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.">
-  <meta property="og:url" content="https://chloehafner.com/gennev">
-  <meta property="og:type" content="website">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Gennev Case Study: Menopause Health UX", "description": "Case study by Chloe Hafner: redesigning the menopause assessment results page for Gennev after interviewing 10 women.", "url": "https://chloehafner.com/gennev", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "url": "https://chloehafner.com/"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chloe Hafner | Check back soon</title>
+  <meta name="description" content="Chloe Hafner's site is a work in progress. Check back soon.">
+  <meta name="theme-color" content="#FCEEED">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 24px; background: #FCEEED; color: #13151A; font-family: Inter, "Open Sans", -apple-system, "Helvetica Neue", Arial, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 420px; }
+    img { display: block; width: 180px; height: auto; margin: 0 auto 24px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -.01em; }
+    p { margin: 0 0 28px; font-size: 18px; line-height: 28px; }
+    a { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 32px; border-radius: 28px; background: #13151A; color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 4px #D3C5CB; }
+    a:focus-visible { outline: 3px solid #7A4F35; outline-offset: 7px; }
+  </style>
 </head>
-
-<!-- Header-->
-<header class="header-wrapper">
-  <div class="logo">
-    <a href="/"><img src="./img/navbar-logo.png" alt="Chloe Hafner stylized"></a>
-  </div>
-  <div class="nav-links">
-    <a href="/">Projects</a>
-    <a href="/illustrations">Art</a>
-    <a href="/about">About me</a>
-  </div>
-</header>
-
-<!-- Body -->
-<body class="project story gennev color-changing">
-
-<!-- Short version, Dec 30 2026. The long version is in git before this change. -->
-<!-- Cover -->
-<div class="section" id="cover">
-  <img class="logo" src="img/gennev/gennev-logo.png" alt="Gennev">
-  <h1>Empowering women in menopause</h1>
-  <p class="sub">I redesigned the results page women see after Gennev’s menopause assessment.</p>
-  <ul class="chips">
-    <li>My role: research and design</li>
-    <li>10 women interviewed</li>
-    <li>Virtual care for menopause</li>
-  </ul>
-  <div class="image">
-    <img src="img/gennev/gennev-cover.webp" alt="Two phones showing the redesigned results page of Gennev’s menopause assessment">
-  </div>
-</div>
-
-<!-- Problem -->
-<div class="section bk bk-why" id="problem">
-  <h2>The problem</h2>
-  <p>Most women left on the results page, before signing up for care.</p>
-  <ul class="nums">
-    <li><b>51.6%</b> <span>finish the assessment</span></li>
-    <li><b>85%</b> <span>leave on the results page</span></li>
-    <li><b>2.7%</b> <span>of those who finish tap a button there</span></li>
-  </ul>
-</div>
-
-<!-- Steps -->
-<div class="section" id="steps">
-  <h2>How it came together</h2>
-  <div class="underline"></div>
-  <ol class="rules steps">
-    <li class="r1"><h3>Interviews</h3><p>I talked with 10 women in menopause. The page had too much text, a chart that was hard to read, and no clear reason to choose Gennev.</p>
-      <figure class="pic"><img loading="lazy" src="img/gennev/gennev-affinity-diagram.webp" width="1100" height="720" alt="Interview notes on colored sticky notes, sorted into groups"></figure></li>
-    <li class="r2"><h3>Sketches</h3><p>I sketched new layouts, then built wireframes to test.</p>
-      <figure class="pic"><img loading="lazy" src="img/gennev/gennev-lofi-wireframes.webp" width="1232" height="813" alt="Hand-drawn page layouts with notes and starred ideas"></figure></li>
-    <li class="r3"><h3>Testing</h3><p>The same women tried it. Icons and softer colors worked. It still had too much text, so I cut more.</p>
-      <div class="say"><p>“The icons really catch my eye.”</p><p>“I am overwhelmed by how much I have to read here.”</p></div></li>
-  </ol>
-</div>
-
-<!-- What changed -->
-<div class="section" id="changes">
-  <h2>What changed</h2>
-  <div class="underline"></div>
-  <ul class="changes">
-    <li><div><h3>The doctors</h3><p>I added data showing what sets them apart: they specialize in menopause.</p></div>
-      <div class="ba">
-        <figure><figcaption>Before</figcaption><img loading="lazy" src="img/gennev/gennev-before-1.webp" width="642" height="1233" alt="The old page: long paragraphs above a small chart"></figure>
-        <figure><figcaption>After</figcaption><img loading="lazy" src="img/gennev/gennev-after-1.webp" width="650" height="1235" alt="The new page: a short fact about menopause training, then a doctor appointment card"></figure>
-      </div></li>
-    <li><div><h3>The chart</h3><p>Bigger text, less information and clear sections.</p></div>
-      <div class="ba">
-        <figure><figcaption>Before</figcaption><img loading="lazy" src="img/gennev/gennev-before-2.webp" width="686" height="1343" alt="The old page: a dense bar chart with tiny labels"></figure>
-        <figure><figcaption>After</figcaption><img loading="lazy" src="img/gennev/gennev-after-2.webp" width="696" height="1351" alt="The new page: a simple meter with five labeled types, and symptoms shown as icons"></figure>
-      </div></li>
-    <li><div><h3>The services</h3><p>Each one lists what to expect, with a link to learn more.</p></div>
-      <div class="ba">
-        <figure><figcaption>Before</figcaption><img loading="lazy" src="img/gennev/gennev-before-3.webp" width="696" height="1343" alt="The old page: two buttons with little explanation"></figure>
-        <figure><figcaption>After</figcaption><img loading="lazy" src="img/gennev/gennev-after-3.webp" width="718" height="1345" alt="The new page: a care plan card that lists what is included"></figure>
-      </div></li>
-  </ul>
-</div>
-
-<!-- Video -->
-<div class="section" id="video">
-  <h2>Walkthrough video</h2>
-  <p>One minute, no sound.</p>
-  <div class="full image">
-    <video controls preload="none" poster="img/gennev/gennev-video-poster.webp">
-      <source src="./vid/gennev.mp4" type="video/mp4">
-    </video>
-  </div>
-</div>
-
-<!-- Skills -->
-<div class="section bk bk-test" id="skills">
-  <h2>Skills and tools</h2>
-  <ul class="chips">
-    <li>User interviews</li>
-    <li>Usability testing</li>
-    <li>Quantitative research</li>
-    <li>Competitive analysis</li>
-    <li>Wireframes</li>
-    <li>Prototyping</li>
-    <li>Figma</li>
-  </ul>
-</div>
-
-<!-- Next step -->
-<nav class="section next" aria-label="Next project">
-  <a class="next-card" href="./house-numbers"><span class="k">Next project</span><b>Helping homeowners in retirement</b><span class="arrow" aria-hidden="true">›</span></a>
-</nav>
-
-<!-- Signature: one sun, one line, one button -->
-<footer class="sig">
-  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
-  <p class="sig-line">Want to work together?</p>
-  <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
-  <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
-</footer>
-<script src="./protect.js"></script>
-
-<dialog class="pop" id="say-hi" aria-labelledby="hi-title">
-  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
-  <h2 id="hi-title">Get in touch</h2>
-  <label for="hi-note">Your message</label>
-  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
-  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
-  <div class="acts">
-    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
-  </div>
-  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
-</dialog>
-<script src="./modals.js?v=4"></script>
+<body>
+<main>
+  <img src="/img/home/worm.png" width="400" height="340" alt="Pink worm in a beret, drawn by Chloe Hafner">
+  <h1>Currently WIP <span aria-hidden="true">🔨🔨</span></h1>
+  <p>Chloe Hafner’s site is a work in progress. Check back soon.</p>
+  <a href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Get in touch</a>
+</main>
 </body>
 </html>

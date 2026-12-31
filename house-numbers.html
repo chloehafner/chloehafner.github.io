@@ -1,189 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCJBXXSW31"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag("js", new Date());
-    gtag("config", "G-JCJBXXSW31");
-  </script>
-
-  <!-- Page Setup / SEO -->
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noai, noimageai">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://chloehafner.com/img/house-numbers/cover.png" />
-  <meta property="og:image:alt" content="Two iPads showing the House Numbers reverse mortgage pages">
-  <meta name="twitter:card" content="summary_large_image">
-
-
-  <title>House Numbers Case Study: UX for Senior Homeowners | Chloe Hafner</title>
-  <meta name="title" content="House Numbers Case Study: UX for Senior Homeowners | Chloe Hafner">
-  <meta property="og:title" content="House Numbers Case Study: UX for Senior Homeowners | Chloe Hafner">
-
-  <link href="https://chloehafner.com/house-numbers" rel="canonical">
-  <meta property="og:url" content="https://chloehafner.com/house-numbers">
-
-  <meta name="description"
-        content="Case study by Chloe Hafner: designing a clearer reverse mortgage landing page and estimate calculator for senior homeowners.">
-  <meta property="og:description"
-        content="Case study by Chloe Hafner: designing a clearer reverse mortgage landing page and estimate calculator for senior homeowners.">
-
-  <meta property="og:video" content="https://chloehafner.com/vid/house-numbers.mp4">
-  <meta property="og:video:type" content="video/mp4">
-
-  <!-- Favicon  -->
-  <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="mask-icon" href="./img/favicon/safari-pinned-tab.svg" color="#5bbad5">
-  <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="./css/global.css">
-  <link rel="stylesheet" href="./css/project.css">
-  <link rel="stylesheet" href="./css/modals.css?v=5">
-  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
-  <link rel="stylesheet" href="./css/type.css">
-  <link rel="stylesheet" href="./css/motion.css">
-  <link rel="stylesheet" href="./css/spacing.css?v=4">
-  <link rel="stylesheet" href="./css/guide.css?v=2">
-  <link rel="stylesheet" href="./css/story.css?v=4">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "House Numbers Case Study: UX for Senior Homeowners", "description": "Case study by Chloe Hafner: designing a clearer reverse mortgage landing page and estimate calculator for senior homeowners.", "url": "https://chloehafner.com/house-numbers", "author": {"@type": "Person", "@id": "https://chloehafner.com/#chloe", "name": "Chloe Hafner", "url": "https://chloehafner.com/"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chloe Hafner | Check back soon</title>
+  <meta name="description" content="Chloe Hafner's site is a work in progress. Check back soon.">
+  <meta name="theme-color" content="#FCEEED">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 24px; background: #FCEEED; color: #13151A; font-family: Inter, "Open Sans", -apple-system, "Helvetica Neue", Arial, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 420px; }
+    img { display: block; width: 180px; height: auto; margin: 0 auto 24px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -.01em; }
+    p { margin: 0 0 28px; font-size: 18px; line-height: 28px; }
+    a { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 32px; border-radius: 28px; background: #13151A; color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 4px #D3C5CB; }
+    a:focus-visible { outline: 3px solid #7A4F35; outline-offset: 7px; }
+  </style>
 </head>
-
-<!-- Header-->
-<header class="header-wrapper">
-  <div class="logo">
-    <a href="/"><img src="./img/navbar-logo.png" alt="Chloe Hafner stylized"></a>
-  </div>
-  <div class="nav-links">
-    <a href="/">Projects</a>
-    <a href="/illustrations">Art</a>
-    <a href="/about">About me</a>
-  </div>
-</header>
-
-<!-- Body -->
-<body class="project story house-numbers color-changing">
-
-<!-- Short version, Dec 30 2026. The long version is in git before this change. -->
-<!-- Cover -->
-<div class="section" id="cover">
-  <img class="logo" src="img/house-numbers/house-numbers-logo.svg" alt="House Numbers">
-  <h1>Helping homeowners in retirement</h1>
-  <p class="sub">I designed the landing page, calculator and results page for House Numbers’ new reverse mortgages.</p>
-  <ul class="chips">
-    <li>My role: research and design</li>
-    <li>5 people interviewed</li>
-    <li>Financial advice for homeowners</li>
-  </ul>
-  <div class="image">
-    <img src="img/house-numbers/cover.webp" alt="Two iPads showing the House Numbers landing page and loan estimate">
-  </div>
-</div>
-
-<!-- Problem -->
-<div class="section bk bk-why" id="problem">
-  <h2>The problem</h2>
-  <p>A reverse mortgage lets older homeowners turn home equity into cash. It has a poor reputation, and House Numbers wanted to change that.</p>
-</div>
-
-<!-- Steps -->
-<div class="section" id="steps">
-  <h2>How it came together</h2>
-  <div class="underline"></div>
-  <ol class="rules steps">
-    <li class="r1"><h3>Interviews</h3><p>I talked with five people. Lenders weren’t upfront about the obligations and didn’t explain enough.</p>
-      <figure class="pic"><img loading="lazy" src="img/house-numbers/affinity-diagram.webp" width="1100" height="604" alt="Interview notes on colored sticky notes, sorted into groups"></figure></li>
-    <li class="r2"><h3>Storyboards</h3><p>I drew how two homeowners would find answers, then sketched pages to match.</p>
-      <figure class="pic"><img loading="lazy" src="img/house-numbers/storyboard-1.webp" width="1100" height="805" alt="Storyboard: Leila is stressed about money and skeptical of lenders. Clear language on House Numbers earns her trust, and she calls to set up an appointment."></figure></li>
-    <li class="r3"><h3>Testing</h3><p>People liked the quick estimate. “Get a Free Quote” felt like a sales pitch, so I renamed it.</p>
-      <div class="say"><p>“Calculating my estimate is quick and easy.”</p><p>“I like how the information is listed.”</p></div></li>
-  </ol>
-</div>
-
-<!-- What changed -->
-<div class="section" id="changes">
-  <h2>What changed</h2>
-  <div class="underline"></div>
-  <ul class="changes">
-    <li><div><h3>The basics</h3><p>Four large icons replaced four blocks of text.</p></div>
-      <div class="ba stack">
-        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/basics-before.webp" width="980" height="724" alt="Four cards, each with a paragraph of small text"></figure>
-        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/basics-after.webp" width="980" height="417" alt="Four large orange icons with short labels: How it works, Is it right for me, Requirements, Key takeaways"></figure>
-      </div></li>
-    <li><div><h3>The calculator</h3><p>A plain title, required fields marked, and no phone or email to fill in.</p></div>
-      <div class="ba">
-        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/calculator-before.webp" width="879" height="1140" alt="A form titled Get a Free Quote Now that asks for phone number and email"></figure>
-        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/calculator-after.webp" width="884" height="1086" alt="A form titled Reverse Mortgage Calculator with required fields marked and a clear Calculate button"></figure>
-      </div></li>
-    <li><div><h3>The results page</h3><p>Contact details moved from the bottom to right under the estimate.</p></div>
-      <div class="ba">
-        <figure><figcaption>Before</figcaption><img class="screen" loading="lazy" src="img/house-numbers/results-before.webp" width="706" height="664" alt="The estimate, followed by how it is calculated and an overview"></figure>
-        <figure><figcaption>After</figcaption><img class="screen" loading="lazy" src="img/house-numbers/results-after.webp" width="692" height="556" alt="The estimate, followed by an orange box with a phone number and email"></figure>
-      </div></li>
-  </ul>
-</div>
-
-<!-- Video -->
-<div class="section" id="video">
-  <h2>Walkthrough video</h2>
-  <p>One minute, no sound. The reviews shown are samples.</p>
-  <div class="image">
-    <video controls preload="none" poster="img/house-numbers/video-frame.webp">
-      <source src="./vid/house-numbers.mp4" type="video/mp4">
-    </video>
-  </div>
-</div>
-
-<!-- Skills -->
-<div class="section bk bk-test" id="skills">
-  <h2>Skills and tools</h2>
-  <ul class="chips">
-    <li>User interviews</li>
-    <li>Storyboards</li>
-    <li>Usability testing</li>
-    <li>Wireframes</li>
-    <li>Prototyping</li>
-    <li>Figma</li>
-  </ul>
-</div>
-
-<!-- Next step -->
-<nav class="section next" aria-label="Next project">
-  <a class="next-card" href="./guardrails"><span class="k">Next project</span><b>Building AI-ready design guardrails</b><span class="arrow" aria-hidden="true">›</span></a>
-</nav>
-
-<!-- Signature: one sun, one line, one button -->
-<footer class="sig">
-  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
-  <p class="sig-line">Want to work together?</p>
-  <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
-  <p class="sig-rights">© 2026 Chloe Hafner. My illustrations and design work are my own. Company names, logos and photos belong to their owners.</p>
-</footer>
-<script src="./protect.js"></script>
-
-<dialog class="pop" id="say-hi" aria-labelledby="hi-title">
-  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
-  <h2 id="hi-title">Get in touch</h2>
-  <label for="hi-note">Your message</label>
-  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
-  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
-  <div class="acts">
-    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
-  </div>
-  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
-</dialog>
-<script src="./modals.js?v=4"></script>
+<body>
+<main>
+  <img src="/img/home/worm.png" width="400" height="340" alt="Pink worm in a beret, drawn by Chloe Hafner">
+  <h1>Currently WIP <span aria-hidden="true">🔨🔨</span></h1>
+  <p>Chloe Hafner’s site is a work in progress. Check back soon.</p>
+  <a href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Get in touch</a>
+</main>
 </body>
 </html>
