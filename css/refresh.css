@@ -289,3 +289,15 @@ body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64
 .about .star-line { margin: 0 0 20px; text-align: center; color: #13151A; font-weight: 700; font-size: 22px !important; line-height: 30px !important; text-wrap: balance; }
 @media only screen and (min-width: 768px) { .about .rays { width: 520px; height: 560px; --r: 200px; } .about .rays .rays-sun { top: 260px; width: 168px; margin: -84px 0 0 -84px; } .about .rays li { top: 260px; width: 150px; margin: -64px 0 0 -75px; } .about .rays li img { width: 118px; height: 118px; } }
 @media only screen and (max-width: 330px) { .about .rays { width: 264px; height: 330px; --r: 106px; } .about .rays .rays-sun { top: 146px; width: 88px; margin: -44px 0 0 -44px; } .about .rays li { top: 146px; width: 96px; margin: -34px 0 0 -48px; } .about .rays li img { width: 62px; height: 62px; } }
+
+/* Art page v05 (Dec 30 2026): Chloe's Squarespace art wall, same order and look, then her handmade pieces.
+   Each piece drops into the shortest column. --h is the picture's height as a percent of its width.
+   Browsers without container units keep the column layout from v04. */
+.illustrations .best-grid img { border-radius: clamp(16px, 9cqw, 30px); }
+.illustrations .best-grid li { container-type: inline-size; }
+@supports (width: 1cqw) {
+  .illustrations .best { container-type: inline-size; }
+  .illustrations .best-grid { --cols: 2; --gx: 12px; --w: calc((100cqw - (var(--cols) - 1) * var(--gx)) / var(--cols)); display: grid; columns: auto; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-rows: calc(var(--w) / 100); grid-auto-flow: row dense; gap: 0 var(--gx); }
+  .illustrations .best-grid li { grid-row: span calc(var(--h) + 6); margin: 0; }
+}
+@media only screen and (min-width: 768px) { @supports (width: 1cqw) { .illustrations .best-grid { --cols: 3; --gx: 28px; } .illustrations .best-grid li { grid-row: span calc(var(--h) + 4); margin: 0; } } }
