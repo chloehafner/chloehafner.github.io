@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="./css/refresh.css?v=1230e">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
-  <link rel="stylesheet" href="./css/spacing.css?v=9">
+  <link rel="stylesheet" href="./css/spacing.css?v=10">
   <link rel="stylesheet" href="./css/map.css?v=4">
   <meta property="og:title" content="About Chloe Hafner | UX Designer in San Francisco">
   <meta property="og:description" content="Chloe Hafner is a UX researcher and UX Designer in San Francisco, California, with about 4.5 years in UX across pharma, women's health and wellness.">
@@ -156,12 +156,12 @@
   <div class="underline"></div>
 
   <p class="own">In my free time, I love creating art or whipping up some of my favorite comfort foods!</p>
-  <p class="season" id="season"><button class="season-art" id="season-btn" type="button" aria-label="Make the sticker sparkle"><img class="stk" id="season-stk" src="./img/fortunes/bakery.webp" alt=""><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i></button><span class="season-words"><span id="season-text"><b>This winter:</b> pears and hot cocoa.</span> <span class="season-hint">Tap the sticker.</span></span></p>
+  <p class="season" id="season"><button class="season-art" id="season-btn" type="button" aria-label="Serve three treats from the bakery"><img class="stk" id="season-stk" src="./img/fortunes/bakery.webp" alt=""><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><i aria-hidden="true">✦</i><span class="treats" id="treats"><img src="./img/treats/cookie.webp" alt=""><img src="./img/treats/cocoa.webp" alt=""><img src="./img/treats/pancakes.webp" alt=""></span></button><span class="season-words"><span id="season-text"><b>This winter:</b> pears <span aria-hidden="true">🍐</span> and hot cocoa <span aria-hidden="true">☕️</span></span> <span class="season-hint">Tap for more treats.</span></span></p>
   <script>
   /* One sticker per season, from Chloe's own art. The words show only for seasons she has written. */
   (function () {
     var m = new Date().getMonth(), k = m === 11 || m < 2 ? "winter" : m < 5 ? "spring" : m < 8 ? "summer" : "fall";
-    var S = { winter: ["bakery", "<b>This winter:</b> pears and hot cocoa."], spring: ["ladybug", ""], summer: ["marg", ""], fall: ["jam", ""] };
+    var S = { winter: ["bakery", '<b>This winter:</b> pears <span aria-hidden="true">🍐</span> and hot cocoa <span aria-hidden="true">☕️</span>'], spring: ["ladybug", ""], summer: ["marg", ""], fall: ["jam", ""] };
     document.getElementById("season-stk").src = "./img/fortunes/" + S[k][0] + ".webp";
     document.getElementById("season-text").innerHTML = S[k][1];
     /* Tap the sticker: it wobbles and the sparkles burst. */
@@ -171,26 +171,30 @@
       clearTimeout(t); t = setTimeout(function () { btn.classList.remove("sparkle"); }, 1100);
       treat();
     });
-    /* Each tap, one of Chloe's stickers pops out. Add a file name here to add a sticker. */
-    var all = ["pizza", "disco", "toast", "marg", "oyster", "worm", "butterfly", "ladybug", "jam", "shaker", "sun", "waffle", "coconut"], bag = [];
-    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    /* Each tap, three of Chloe's food drawings come out of the bakery. Add a file here to add a treat. */
+    var T = "./img/treats/", F = "./img/fortunes/", box = document.getElementById("treats");
+    var all = [T + "cookie", T + "cocoa", T + "pancakes", F + "pizza", F + "jam", T + "pumpkin", F + "toast", F + "shaker", F + "marg"], at = 3;
     function treat() {
-      if (!bag.length) bag = all.filter(function (n) { return n !== S[k][0]; }).sort(function () { return Math.random() - .5; });
-      var old = btn.querySelectorAll(".treat"), im = document.createElement("img");
-      if (calm) for (var i = 0; i < old.length; i++) old[i].remove();
-      im.className = "treat"; im.alt = ""; im.src = "./img/fortunes/" + bag.pop() + ".webp";
-      im.style.setProperty("--x", (30 + Math.random() * 40) + "%");
-      im.style.setProperty("--r", (Math.random() * 30 - 15) + "deg");
-      btn.appendChild(im);
-      if (!calm) setTimeout(function () { im.remove(); }, 1900);
+      var im = box.querySelectorAll("img");
+      for (var i = 0; i < 3; i++) im[i].src = all[(at + i) % all.length] + ".webp";
+      at = (at + 3) % all.length;
+      for (var j = 0; j < 3; j++) new Image().src = all[(at + j) % all.length] + ".webp";
+      box.classList.remove("serve"); void box.offsetWidth; box.classList.add("serve");
     }
   })();
   </script>
-  <a class="art-link" href="./illustrations">See my art</a>
-
-  <div class="stk-row">
-    <img class="stk stk-pig" src="./img/about/stickers/piggie.webp" alt="Sticker of a piggie in a chef hat and blue overalls, drawn by Chloe Hafner">
-    <a class="stk-fortune" href="./fortunes"><img class="stk" src="./img/fortunes/worm.webp" width="407" height="344" alt=""><span>Peel a sticker, get a fortune</span></a>
+  <!-- Sticker lineup: opens the art page -->
+  <div class="my-art">
+    <a class="lineup" href="./illustrations" tabindex="-1" aria-hidden="true">
+      <img src="./img/fortunes/butterfly.webp" width="536" height="381" loading="lazy" alt="">
+      <img src="./img/fortunes/worm.webp" width="407" height="344" loading="lazy" alt="">
+      <img src="./img/fortunes/coconut.webp" width="415" height="481" loading="lazy" alt="">
+      <img src="./img/fortunes/oyster.webp" width="700" height="626" loading="lazy" alt="">
+      <img src="./img/about/stickers/piggie.webp" width="273" height="420" loading="lazy" alt="">
+      <img src="./img/fortunes/waffle.webp" width="485" height="504" loading="lazy" alt="">
+    </a>
+    <a class="pop-btn light" href="./illustrations">See my art</a>
+    <a class="fortune-link" href="./fortunes">Peel a sticker, get a fortune</a>
   </div>
 
 </section>
