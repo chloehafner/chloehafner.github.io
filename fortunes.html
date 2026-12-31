@@ -1,29 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chloe Hafner | Check back soon</title>
-  <meta name="description" content="Chloe Hafner's site is a work in progress. Check back soon.">
-  <meta name="theme-color" content="#FCEEED">
-  <link rel="icon" href="/favicon.ico">
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 24px; background: #FCEEED; color: #13151A; font-family: Inter, "Open Sans", -apple-system, "Helvetica Neue", Arial, sans-serif; text-align: center; }
-    main { width: 100%; max-width: 420px; }
-    img { display: block; width: 180px; height: auto; margin: 0 auto 24px; }
-    h1 { margin: 0 0 8px; font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -.01em; }
-    p { margin: 0 0 28px; font-size: 18px; line-height: 28px; }
-    a { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 32px; border-radius: 28px; background: #13151A; color: #fff; font-size: 18px; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 4px #D3C5CB; }
-    a:focus-visible { outline: 3px solid #7A4F35; outline-offset: 7px; }
-  </style>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JCJBXXSW31"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-JCJBXXSW31");
+  </script>
+
+  <!-- SEO -->
+  <meta charset="UTF-8">
+  <title>Sticker fortunes | Chloe Hafner</title>
+  <meta name="description" content="Peel a sticker cut from Chloe Hafner's drawings and get a silly fortune for 2027.">
+  <link href="https://chloehafner.com/fortunes" rel="canonical">
+  <meta property="og:image" content="https://chloehafner.com/img/illustrations/oyster-web.jpg" />
+  <meta property="og:title" content="Sticker fortunes | Chloe Hafner">
+  <meta property="og:description" content="Peel a sticker cut from Chloe Hafner's drawings and get a silly fortune for 2027.">
+  <meta property="og:url" content="https://chloehafner.com/fortunes">
+  <meta property="og:type" content="website">
+  <meta property="og:image:alt" content="Ink drawing of an oyster with a pearl by Chloe Hafner">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noai, noimageai">
+
+  <!-- Favicon  -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="./img/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/illustrations.css">
+  <link rel="stylesheet" href="./css/fortunes.css">
+  <link rel="stylesheet" href="./css/refresh.css?v=1230d">
+  <link rel="stylesheet" href="./css/type.css">
+  <link rel="stylesheet" href="./css/motion.css">
+  <link rel="stylesheet" href="./css/spacing.css?v=4">
+  <link rel="stylesheet" href="./css/modals.css?v=5">
 </head>
-<body>
-<main>
-  <img src="/img/home/worm.png" width="400" height="340" alt="Pink worm in a beret, drawn by Chloe Hafner">
-  <h1>Currently WIP <span aria-hidden="true">🔨🔨</span></h1>
-  <p>Chloe Hafner’s site is a work in progress. Check back soon.</p>
-  <a href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Get in touch</a>
-</main>
+
+<!-- Header-->
+<header class="header-wrapper">
+  <div class="logo">
+    <a href="/"><img src="./img/navbar-logo.png" alt="Chloe Hafner stylized"></a>
+  </div>
+  <div class="nav-links">
+    <a href="/">Projects</a>
+    <a href="/illustrations" class="active">Art</a>
+    <a href="/about">About me</a>
+  </div>
+</header>
+
+<!-- Body -->
+<body class="illustrations fortunes color-changing">
+
+<section>
+  <h1>Your 2027, told by my art</h1>
+  <div class="underline"></div>
+</section>
+
+<section id="stage">
+  <img id="big" src="./img/fortunes/sun.webp" alt="The sun" width="430" height="430">
+  <div aria-live="polite" aria-atomic="true">
+    <p id="who">The sun</p>
+    <p id="say">Tap a sticker to peel it and get a fortune.</p>
+  </div>
+  <button id="next" type="button">Peel one for me</button>
+  <p id="n"></p>
+</section>
+
+<section>
+  <div id="sheet" role="group" aria-label="Sticker sheet"></div>
+  <p class="back">More art on Instagram: <a href="https://www.instagram.com/chloworm97/" target="_blank" rel="noopener noreferrer">@chloworm97</a></p>
+</section>
+
+<script>
+(function () {
+  var S = [["worm", "Halo worm", "You go viral as an actual worm. Bloodworms are shaking. Chloworm forever."], ["waffle", "Waffle, aka Mr. Handsome", "Mr. Handsome asks for a raise. He has not worked a day in his life."], ["pizza", "Birthday pizza", "Make a wish on a pizza slice. It shows up early, girl."], ["disco", "Disco ball", "You walk in and the dance floor says wahoo."], ["coconut", "Coconut, aka Pretty Girl", "Pretty Girl judges your outfit. She says legit yes. Barely."], ["toast", "Encouraging toast", "You R doing such a great job. The toast said it first."], ["marg", "Two-straw marg", "Two straws, one you. You do not share, queen."], ["abby", "Abby", "Abby breathes on you. Sweet, tangy, irresistible. Blessed for 7 years."], ["bakery", "The bakery", "You go in for one croissant and leave with the whole window."], ["butterfly", "Lucky Me butterfly", "Lucky you: good luck lands on you and refuses to leave."], ["jam", "Pick Me Up Jam", "The jar opens on the first try. Your power grows."], ["ladybug", "Shelter ladybug", "Rain comes. You already have the cutest umbrella."], ["shaker", "Sprinkle shaker", "You add sprinkles to something serious. It gets better."], ["oyster", "World is your oyster", "Don't forget: the world is your oyster. The pearl is already yours."], ["sun", "The sun", "You shine so hard the sun asks for your autograph. Let's gooo."]];
+  var $ = function (id) { return document.getElementById(id); };
+  var seen = {}, count = 0, cur = -1;
+  $("sheet").innerHTML = S.map(function (s, i) {
+    return '<button type="button" data-i="' + i + '" aria-label="Peel ' + s[1] + '"><img src="./img/fortunes/' + s[0] + '.webp" alt=""></button>';
+  }).join("");
+  var B = [].slice.call($("sheet").children);
+  function tally() { $("n").textContent = count + " of " + S.length + " peeled"; }
+  function peel(i) {
+    var s = S[i], b = $("big");
+    cur = i;
+    if (!seen[i]) { seen[i] = true; count++; }
+    b.src = "./img/fortunes/" + s[0] + ".webp"; b.alt = s[1];
+    b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
+    $("who").textContent = s[1]; $("say").textContent = s[2];
+    B.forEach(function (x, k) {
+      x.classList.toggle("done", !!seen[k]); x.classList.toggle("now", k === i);
+      x.setAttribute("aria-label", (seen[k] ? "Peeled: " : "Peel ") + S[k][1]);
+    });
+    tally();
+    $("next").textContent = count === S.length ? "Start a fresh sheet" : "Next sticker";
+  }
+  /* One light tap in the hand per peel, on phones whose browser allows it. Off for reduced motion. */
+  function tick() {
+    if (navigator.vibrate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) navigator.vibrate(12);
+  }
+  B.forEach(function (x, i) {
+    x.addEventListener("click", function () {
+      peel(i);
+      tick();
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      $("stage").scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
+    });
+  });
+  $("next").addEventListener("click", function () {
+    if (count === S.length) { seen = {}; count = 0; }
+    var i = (cur + 1) % S.length;
+    while (seen[i]) i = (i + 1) % S.length;
+    peel(i);
+    tick();
+  });
+  tally();
+})();
+</script>
+
+<!-- Signature: one sun, one line, one button -->
+<footer class="sig">
+  <img class="sig-sun" src="./img/about/north-star-gold.png" width="357" height="360" alt="Chloe Hafner">
+  <p class="sig-line">Want to work together?</p>
+  <a class="pop-btn" href="./#say-hi" data-open="say-hi" aria-haspopup="dialog">Get in touch</a>
+  <p class="sig-rights">© 2026 Chloe Hafner. All artwork and designs are my own. Please ask before using them.</p>
+</footer>
+<script src="./protect.js"></script>
+
+<dialog class="pop" id="say-hi" aria-labelledby="hi-title">
+  <div class="top"><img src="./img/home/worm.png" alt="" width="400" height="340"><button class="x" type="button" aria-label="Close">✕</button></div>
+  <h2 id="hi-title">Get in touch</h2>
+  <label for="hi-note">Your message</label>
+  <p class="hi-hint" id="hi-hint">It opens in your email app, ready to send.</p>
+  <textarea id="hi-note" rows="5" aria-describedby="hi-hint"></textarea>
+  <div class="acts">
+    <a class="pop-btn" id="hi-send" href="mailto:hafnerchloe@gmail.com?subject=Hi%20Chloe">Email me</a>
+  </div>
+  <p class="hi-alt">No email app? <button type="button" id="hi-copy" data-addr="hafnerchloe@gmail.com">Copy hafnerchloe@gmail.com</button><span id="hi-copied" role="status"></span></p>
+</dialog>
+<script src="./modals.js?v=4"></script>
 </body>
 </html>
