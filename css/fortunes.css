@@ -26,3 +26,14 @@
 .fortunes #say { font-size: var(--h3, 20px) !important; line-height: var(--h3-line, 28px) !important; min-height: 84px; }
 .fortunes #who, .fortunes #n, .fortunes .back { font-size: var(--small, 16px) !important; line-height: var(--small-line, 24px) !important; }
 .fortunes #stage #big, .fortunes #sheet img { background: none !important; box-shadow: none !important; border: 0 !important; border-radius: 0 !important; }
+/* The game opens with a fortune cookie, outlined like the stickers (Dec 30 2026) */
+.fortunes #cookie { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 290px; height: min(66vw, 290px); margin: 0 auto; padding: 0; border: 0; border-radius: 24px; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.fortunes #cookie[hidden], .fortunes #big[hidden] { display: none !important; }
+.fortunes #cookie span { display: block; font-size: min(42vw, 180px); line-height: 1.1; filter: drop-shadow(0 6px 8px rgba(60, 30, 50, .28)); }
+.fortunes #cookie:focus-visible { outline: 3px solid #7A4F35; outline-offset: 2px; }
+.fortunes #who { min-height: 24px; }
+@media (prefers-reduced-motion: no-preference) {
+  .fortunes #cookie span { animation: cookie-wobble 3.6s ease-in-out infinite; }
+  .fortunes #cookie:active span { animation: none; transform: scale(.94) rotate(-6deg); }
+}
+@keyframes cookie-wobble { 0%, 78%, 100% { transform: rotate(0); } 84% { transform: rotate(-7deg); } 90% { transform: rotate(6deg); } 95% { transform: rotate(-3deg); } }

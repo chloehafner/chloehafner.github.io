@@ -195,4 +195,6 @@ footer.sig .sig-sun { margin-top: -65px; margin-bottom: 12px; }
 .about .season-hint { display: block; }
 .about .lineup img:nth-child(6) { position: relative; z-index: 2; margin-left: 1%; }
 .about .my-art .go { margin-left: 8px; font-size: 1.3em; line-height: 1; transform: translateY(-1px); }
+.about .my-art a.fortune-link { text-decoration: none; }
+.about .fortune-link u { text-underline-offset: 4px; }
 .about .fortune-link span { margin-left: 8px; font-size: 1.4em; }

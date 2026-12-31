@@ -17,11 +17,11 @@
   <!-- SEO -->
   <meta charset="UTF-8">
   <title>Sticker fortunes | Chloe Hafner</title>
-  <meta name="description" content="Peel a sticker cut from Chloe Hafner's drawings and get a silly fortune for 2027.">
+  <meta name="description" content="Open a fortune cookie and get a silly fortune for 2027, told by Chloe Hafner's drawings.">
   <link href="https://chloehafner.com/fortunes" rel="canonical">
   <meta property="og:image" content="https://chloehafner.com/img/illustrations/oyster-web.jpg" />
   <meta property="og:title" content="Sticker fortunes | Chloe Hafner">
-  <meta property="og:description" content="Peel a sticker cut from Chloe Hafner's drawings and get a silly fortune for 2027.">
+  <meta property="og:description" content="Open a fortune cookie and get a silly fortune for 2027, told by Chloe Hafner's drawings.">
   <meta property="og:url" content="https://chloehafner.com/fortunes">
   <meta property="og:type" content="website">
   <meta property="og:image:alt" content="Ink drawing of an oyster with a pearl by Chloe Hafner">
@@ -41,7 +41,7 @@
   <!-- Styles -->
   <link rel="stylesheet" href="./css/global.css">
   <link rel="stylesheet" href="./css/illustrations.css">
-  <link rel="stylesheet" href="./css/fortunes.css">
+  <link rel="stylesheet" href="./css/fortunes.css?v=2">
   <link rel="stylesheet" href="./css/refresh.css?v=1230d">
   <link rel="stylesheet" href="./css/type.css">
   <link rel="stylesheet" href="./css/motion.css">
@@ -70,12 +70,13 @@
 </section>
 
 <section id="stage">
-  <img id="big" src="./img/fortunes/sun.webp" alt="The sun" width="430" height="430">
+  <button id="cookie" type="button" aria-label="Open the fortune cookie"><span aria-hidden="true">🥠</span></button>
+  <img id="big" src="./img/fortunes/sun.webp" alt="" width="430" height="430" hidden>
   <div aria-live="polite" aria-atomic="true">
-    <p id="who">The sun</p>
-    <p id="say">Tap a sticker to peel it and get a fortune.</p>
+    <p id="who"></p>
+    <p id="say">Tap the cookie to get your fortune.</p>
   </div>
-  <button id="next" type="button">Peel one for me</button>
+  <button id="next" type="button">Get my fortune</button>
   <p id="n"></p>
 </section>
 
@@ -90,23 +91,24 @@
   var $ = function (id) { return document.getElementById(id); };
   var seen = {}, count = 0, cur = -1;
   $("sheet").innerHTML = S.map(function (s, i) {
-    return '<button type="button" data-i="' + i + '" aria-label="Peel ' + s[1] + '"><img src="./img/fortunes/' + s[0] + '.webp" alt=""></button>';
+    return '<button type="button" data-i="' + i + '" aria-label="Fortune: ' + s[1] + '"><img src="./img/fortunes/' + s[0] + '.webp" alt=""></button>';
   }).join("");
   var B = [].slice.call($("sheet").children);
-  function tally() { $("n").textContent = count + " of " + S.length + " peeled"; }
+  function tally() { $("n").textContent = count + " of " + S.length + " fortunes opened"; }
   function peel(i) {
     var s = S[i], b = $("big");
     cur = i;
+    $("cookie").hidden = true; b.hidden = false;
     if (!seen[i]) { seen[i] = true; count++; }
     b.src = "./img/fortunes/" + s[0] + ".webp"; b.alt = s[1];
     b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
     $("who").textContent = s[1]; $("say").textContent = s[2];
     B.forEach(function (x, k) {
       x.classList.toggle("done", !!seen[k]); x.classList.toggle("now", k === i);
-      x.setAttribute("aria-label", (seen[k] ? "Peeled: " : "Peel ") + S[k][1]);
+      x.setAttribute("aria-label", (seen[k] ? "Opened: " : "Fortune: ") + S[k][1]);
     });
     tally();
-    $("next").textContent = count === S.length ? "Start a fresh sheet" : "Next sticker";
+    $("next").textContent = count === S.length ? "Start over" : "Next fortune";
   }
   /* One light tap in the hand per peel, on phones whose browser allows it. Off for reduced motion. */
   function tick() {
@@ -127,6 +129,7 @@
     peel(i);
     tick();
   });
+  $("cookie").addEventListener("click", function () { $("next").click(); $("next").focus({ preventScroll: true }); });
   tally();
 })();
 </script>
