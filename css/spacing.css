@@ -193,3 +193,4 @@ footer.sig .sig-sun { margin-top: -65px; margin-bottom: 12px; }
 }
 @keyframes treat-out { 0% { opacity: 0; transform: translateY(-70px) scale(.2) rotate(-20deg); } 45% { opacity: 1; transform: translateY(-46px) scale(1.1) rotate(8deg); } 100% { opacity: 1; transform: none; } }
 .about .season-hint { display: block; }
+.about .lineup img:nth-child(6) { position: relative; z-index: 2; margin-left: 1%; }
