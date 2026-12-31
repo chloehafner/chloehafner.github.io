@@ -63,3 +63,14 @@ body.about .b-path .note { margin-bottom: 0; }
 }
 body.about .bucket > .star-line { margin-left: auto !important; margin-right: auto !important; }
 @media only screen and (max-width: 340px) { body.about .stk-row { gap: 12px; } body.about .stk-row .stk { max-width: 112px; height: auto; } }
+
+/* Role line on the path stops that are jobs, worded from Chloe's resume (Dec 30 2026) */
+.about .note .role { margin: 0 0 4px; color: #8F3D54; font-weight: 600; }
+/* North Star v02 (Dec 30 2026): drawings about twice as big so the handwriting reads. Sun on top, then 2 across on phones, 3 on wider screens. */
+.about .rays { width: 100%; max-width: 720px; height: auto; margin: 4px auto 24px; }
+.about .rays .rays-sun { position: static; display: block; width: 104px; margin: 0 auto 16px; }
+.about .rays ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+.about .rays li, .about .rays li:nth-child(n) { position: static; width: auto; margin: 0; transform: none; }
+.about .rays li img { width: 100%; max-width: 210px; height: auto; }
+.about .rays li span { margin-top: 6px; font-size: 18px; line-height: 24px; }
+@media only screen and (min-width: 768px) { .about .rays .rays-sun { width: 136px; margin-bottom: 24px; } .about .rays ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 24px; } }
