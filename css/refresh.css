@@ -300,4 +300,4 @@ body.home .brands li, body.home .brands li + li { flex: 0 0 auto; min-height: 64
   .illustrations .best-grid { --cols: 2; --gx: 12px; --w: calc((100cqw - (var(--cols) - 1) * var(--gx)) / var(--cols)); display: grid; columns: auto; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-rows: calc(var(--w) / 100); grid-auto-flow: row dense; gap: 0 var(--gx); }
   .illustrations .best-grid li { grid-row: span calc(var(--h) + 6); margin: 0; }
 }
-@media only screen and (min-width: 768px) { @supports (width: 1cqw) { .illustrations .best-grid { --cols: 3; --gx: 28px; } .illustrations .best-grid li { grid-row: span calc(var(--h) + 4); margin: 0; } } }
+@media only screen and (min-width: 768px) { @supports (width: 1cqw) { .illustrations .best-grid { --cols: 3; --gx: 28px; } .illustrations .best-grid li { grid-row: span calc(var(--h) + 4); grid-column: var(--c, auto); margin: 0; } } }
