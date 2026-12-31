@@ -49,7 +49,7 @@
             if (step === 2) { first = i; return; }
             var at = chosen.indexOf(i);
             if (at > -1) chosen.splice(at, 1);
-            else if (chosen.length === 3) { c.checked = false; msg.textContent = "That’s 3. Untick one to swap it."; }
+            else if (chosen.length === 3) { c.checked = false; msg.textContent = "That’s 3. Uncheck one to swap it."; }
             else chosen.push(i);
           });
           l.appendChild(c); l.appendChild(el("span", "", T[i][0])); o.appendChild(l);

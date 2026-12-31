@@ -18,7 +18,7 @@
 .fortunes .back a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .fortunes .to-fortunes { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 @media only screen and (min-width: 992px) {
-  .fortunes #stage, .fortunes #sheet { max-width: 640px; }
+  .fortunes #stage, .fortunes #sheet { box-sizing: border-box; max-width: 676px; margin-left: auto; margin-right: auto; }
   .fortunes #sheet { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { .fortunes #big.pop { animation: none; } }
