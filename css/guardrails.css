@@ -70,3 +70,10 @@
 /* Short version (Dec 30 2026): shared frames come from guide.css */
 .guardrails #why.bk > p + p { margin-top: 12px; }
 @media only screen and (min-width: 992px) { body.guardrails #carry .rules { grid-template-columns: repeat(3, 1fr); } }
+
+/* Cover, option A: the short version */
+.guardrails .brief { margin: 28px 0 0; max-width: 820px; border-top: 2px solid #13151A; }
+.guardrails .brief > div { padding: 16px 0; border-bottom: 1px solid #E3D7D6; }
+.guardrails .brief dt { color: #7A4F35; font-weight: 700; font-size: 16px; line-height: 24px; }
+.guardrails .brief dd { margin: 0; color: #13151A; font-size: 18px; line-height: 28px; }
+@media only screen and (min-width: 768px) { .guardrails .brief > div { display: grid; grid-template-columns: 160px 1fr; gap: 16px; align-items: baseline; } }

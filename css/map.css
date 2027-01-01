@@ -79,3 +79,8 @@ body.about .bucket > .star-line { margin-left: auto !important; margin-right: au
 .about .note li { margin: 0 0 4px; padding-left: 2px; color: #13151A; }
 .about .note p:not(.when):not(.role) { color: #13151A; }
 .about .note li::marker { color: #7A4F35; }
+
+/* North Star: her smiley star, stuck on the top right corner */
+body.about .b-star { position: relative; }
+body.about .b-star .stk-star { position: absolute; top: -18px; right: 10px; width: 84px; height: auto; margin: 0; transform: rotate(10deg); filter: drop-shadow(0 2px 4px rgba(19, 21, 26, .22)); pointer-events: none; }
+@media only screen and (min-width: 768px) { body.about .b-star .stk-star { top: -28px; right: 24px; width: 120px; } }
