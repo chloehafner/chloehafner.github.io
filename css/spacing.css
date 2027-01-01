@@ -128,10 +128,6 @@ footer.sig { margin-top: 64px !important; }
 @keyframes season-wobble { 0%, 100% { transform: rotate(-4deg) scale(1); } 20% { transform: rotate(4deg) scale(1.07); } 45% { transform: rotate(-8deg) scale(1.07); } 70% { transform: rotate(2deg) scale(1.03); } }
 @keyframes season-burst { 0% { opacity: .4; transform: scale(.6) rotate(0deg); } 35% { opacity: 1; transform: scale(2.1) rotate(40deg); } 100% { opacity: .6; transform: scale(1) rotate(90deg); } }
 .about .season-hint { color: #5E5560; }
-.about .season-art .treat { position: absolute; left: var(--x, 50%); top: 2%; width: 34%; height: auto; margin-left: -17%; pointer-events: none; transform: rotate(var(--r, 0deg)); filter: drop-shadow(0 3px 4px rgba(60, 30, 50, .3)); }
-@media (prefers-reduced-motion: no-preference) { .about .season-art .treat { animation: season-treat 1.9s ease-out forwards; } }
-@keyframes season-treat { 0% { left: 24%; top: 62%; opacity: 0; transform: scale(.2) rotate(0deg); } 18% { opacity: 1; } 45% { left: var(--x, 50%); top: -12%; transform: scale(1.1) rotate(var(--r, 0deg)); } 80% { opacity: 1; top: -6%; transform: scale(1) rotate(var(--r, 0deg)); } 100% { left: var(--x, 50%); top: -6%; opacity: 0; transform: scale(.9) rotate(var(--r, 0deg)); } }
-
 /* Homepage icons v02 (Dec 30 2026): one set. 96 grid, 5 line, 8 corners, ink #13151A line only, no added color. */
 .home .tiles img:not(.art) { width: 64%; height: auto; max-width: none; max-height: none; filter: none; }
 @media only screen and (max-width: 991px) { .home .tiles img:not(.art) { width: 72%; } }
@@ -147,3 +143,47 @@ footer.sig { margin-top: 64px !important; }
 @media only screen and (min-width: 390px) and (max-width: 991px) { .home .tiles .image-outer { width: 136px; height: 136px; } .home .tiles .image { width: 119px; height: 119px; } .home .tiles img.art { max-width: 93px; max-height: 93px; } }
 @media only screen and (min-width: 600px) and (max-width: 991px) { .home .tiles .image-outer { width: 160px; height: 160px; } .home .tiles .image { width: 141px; height: 141px; } .home .tiles img.art { max-width: 108px; max-height: 108px; } }
 @media only screen and (min-width: 992px) { .home .tiles .image-outer { width: 190px; height: 190px; } .home .tiles .image { width: 170px; height: 170px; } .home .tiles img.art { max-width: 125px; max-height: 125px; } }
+
+/* Footer: its own sand band, edge to edge, the same on every page (Dec 30 2026) */
+footer.sig { position: relative; isolation: isolate; margin-top: 120px !important; margin-bottom: 0 !important; padding-top: 1px; padding-bottom: 40px; }
+footer.sig::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #F1E5D9; box-shadow: 0 0 0 100vmax #F1E5D9; -webkit-clip-path: inset(0 -100vmax -100vmax); clip-path: inset(0 -100vmax -100vmax); pointer-events: none; }
+footer.sig .sig-sun { margin-top: -65px; margin-bottom: 12px; }
+@media only screen and (min-width: 992px) { footer.sig { margin-top: 152px !important; padding-bottom: 56px; } }
+
+/* About: sticker lineup that opens the art page (Dec 30 2026) */
+.about .my-art { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 40px 0 0; }
+.about .lineup { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; width: 100%; max-width: 340px; margin-bottom: -4px; position: relative; z-index: 1; -webkit-tap-highlight-color: transparent; }
+.about .lineup img { display: block; width: 36%; height: auto; margin: 0 -2% -10px; border-radius: 0; background: none; filter: drop-shadow(0 3px 4px rgba(60, 30, 50, .28)); }
+.about .lineup img:nth-child(1) { transform: rotate(-8deg); }
+.about .lineup img:nth-child(2) { width: 32%; transform: rotate(3deg); }
+.about .lineup img:nth-child(3) { width: 28%; transform: rotate(8deg); }
+.about .lineup img:nth-child(4) { transform: rotate(-5deg); }
+.about .lineup img:nth-child(5) { width: 32%; position: relative; z-index: 1; }
+.about .lineup img:nth-child(6) { width: 30%; transform: rotate(7deg); }
+.about .my-art a.pop-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; max-width: 300px; margin: 4px; text-decoration: none; }
+.about .my-art a.pop-btn, .about .my-art a.pop-btn:visited, .about .my-art a.pop-btn:hover { color: #13151A; }
+.about .fortune-link { display: inline-flex; align-items: center; min-height: 48px; font-size: var(--small); line-height: var(--small-line); text-underline-offset: 4px; }
+@media only screen and (min-width: 768px) {
+  .about .lineup { flex-wrap: nowrap; max-width: 760px; }
+  .about .lineup img, .about .lineup img:nth-child(n) { width: 18%; margin: 0 -.8%; }
+  .about .lineup img:nth-child(5) { width: 15%; }
+  .about .lineup img:nth-child(3), .about .lineup img:nth-child(6) { width: 15%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .about .lineup img { transition: transform .22s ease-out; }
+  .about .lineup:active img:nth-child(odd) { transform: rotate(4deg) scale(.97); }
+  .about .lineup:active img:nth-child(even) { transform: rotate(-4deg) scale(.97); }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .about .my-art .lineup:not(:active):hover img:nth-child(odd) { transform: rotate(-3deg) translateY(-4px); }
+  .about .my-art .lineup:not(:active):hover img:nth-child(even) { transform: rotate(4deg) translateY(-4px); }
+}
+
+/* About: the bakery serves three of Chloe's food drawings per tap (Dec 30 2026) */
+.about .season { gap: 12px; }
+.about .season p { margin: 0; color: #13151A; }
+.about .lineup img:nth-child(6) { position: relative; z-index: 2; margin-left: 1%; }
+.about .my-art .go { margin-left: 8px; font-size: 1.3em; line-height: 1; transform: translateY(-1px); }
+.about .my-art a.fortune-link { text-decoration: none; }
+.about .fortune-link u { text-underline-offset: 4px; }
+.about .fortune-link span { margin-left: 8px; font-size: 1.4em; }

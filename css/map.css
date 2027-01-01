@@ -74,6 +74,11 @@ body.about .bucket > .star-line { margin-left: auto !important; margin-right: au
 .about .rays li img { width: 100%; max-width: 210px; height: auto; }
 .about .rays li span { margin-top: 6px; font-size: 18px; line-height: 24px; }
 @media only screen and (min-width: 768px) { .about .rays .rays-sun { width: 136px; margin-bottom: 24px; } .about .rays ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 24px; } }
+/* Path stories as short bullets (Dec 30 2026) */
+.about .note ul { margin: 4px 0 0; padding: 0 0 0 20px; list-style: disc; }
+.about .note li { margin: 0 0 4px; padding-left: 2px; color: #13151A; }
+.about .note p:not(.when):not(.role) { color: #13151A; }
+.about .note li::marker { color: #7A4F35; }
 
 /* North Star: her smiley star, stuck on the top right corner */
 body.about .b-star { position: relative; }
