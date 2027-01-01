@@ -180,18 +180,8 @@ footer.sig .sig-sun { margin-top: -65px; margin-bottom: 12px; }
 }
 
 /* About: the bakery serves three of Chloe's food drawings per tap (Dec 30 2026) */
-.about button.season-art { width: min(74vw, 300px); padding-bottom: 44px; }
-.about .season { gap: 16px; }
-.about .season-art .treats { position: absolute; left: 0; right: 0; bottom: 0; height: 92px; display: flex; justify-content: center; align-items: flex-end; pointer-events: none; }
-.about .season-art .treats img { display: block; box-sizing: border-box; flex: 0 0 33%; width: 33%; height: 92px; padding: 0 3px; object-fit: contain; object-position: 50% 100%; border-radius: 0; background: none; filter: drop-shadow(0 3px 4px rgba(60, 30, 50, .3)); }
-@media only screen and (min-width: 768px) { .about button.season-art { width: 320px; flex: none; } }
-@media (prefers-reduced-motion: no-preference) {
-  .about .treats.serve img { animation: treat-out .7s cubic-bezier(.3, 1.4, .5, 1) backwards; }
-  .about .treats.serve img:nth-child(2) { animation-delay: .1s; }
-  .about .treats.serve img:nth-child(3) { animation-delay: .2s; }
-}
-@keyframes treat-out { 0% { opacity: 0; transform: translateY(-70px) scale(.2) rotate(-20deg); } 45% { opacity: 1; transform: translateY(-46px) scale(1.1) rotate(8deg); } 100% { opacity: 1; transform: none; } }
-.about .season-hint { display: block; }
+.about .season { gap: 12px; }
+.about .season p { margin: 0; color: #13151A; }
 .about .lineup img:nth-child(6) { position: relative; z-index: 2; margin-left: 1%; }
 .about .my-art .go { margin-left: 8px; font-size: 1.3em; line-height: 1; transform: translateY(-1px); }
 .about .my-art a.fortune-link { text-decoration: none; }
